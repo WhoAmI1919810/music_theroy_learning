@@ -1,15 +1,10 @@
 # 斯波索宾和声学上册答案
 
 > **PDF 文件**：`斯波索宾和声学上册答案.pdf`  
-> **物理页数**：250（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.947  
-> **字符数**：48654
+> **总页数**：250  
+> **引用页**：11
 
-本文件收录**理论手册实际引用的 11 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.2](#p0002) · [p.13](#p0013) · [p.20](#p0020) · [p.45](#p0045) · [p.57](#p0057) · [p.92](#p0092) · [p.123](#p0123) · [p.160](#p0160) · [p.168](#p0168) · [p.204](#p0204) · [p.218](#p0218)
+**快速跳页**：[p.2](#p0002) [p.13](#p0013) [p.20](#p0020) [p.45](#p0045) [p.57](#p0057) [p.92](#p0092) [p.123](#p0123) [p.160](#p0160) [p.168](#p0168) [p.204](#p0204) [p.218](#p0218)
 
 ---
 
@@ -20,7 +15,7 @@
 ![斯波索宾和声学上册答案 PDF p.2（整页影印）](../assets/books/spossbin_answers_1/p0002.jpg)
 
 <!-- MANUAL-REFS:p0002 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-multiple-solutions-p0002" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-multiple-solutions">声部进行与不协和解决 · voice-leading.multiple-solutions</a><br><span class="ref-text">手册提炼：同一旋律与低音可有多条合格的四部写法；语法约束限定可行域，并不产生唯一正确答案。</span></li><li id="ref-prose-cite-spossbin_answers_1-p0002-1-p0002" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-spossbin_answers_1-p0002-1">手册正文引用</a><br><span class="ref-text">同一旋律与低音通常存在多条合格四部写法；语法约束限定可行域，而不是产生唯一答案（桑桐《和声学专题六讲》PDF p.123、斯波索宾上册答案 PDF p.2、《概述》PDF p.600）。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-multiple-solutions-p0002" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-multiple-solutions">声部进行与不协和解决 / voice-leading.multiple-solutions</a><br><span class="ref-text">手册提炼：同一旋律与低音可有多条合格的四部写法；语法约束限定可行域，并不产生唯一正确答案。</span></li><li id="ref-prose-cite-spossbin_answers_1-p0002-1-p0002" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-spossbin_answers_1-p0002-1">手册正文引用</a><br><span class="ref-text">同一旋律与低音通常存在多条合格四部写法；语法约束限定可行域；同一输入通常有多条合格写法（桑桐《和声学专题六讲》PDF p.123、斯波索宾上册答案 PDF p.2、《概述》PDF p.600）。</span></li></ul></div>
 
 <div class="ocr-text">作为教程的结束。这些测试题具有总结的意义，要解答它们，就必须综合运用教程已进过的<br>
 各种和声手法。它们大都有一定的难度，有的地方甚至相当难；但其练习目的明确，针对性<br>
@@ -57,7 +52,7 @@
 ![斯波索宾和声学上册答案 PDF p.13（整页影印）](../assets/books/spossbin_answers_1/p0013.jpg)
 
 <!-- MANUAL-REFS:p0013 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-tonic-subdominant-dominant-p0013" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-tonic-subdominant-dominant">自然音级功能：T–S–D · diatonic.tonic-subdominant-dominant</a><br><span class="ref-text">手册提炼：大调 I、IV、V 分别承担主、下属、属的核心功能，其他自然三和弦按共同音与倾向归入功能组。</span></li><li id="ref-claim-diatonic-function-sequence-p0013" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-function-sequence">自然音级功能：T–S–D · diatonic.function-sequence</a><br><span class="ref-text">手册提炼：功能和声的基本序列是稳定—不稳定—稳定，典型为 T–S–D–T；D–S 属特殊情况而非常规。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-tonic-subdominant-dominant-p0013" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-tonic-subdominant-dominant">自然音级功能：T–S–D / diatonic.tonic-subdominant-dominant</a><br><span class="ref-text">手册提炼：大调 I、IV、V 分别承担主、下属、属的核心功能，其他自然三和弦按共同音与倾向归入功能组。</span></li><li id="ref-claim-diatonic-function-sequence-p0013" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-function-sequence">自然音级功能：T–S–D / diatonic.function-sequence</a><br><span class="ref-text">手册提炼：功能和声的基本序列是稳定—不稳定—稳定，典型为 T–S–D–T；D–S 属特殊情况。</span></li></ul></div>
 
 <div class="ocr-text">第二章<br>
 正三和弦的功能体系<br>
@@ -90,7 +85,7 @@ E大调</div>
 ![斯波索宾和声学上册答案 PDF p.20（整页影印）](../assets/books/spossbin_answers_1/p0020.jpg)
 
 <!-- MANUAL-REFS:p0020 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0020" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 · voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-spossbin_answers_1-p0020-1-p0020" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-spossbin_answers_1-p0020-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0020" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 / voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-spossbin_answers_1-p0020-1-p0020" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-spossbin_answers_1-p0020-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li></ul></div>
 
 <div class="ocr-text">第4小节的D与TSv之间，以及TSv与D之间都是二度关系，没有共同音，只能采用<br>
 旋律连接法，即低音二度级进，上方三声部与低音反向平稳进行。最后两个和弦之间的连接<br>
@@ -126,7 +121,7 @@ TDDTTSSTTDDTTS<br>
 ![斯波索宾和声学上册答案 PDF p.45（整页影印）](../assets/books/spossbin_answers_1/p0045.jpg)
 
 <!-- MANUAL-REFS:p0045 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-phrase-pair-p0045" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-phrase-pair">终止式 · cadence.phrase-pair</a><br><span class="ref-text">手册提炼：典型乐段由两个终止强度不同的乐句构成，常见布局为 HC→PAC/IAC 或 IAC→PAC。</span></li><li id="ref-profile-profile-spossbin_answers_1-p0045" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-phrase-pair-p0045" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-phrase-pair">终止式 / cadence.phrase-pair</a><br><span class="ref-text">手册提炼：典型乐段由两个终止强度不同的乐句构成，常见布局为 HC→PAC/IAC 或 IAC→PAC。</span></li><li id="ref-profile-profile-spossbin_answers_1-p0045" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
 
 <div class="ocr-text">第八章<br>
 终止、乐段、乐句<br>
@@ -155,7 +150,7 @@ t作正格终止，两个终止构成一定距离外的呼应关系。第二乐�
 ![斯波索宾和声学上册答案 PDF p.57（整页影印）](../assets/books/spossbin_answers_1/p0057.jpg)
 
 <!-- MANUAL-REFS:p0057 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_1-p0057" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_1-p0057" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
 
 <div class="ocr-text">第九章<br>
 终止四六和弦<br>
@@ -189,7 +184,7 @@ T<br>
 ![斯波索宾和声学上册答案 PDF p.92（整页影印）](../assets/books/spossbin_answers_1/p0092.jpg)
 
 <!-- MANUAL-REFS:p0092 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_1-p0092" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_1-p0092" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
 
 <div class="ocr-text">第十四章<br>
 原位属七和弦(D)<br>
@@ -210,7 +205,7 @@ e小调<br>
 ![斯波索宾和声学上册答案 PDF p.123（整页影印）](../assets/books/spossbin_answers_1/p0123.jpg)
 
 <!-- MANUAL-REFS:p0123 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_1-p0123" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_1-p0123" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
 
 <div class="ocr-text">第十八章<br>
 ⅡI级六和弦与三和弦(SI1g与 SⅡ)<br>
@@ -240,7 +235,7 @@ A大调主和弦的根音(音阶的主音)。第一乐句后4小节纯五度上�
 ![斯波索宾和声学上册答案 PDF p.160（整页影印）](../assets/books/spossbin_answers_1/p0160.jpg)
 
 <!-- MANUAL-REFS:p0160 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_1-p0160" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_1-p0160" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
 
 <div class="ocr-text">第二十二章<br>
 导七和弦(DvI)<br>
@@ -275,7 +270,7 @@ D<br>
 ![斯波索宾和声学上册答案 PDF p.168（整页影印）](../assets/books/spossbin_answers_1/p0168.jpg)
 
 <!-- MANUAL-REFS:p0168 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diminished-seventh-four-resolutions-p0168" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-four-resolutions">减七和弦与等音网络 · diminished-seventh.four-resolutions</a><br><span class="ref-text">手册提炼：同一减七音响可向四个方向解决，因而能通向二十四个调，是远关系转调的常用连接和弦。</span></li><li id="ref-claim-enharmonic-modulation-four-directions-p0168" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-modulation-four-directions">等音转调 · enharmonic-modulation.four-directions</a><br><span class="ref-text">手册提炼：减七和弦可向四个方向解决；大小七和弦因等音关系有两个解决方向，但实际路线受记谱与声部进行约束。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diminished-seventh-four-resolutions-p0168" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-four-resolutions">减七和弦与等音网络 / diminished-seventh.four-resolutions</a><br><span class="ref-text">手册提炼：同一减七音响可向四个方向解决，因而能通向二十四个调，是远关系转调的常用连接和弦。</span></li><li id="ref-claim-enharmonic-modulation-four-directions-p0168" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-modulation-four-directions">等音转调 / enharmonic-modulation.four-directions</a><br><span class="ref-text">手册提炼：减七和弦可向四个方向解决；大小七和弦因等音关系有两个解决方向，但实际路线受记谱与声部进行约束。</span></li></ul></div>
 
 <div class="ocr-text">2.<br>
 榨回<br>
@@ -340,7 +335,7 @@ f小调<br>
 ![斯波索宾和声学上册答案 PDF p.204（整页影印）](../assets/books/spossbin_answers_1/p0204.jpg)
 
 <!-- MANUAL-REFS:p0204 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_1-p0204" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_1-p0204" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
 
 <div class="ocr-text">第二十六章<br>
 自然(调内)模进和副七和弦(模进和弦)<br>
@@ -362,7 +357,7 @@ G大调<br>
 ![斯波索宾和声学上册答案 PDF p.218（整页影印）](../assets/books/spossbin_answers_1/p0218.jpg)
 
 <!-- MANUAL-REFS:p0218 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_1-p0218" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_1-p0218" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案上</a><br><span class="ref-text">手册将本页列为《斯波索宾答案上》代表页；该书定位：上册章节配套的四声部写作范例：正/副三和弦、连接、终止、六和弦、属七、下属与导七、调式音阶和自然模进。</span></li></ul></div>
 
 <div class="ocr-text">第二十七章<br>
 俄罗斯音乐中的自然调式<br>

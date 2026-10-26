@@ -1,15 +1,10 @@
 # 桑桐《和声学专题六讲》
 
 > **PDF 文件**：`桑桐 - 和声学专题六讲 - 人民音乐出版社.pdf`  
-> **物理页数**：366（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.963  
-> **字符数**：125103
+> **总页数**：366  
+> **引用页**：14
 
-本文件收录**理论手册实际引用的 14 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.3](#p0003) · [p.5](#p0005) · [p.76](#p0076) · [p.104](#p0104) · [p.123](#p0123) · [p.185](#p0185) · [p.225](#p0225) · [p.236](#p0236) · [p.245](#p0245) · [p.253](#p0253) · [p.265](#p0265) · [p.281](#p0281) · [p.310](#p0310) · [p.334](#p0334)
+**快速跳页**：[p.3](#p0003) [p.5](#p0005) [p.76](#p0076) [p.104](#p0104) [p.123](#p0123) [p.185](#p0185) [p.225](#p0225) [p.236](#p0236) [p.245](#p0245) [p.253](#p0253) [p.265](#p0265) [p.281](#p0281) [p.310](#p0310) [p.334](#p0334)
 
 ---
 
@@ -20,7 +15,7 @@
 ![桑桐《和声学专题六讲》 PDF p.3（整页影印）](../assets/books/sangtong_six/p0003.jpg)
 
 <!-- MANUAL-REFS:p0003 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_six-p0003" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_six-p0003" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
 
 <div class="ocr-text">前<br>
 言<br>
@@ -55,7 +50,7 @@
 ![桑桐《和声学专题六讲》 PDF p.5（整页影印）](../assets/books/sangtong_six/p0005.jpg)
 
 <!-- MANUAL-REFS:p0005 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_six-p0005" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_six-p0005" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
 
 <div class="ocr-text">目<br>
 录<br>
@@ -97,7 +92,7 @@
 ![桑桐《和声学专题六讲》 PDF p.76（整页影印）](../assets/books/sangtong_six/p0076.jpg)
 
 <!-- MANUAL-REFS:p0076 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-bass-role-p0076" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-role">转位、低音与和声节奏 · inversion.bass-role</a><br><span class="ref-text">手册提炼：低音部不仅是和弦的最低音，还决定原位/转位、功能属性、织体基础与结构位置；分析低音线是判断和声句法的入口。</span></li><li id="ref-profile-profile-sangtong_six-p0076" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-bass-role-p0076" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-role">转位、低音与和声节奏 / inversion.bass-role</a><br><span class="ref-text">手册提炼：低音部不仅是和弦的最低音，还决定原位/转位、功能属性、织体基础与结构位置；分析低音线是判断和声句法的入口。</span></li><li id="ref-profile-profile-sangtong_six-p0076" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
 
 <div class="ocr-text">第二讲低音部的写作与它的<br>
 十种形式<br>
@@ -131,7 +126,7 @@
 ![桑桐《和声学专题六讲》 PDF p.104（整页影印）](../assets/books/sangtong_six/p0104.jpg)
 
 <!-- MANUAL-REFS:p0104 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-fixed-bass-p0104" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-fixed-bass">延长、层次与曲式 · prolongation.fixed-bass</a><br><span class="ref-text">手册提炼：固定低音反复同一短小低音模式，上方声部作连续发展与变奏；这种重复把局部和声组织成可延长的结构层。</span></li><li id="ref-profile-profile-sangtong_six-p0104" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-fixed-bass-p0104" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-fixed-bass">延长、层次与曲式 / prolongation.fixed-bass</a><br><span class="ref-text">手册提炼：固定低音反复同一短小低音模式，上方声部作连续发展与变奏；这种重复把局部和声组织成可延长的结构层。</span></li><li id="ref-profile-profile-sangtong_six-p0104" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
 
 <div class="ocr-text">舞剧《红色娘子军》<br>
 例19（三）<br>
@@ -157,7 +152,7 @@
 ![桑桐《和声学专题六讲》 PDF p.123（整页影印）](../assets/books/sangtong_six/p0123.jpg)
 
 <!-- MANUAL-REFS:p0123 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-multiple-solutions-p0123" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-multiple-solutions">声部进行与不协和解决 · voice-leading.multiple-solutions</a><br><span class="ref-text">手册提炼：同一旋律与低音可有多条合格的四部写法；语法约束限定可行域，并不产生唯一正确答案。</span></li><li id="ref-prose-cite-sangtong_six-p0123-1-p0123" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_six-p0123-1">手册正文引用</a><br><span class="ref-text">同一旋律与低音通常存在多条合格四部写法；语法约束限定可行域，而不是产生唯一答案（桑桐《和声学专题六讲》PDF p.123、斯波索宾上册答案 PDF p.2、《概述》PDF p.600）。</span></li><li id="ref-profile-profile-sangtong_six-p0123" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-multiple-solutions-p0123" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-multiple-solutions">声部进行与不协和解决 / voice-leading.multiple-solutions</a><br><span class="ref-text">手册提炼：同一旋律与低音可有多条合格的四部写法；语法约束限定可行域，并不产生唯一正确答案。</span></li><li id="ref-prose-cite-sangtong_six-p0123-1-p0123" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_six-p0123-1">手册正文引用</a><br><span class="ref-text">同一旋律与低音通常存在多条合格四部写法；语法约束限定可行域；同一输入通常有多条合格写法（桑桐《和声学专题六讲》PDF p.123、斯波索宾上册答案 PDF p.2、《概述》PDF p.600）。</span></li><li id="ref-profile-profile-sangtong_six-p0123" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
 
 <div class="ocr-text">学生的对位技巧。这种方法也适用于和声的教学，在和声的写作<br>
 实习中，进行变奏性写作的练习也可以具有下述两方面的作用：<br>
@@ -195,7 +190,7 @@
 ![桑桐《和声学专题六讲》 PDF p.185（整页影印）](../assets/books/sangtong_six/p0185.jpg)
 
 <!-- MANUAL-REFS:p0185 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-chromaticism-nineteenth-century-complexity-p0185" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-chromaticism-nineteenth-century-complexity">半音化与变化和弦 · chromaticism.nineteenth-century-complexity</a><br><span class="ref-text">手册提炼：19 世纪后期起，表现需求推动和弦结构复杂化：高度叠置、附加音、非三度叠置与复合和弦共同扩大色彩与紧张度。</span></li><li id="ref-claim-atonal-chord-material-p0185" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-chord-material">无调性与自由音高组织 · atonal.chord-material</a><br><span class="ref-text">手册提炼：后调性和弦不再只按三度叠置；三度/六度、四度/五度、二度/七度都可作为构建和弦的音程材料。</span></li><li id="ref-profile-profile-sangtong_six-p0185" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-chromaticism-nineteenth-century-complexity-p0185" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-chromaticism-nineteenth-century-complexity">半音化与变化和弦 / chromaticism.nineteenth-century-complexity</a><br><span class="ref-text">手册提炼：19 世纪后期起，表现需求推动和弦结构复杂化：高度叠置、附加音、非三度叠置与复合和弦共同扩大色彩与紧张度。</span></li><li id="ref-claim-atonal-chord-material-p0185" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-chord-material">无调性与自由音高组织 / atonal.chord-material</a><br><span class="ref-text">手册提炼：后调性和弦不再只按三度叠置；三度/六度、四度/五度、二度/七度都可作为构建和弦的音程材料。</span></li><li id="ref-profile-profile-sangtong_six-p0185" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
 
 <div class="ocr-text">第四讲复合和弦的运用<br>
 从十九世纪后期起，在外国音乐创作中，由于题材范围的扩<br>
@@ -227,7 +222,7 @@
 ![桑桐《和声学专题六讲》 PDF p.225（整页影印）](../assets/books/sangtong_six/p0225.jpg)
 
 <!-- MANUAL-REFS:p0225 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-compound-chord-precursor-p0225" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-compound-chord-precursor">无调性与自由音高组织 · atonal.compound-chord-precursor</a><br><span class="ref-text">手册提炼：复合和弦把不同根音/结构的和弦同时叠合，可产生复合调性与高密度音响；贝多芬的复调化写法已显示其先声。</span></li><li id="ref-profile-profile-sangtong_six-p0225" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-compound-chord-precursor-p0225" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-compound-chord-precursor">无调性与自由音高组织 / atonal.compound-chord-precursor</a><br><span class="ref-text">手册提炼：复合和弦把不同根音/结构的和弦同时叠合，可产生复合调性与高密度音响；贝多芬的复调化写法已显示其先声。</span></li><li id="ref-profile-profile-sangtong_six-p0225" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
 
 <div class="ocr-text">格里格《抒情曲》<br>
 例39<br>
@@ -260,7 +255,7 @@
 ![桑桐《和声学专题六讲》 PDF p.236（整页影印）](../assets/books/sangtong_six/p0236.jpg)
 
 <!-- MANUAL-REFS:p0236 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-beethoven-functional-base-p0236" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-beethoven-functional-base">曲式中的和声策略 · form.beethoven-functional-base</a><br><span class="ref-text">手册提炼：贝多芬的和声建立在大小调功能体系上；其结构作用来自扩大对比、延迟与调性布局，同时保留调性中心。</span></li><li id="ref-profile-profile-sangtong_six-p0236" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-beethoven-functional-base-p0236" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-beethoven-functional-base">曲式中的和声策略 / form.beethoven-functional-base</a><br><span class="ref-text">手册提炼：贝多芬的和声建立在大小调功能体系上；其结构作用来自扩大对比、延迟与调性布局，同时保留调性中心。</span></li><li id="ref-profile-profile-sangtong_six-p0236" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
 
 <div class="ocr-text">第五讲贝多芬的和声手法<br>
 及其对比性处理<br>
@@ -293,7 +288,7 @@
 ![桑桐《和声学专题六讲》 PDF p.245（整页影印）](../assets/books/sangtong_six/p0245.jpg)
 
 <!-- MANUAL-REFS:p0245 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-sonata-conflict-p0245" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-sonata-conflict">曲式中的和声策略 · form.sonata-conflict</a><br><span class="ref-text">手册提炼：奏鸣曲呈示部建立主调与副调的主题/调性冲突，展开部扩大不稳定，再现部把副调主题带回主调解决冲突。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-sonata-conflict-p0245" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-sonata-conflict">曲式中的和声策略 / form.sonata-conflict</a><br><span class="ref-text">手册提炼：奏鸣曲呈示部建立主调与副调的主题/调性冲突，展开部扩大不稳定，再现部把副调主题带回主调解决冲突。</span></li></ul></div>
 
 <div class="ocr-text">同的音乐形象。没有对比性的和声处理，也就没有戏剧性的发<br>
 展。戏剧性的和声效果，弹力性的和声节奏也都是以对比性的和<br>
@@ -329,7 +324,7 @@
 ![桑桐《和声学专题六讲》 PDF p.253（整页影印）](../assets/books/sangtong_six/p0253.jpg)
 
 <!-- MANUAL-REFS:p0253 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-function-sequence-p0253" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-function-sequence">自然音级功能：T–S–D · diatonic.function-sequence</a><br><span class="ref-text">手册提炼：功能和声的基本序列是稳定—不稳定—稳定，典型为 T–S–D–T；D–S 属特殊情况而非常规。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-function-sequence-p0253" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-function-sequence">自然音级功能：T–S–D / diatonic.function-sequence</a><br><span class="ref-text">手册提炼：功能和声的基本序列是稳定—不稳定—稳定，典型为 T–S–D–T；D–S 属特殊情况。</span></li></ul></div>
 
 <div class="ocr-text">弦的分解所构成的音调，在第十小节内声部的“叹息”音调，使<br>
 和声从V，进入到V。（见例13的第九、第十小节）。在第九小<br>
@@ -368,7 +363,7 @@ V -—V<br>
 ![桑桐《和声学专题六讲》 PDF p.265（整页影印）](../assets/books/sangtong_six/p0265.jpg)
 
 <!-- MANUAL-REFS:p0265 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-development-tonal-plan-p0265" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-development-tonal-plan">曲式中的和声策略 · form.development-tonal-plan</a><br><span class="ref-text">手册提炼：奏鸣曲式展开部的调性布局同时影响主题发展与结构分段；调性变化参与大型结构的成立。</span></li><li id="ref-claim-form-development-conflict-p0265" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-development-conflict">曲式中的和声策略 · form.development-conflict</a><br><span class="ref-text">手册提炼：贝多芬把展开部扩展为奏鸣曲式的戏剧重心：其规模、矛盾、动力与调性不稳定性共同形成结构张力。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-development-tonal-plan-p0265" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-development-tonal-plan">曲式中的和声策略 / form.development-tonal-plan</a><br><span class="ref-text">手册提炼：奏鸣曲式展开部的调性布局同时影响主题发展与结构分段；调性变化参与大型结构的成立。</span></li><li id="ref-claim-form-development-conflict-p0265" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-development-conflict">曲式中的和声策略 / form.development-conflict</a><br><span class="ref-text">手册提炼：贝多芬把展开部扩展为奏鸣曲式的戏剧重心：其规模、矛盾、动力与调性不稳定性共同形成结构张力。</span></li></ul></div>
 
 <div class="ocr-text">的大致情况与中部的三种不同的调性处理方法的介绍。<br>
 在作品内一个部分与另一个部分之间的和声对比性处理方面<br>
@@ -406,7 +401,7 @@ V -—V<br>
 ![桑桐《和声学专题六讲》 PDF p.281（整页影印）](../assets/books/sangtong_six/p0281.jpg)
 
 <!-- MANUAL-REFS:p0281 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_six-p0281" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_six-p0281" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
 
 <div class="ocr-text">创作中如何运用和声的不同方面来为音乐内容的表现、艺术形式<br>
 的完整这些要求服务，是我们学习和声写作中要充分加以研究的<br>
@@ -441,7 +436,7 @@ V -—V<br>
 ![桑桐《和声学专题六讲》 PDF p.310（整页影印）](../assets/books/sangtong_six/p0310.jpg)
 
 <!-- MANUAL-REFS:p0310 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-phrase-pair-p0310" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-phrase-pair">终止式 · cadence.phrase-pair</a><br><span class="ref-text">手册提炼：典型乐段由两个终止强度不同的乐句构成，常见布局为 HC→PAC/IAC 或 IAC→PAC。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-phrase-pair-p0310" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-phrase-pair">终止式 / cadence.phrase-pair</a><br><span class="ref-text">手册提炼：典型乐段由两个终止强度不同的乐句构成，常见布局为 HC→PAC/IAC 或 IAC→PAC。</span></li></ul></div>
 
 <div class="ocr-text">例19是一个平行乐段，前后两个乐句之间采用侵入终止的处<br>
 理方法。和声进行根据音乐的分句结构，也分为许多小的组合。<br>
@@ -475,7 +470,7 @@ V -—V<br>
 ![桑桐《和声学专题六讲》 PDF p.334（整页影印）](../assets/books/sangtong_six/p0334.jpg)
 
 <!-- MANUAL-REFS:p0334 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-function-color-history-p0334" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-function-color-history">色彩和声与调式色彩 · color-harmony.function-color-history</a><br><span class="ref-text">手册提炼：功能和色彩是同一和弦的两种作用；历史上色彩作用增强，会相对削弱功能联系，两类作用仍可并存。</span></li><li id="ref-profile-profile-sangtong_six-p0334" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-function-color-history-p0334" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-function-color-history">色彩和声与调式色彩 / color-harmony.function-color-history</a><br><span class="ref-text">手册提炼：功能和色彩是同一和弦的两种作用；历史上色彩作用增强，会相对削弱功能联系，两类作用仍可并存。</span></li><li id="ref-profile-profile-sangtong_six-p0334" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐六讲</a><br><span class="ref-text">手册将本页列为《桑桐六讲》代表页；该书定位：从创作写法出发的专题研究：衬托声部、低音十型、和声变奏、复合和弦、贝多芬对比处理，以及稳定/紧张度/节奏/功能—色彩四种关系。</span></li></ul></div>
 
 <div class="ocr-text">四、和声作用的功能性与色彩性的关系<br>
 和声的功能与色彩是和声的两种不同的作用，它们是大小调<br>

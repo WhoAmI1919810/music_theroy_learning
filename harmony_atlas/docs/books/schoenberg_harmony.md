@@ -1,15 +1,10 @@
 # 勋伯格《和声学》
 
 > **PDF 文件**：`勋伯格《勋伯格和声学》.pdf`  
-> **物理页数**：264（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.93  
-> **字符数**：140345
+> **总页数**：264  
+> **引用页**：23
 
-本文件收录**理论手册实际引用的 23 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.14](#p0014) · [p.24](#p0024) · [p.25](#p0025) · [p.37](#p0037) · [p.45](#p0045) · [p.59](#p0059) · [p.79](#p0079) · [p.80](#p0080) · [p.81](#p0081) · [p.82](#p0082) · [p.100](#p0100) · [p.102](#p0102) · [p.107](#p0107) · [p.115](#p0115) · [p.146](#p0146) · [p.154](#p0154) · [p.155](#p0155) · [p.157](#p0157) · [p.202](#p0202) · [p.203](#p0203) · [p.218](#p0218) · [p.220](#p0220) · [p.247](#p0247)
+**快速跳页**：[p.14](#p0014) [p.24](#p0024) [p.25](#p0025) [p.37](#p0037) [p.45](#p0045) [p.59](#p0059) [p.79](#p0079) [p.80](#p0080) [p.81](#p0081) [p.82](#p0082) [p.100](#p0100) [p.102](#p0102) [p.107](#p0107) [p.115](#p0115) [p.146](#p0146) [p.154](#p0154) [p.155](#p0155) [p.157](#p0157) [p.202](#p0202) [p.203](#p0203) [p.218](#p0218) [p.220](#p0220) [p.247](#p0247)
 
 ---
 
@@ -20,7 +15,7 @@
 ![勋伯格《和声学》 PDF p.14（整页影印）](../assets/books/schoenberg_harmony/p0014.jpg)
 
 <!-- MANUAL-REFS:p0014 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-triad-construction-p0014" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-triad-construction">三和弦与七和弦（前置速查） · triad.construction</a><br><span class="ref-text">手册提炼：三和弦由根音、三音、五音按三度叠置；三度与五度的性质决定大、小、减、增四类结构。</span></li><li id="ref-claim-diatonic-tonic-subdominant-dominant-p0014" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-tonic-subdominant-dominant">自然音级功能：T–S–D · diatonic.tonic-subdominant-dominant</a><br><span class="ref-text">手册提炼：大调 I、IV、V 分别承担主、下属、属的核心功能，其他自然三和弦按共同音与倾向归入功能组。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-triad-construction-p0014" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-triad-construction">三和弦与七和弦（前置速查） / triad.construction</a><br><span class="ref-text">手册提炼：三和弦由根音、三音、五音按三度叠置；三度与五度的性质决定大、小、减、增四类结构。</span></li><li id="ref-claim-diatonic-tonic-subdominant-dominant-p0014" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-tonic-subdominant-dominant">自然音级功能：T–S–D / diatonic.tonic-subdominant-dominant</a><br><span class="ref-text">手册提炼：大调 I、IV、V 分别承担主、下属、属的核心功能，其他自然三和弦按共同音与倾向归入功能组。</span></li></ul></div>
 
 <div class="ocr-text">第一章大调音阶的自然音和弦<br>
 在C大调音阶中可用自然音阶的音构成下列三和弦：<br>
@@ -65,7 +60,7 @@ V用“属"(Dominant)，对IV用“下属"(Sub-Dominant)，对IⅡI用“中1<br
 ![勋伯格《和声学》 PDF p.24（整页影印）](../assets/books/schoenberg_harmony/p0024.jpg)
 
 <!-- MANUAL-REFS:p0024 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-dissonance-preparation-p0024" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-dissonance-preparation">声部进行与不协和解决 · voice-leading.dissonance-preparation</a><br><span class="ref-text">手册提炼：不协和音应在前一和弦中作为协和音出现，并在同一人声部进入下一和弦的不协和位置，随后按倾向解决；这使不协和成为可追踪的声部事件。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0024" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-dissonance-preparation-p0024" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-dissonance-preparation">声部进行与不协和解决 / voice-leading.dissonance-preparation</a><br><span class="ref-text">手册提炼：不协和音应在前一和弦中作为协和音出现，并在同一人声部进入下一和弦的不协和位置，随后按倾向解决；这使不协和成为可追踪的声部事件。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0024" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
 
 <div class="ocr-text">11<br>
 时，一有机会就回到原先的排列。<br>
@@ -121,7 +116,7 @@ VIIIII<br>
 ![勋伯格《和声学》 PDF p.25（整页影印）](../assets/books/schoenberg_harmony/p0025.jpg)
 
 <!-- MANUAL-REFS:p0025 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-interval-inversion-p0025" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-interval-inversion">音程、音高集合与音名拼写 · interval.inversion</a><br><span class="ref-text">手册提炼：音程转位会改变度数，但保持两音的等音音高关系，是拼写、和弦转位与集合运算的共同前提。</span></li><li id="ref-claim-inversion-bass-function-p0025" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-function">转位、低音与和声节奏 · inversion.bass-function</a><br><span class="ref-text">手册提炼：转位由低音是否为根音决定；低音改变会削弱根音支持，并改变和弦的连接与结构功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-interval-inversion-p0025" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-interval-inversion">音程、音高集合与音名拼写 / interval.inversion</a><br><span class="ref-text">手册提炼：音程转位会改变度数，但保持两音的等音音高关系，是拼写、和弦转位与集合运算的共同前提。</span></li><li id="ref-claim-inversion-bass-function-p0025" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-function">转位、低音与和声节奏 / inversion.bass-function</a><br><span class="ref-text">手册提炼：转位由低音是否为根音决定；低音改变会削弱根音支持，并改变和弦的连接与结构功能。</span></li></ul></div>
 
 <div class="ocr-text">12<br>
 目前在VII之后只能出现IⅡI，VII之前只能是IV或。在学生熟悉了<br>
@@ -166,7 +161,7 @@ ofthe sixth)。如果六和弦的最低音被转位，五度音便成为最低�
 ![勋伯格《和声学》 PDF p.37（整页影印）](../assets/books/schoenberg_harmony/p0037.jpg)
 
 <!-- MANUAL-REFS:p0037 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-v7-resolution-p0037" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-v7-resolution">属功能与属七解决 · dominant.v7-resolution</a><br><span class="ref-text">手册提炼：属七解决的基本声部规则是导音上行到主音、七音下行到三级；外声部导音尤其应上行。</span></li><li id="ref-claim-voice-leading-leading-tone-p0037" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-leading-tone">声部进行与不协和解决 · voice-leading.leading-tone</a><br><span class="ref-text">手册提炼：导音具有上行到主音的强烈倾向；当它位于外声部时，这一解决要求尤其严格。</span></li><li id="ref-claim-seventh-general-resolution-p0037" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 · seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-v7-resolution-p0037" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-v7-resolution">属功能与属七解决 / dominant.v7-resolution</a><br><span class="ref-text">手册提炼：属七解决的基本声部规则是导音上行到主音、七音下行到三级；外声部导音尤其应上行。</span></li><li id="ref-claim-voice-leading-leading-tone-p0037" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-leading-tone">声部进行与不协和解决 / voice-leading.leading-tone</a><br><span class="ref-text">手册提炼：导音具有上行到主音的强烈倾向；当它位于外声部时，这一解决要求尤其严格。</span></li><li id="ref-claim-seventh-general-resolution-p0037" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 / seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li></ul></div>
 
 <div class="ocr-text">24<br>
 [31】<br>
@@ -235,7 +230,7 @@ IV7的f便必须重复，于是便省去三度音或五度音(31e)。31i中是VI
 ![勋伯格《和声学》 PDF p.45（整页影印）](../assets/books/schoenberg_harmony/p0045.jpg)
 
 <!-- MANUAL-REFS:p0045 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-transposition-p0045" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-transposition">模进与五度循环 · sequence.transposition</a><br><span class="ref-text">手册提炼：模进把同一和声单元整体移位，可保持局部连接语法，同时累积离开原调的压力。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-transposition-p0045" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-transposition">模进与五度循环 / sequence.transposition</a><br><span class="ref-text">手册提炼：模进把同一和声单元整体移位，可保持局部连接语法，同时累积离开原调的压力。</span></li></ul></div>
 
 <div class="ocr-text">32<br>
 【401 】<br>
@@ -274,7 +269,7 @@ V<br>
 ![勋伯格《和声学》 PDF p.59（整页影印）](../assets/books/schoenberg_harmony/p0059.jpg)
 
 <!-- MANUAL-REFS:p0059 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-root-motion-fourth-up-p0059" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-root-motion-fourth-up">自然音级功能：T–S–D · root-motion.fourth-up</a><br><span class="ref-text">手册提炼：根音向上四度的进行具有最强的功能推进力；新根音把前一和弦根音纳入自身结构，从听感上提升其功能等级。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0059" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-root-motion-fourth-up-p0059" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-root-motion-fourth-up">自然音级功能：T–S–D / root-motion.fourth-up</a><br><span class="ref-text">手册提炼：根音向上四度的进行具有最强的功能推进力；新根音把前一和弦根音纳入自身结构，从听感上提升其功能等级。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0059" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
 
 <div class="ocr-text">第四章关于获得较好和声进行的一<br>
 些提示；关于两个外声部旋律的处<br>
@@ -313,7 +308,7 @@ V<br>
 ![勋伯格《和声学》 PDF p.79（整页影印）](../assets/books/schoenberg_harmony/p0079.jpg)
 
 <!-- MANUAL-REFS:p0079 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0079" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 · modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0079" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 / modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li></ul></div>
 
 <div class="ocr-text">第六章  转 调<br>
 我们已经看到，终止式是一种增强调性的手段；转调的目的则是<br>
@@ -358,7 +353,7 @@ C、F、B、E等等，形成某些人称之为“四度循环”的系列，这�
 ![勋伯格《和声学》 PDF p.80（整页影印）](../assets/books/schoenberg_harmony/p0080.jpg)
 
 <!-- MANUAL-REFS:p0080 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-distance-p0080" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-distance">转调体系：类型、距离与确认 · modulation.distance</a><br><span class="ref-text">手册提炼：调性远近应综合调号、共同和弦、主音距离与转调方法来判定，不能只看调号差。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-distance-p0080" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-distance">转调体系：类型、距离与确认 / modulation.distance</a><br><span class="ref-text">手册提炼：调性远近应综合调号、共同和弦、主音距离与转调方法来判定，不能只看调号差。</span></li></ul></div>
 
 <div class="ocr-text">67<br>
 名称毫无意义，因为五度向一个方向进行便是向另一方向进行的四度，<br>
@@ -396,7 +391,7 @@ C</div>
 ![勋伯格《和声学》 PDF p.81（整页影印）](../assets/books/schoenberg_harmony/p0081.jpg)
 
 <!-- MANUAL-REFS:p0081 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-common-chord-p0081" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-common-chord">中介和弦与转调 · pivot.common-chord</a><br><span class="ref-text">手册提炼：中介和弦转调以两调共有的和弦为连接点；同一音集从旧调功能重释为新调功能，再由新调的属—主或终止式确认。</span></li><li id="ref-claim-pivot-neutral-chord-double-label-p0081" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-neutral-chord-double-label">中介和弦与转调 · pivot.neutral-chord-double-label</a><br><span class="ref-text">手册提炼：转调初期以两调共同的中立和弦为媒介，并对其作双重功能标记；随后进入新调属和弦，再用终止式确认新调。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0081" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-common-chord-p0081" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-common-chord">中介和弦与转调 / pivot.common-chord</a><br><span class="ref-text">手册提炼：中介和弦转调以两调共有的和弦为连接点；同一音集从旧调功能重释为新调功能，再由新调的属—主或终止式确认。</span></li><li id="ref-claim-pivot-neutral-chord-double-label-p0081" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-neutral-chord-double-label">中介和弦与转调 / pivot.neutral-chord-double-label</a><br><span class="ref-text">手册提炼：转调初期以两调共同的中立和弦为媒介，并对其作双重功能标记；随后进入新调属和弦，再用终止式确认新调。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0081" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
 
 <div class="ocr-text">68<br>
 【106】<br>
@@ -469,7 +464,7 @@ e小调，或至少是那个方向的调了。<br>
 ![勋伯格《和声学》 PDF p.82（整页影印）](../assets/books/schoenberg_harmony/p0082.jpg)
 
 <!-- MANUAL-REFS:p0082 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-neutral-chord-double-label-p0082" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-neutral-chord-double-label">中介和弦与转调 · pivot.neutral-chord-double-label</a><br><span class="ref-text">手册提炼：转调初期以两调共同的中立和弦为媒介，并对其作双重功能标记；随后进入新调属和弦，再用终止式确认新调。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0082" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-neutral-chord-double-label-p0082" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-neutral-chord-double-label">中介和弦与转调 / pivot.neutral-chord-double-label</a><br><span class="ref-text">手册提炼：转调初期以两调共同的中立和弦为媒介，并对其作双重功能标记；随后进入新调属和弦，再用终止式确认新调。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0082" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
 
 <div class="ocr-text">69<br>
 选，但另两个和弦也适于用来实现转调，特别是VⅡI。为了使新调的出<br>
@@ -539,7 +534,7 @@ f<br>
 ![勋伯格《和声学》 PDF p.100（整页影印）](../assets/books/schoenberg_harmony/p0100.jpg)
 
 <!-- MANUAL-REFS:p0100 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-definition-p0100" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-definition">副属和弦与离调 · secondary-dominant.definition</a><br><span class="ref-text">手册提炼：副属和弦把调内某一大三或小三和弦临时当主，以 V/x 或 vii°/x 加强它而不改变全局主调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-definition-p0100" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-definition">副属和弦与离调 / secondary-dominant.definition</a><br><span class="ref-text">手册提炼：副属和弦把调内某一大三或小三和弦临时当主，以 V/x 或 vii°/x 加强它而不改变全局主调。</span></li></ul></div>
 
 <div class="ocr-text">87<br>
 1)<br>
@@ -590,7 +585,7 @@ V<br>
 ![勋伯格《和声学》 PDF p.102（整页影印）](../assets/books/schoenberg_harmony/p0102.jpg)
 
 <!-- MANUAL-REFS:p0102 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-targets-p0102" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-targets">副属和弦与离调 · secondary-dominant.targets</a><br><span class="ref-text">手册提炼：除主和弦外，调内自然大三、小三和弦都可成为副属或副属七的临时主和弦。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-targets-p0102" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-targets">副属和弦与离调 / secondary-dominant.targets</a><br><span class="ref-text">手册提炼：除主和弦外，调内自然大三、小三和弦都可成为副属或副属七的临时主和弦。</span></li></ul></div>
 
 <div class="ocr-text">89<br>
 B<br>
@@ -643,7 +638,7 @@ ppbb<br>
 ![勋伯格《和声学》 PDF p.107（整页影印）](../assets/books/schoenberg_harmony/p0107.jpg)
 
 <!-- MANUAL-REFS:p0107 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-usage-p0107" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-usage">副属和弦与离调 · secondary-dominant.usage</a><br><span class="ref-text">手册提炼：副属和弦可用于任何能被自然音级目标和弦接收的位置，但实际用法受根音进行与不协和音处理约束。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0107" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-usage-p0107" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-usage">副属和弦与离调 / secondary-dominant.usage</a><br><span class="ref-text">手册提炼：副属和弦可用于任何能被自然音级目标和弦接收的位置，但实际用法受根音进行与不协和音处理约束。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0107" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
 
 <div class="ocr-text">94<br>
 指导规则<br>
@@ -689,7 +684,7 @@ V级上的人为小三和弦如例中所示，特别适于用来引人下属领<
 ![勋伯格《和声学》 PDF p.115（整页影印）](../assets/books/schoenberg_harmony/p0115.jpg)
 
 <!-- MANUAL-REFS:p0115 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-wandering-chords-p0115" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-wandering-chords">功能网与功能转换 · function-network.wandering-chords</a><br><span class="ref-text">手册提炼：游移和弦不固定属于某一调，其功能由前后和弦决定，并可在多个方向与远关系调之间连接；同一和弦因此可被重新解释。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0115" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-wandering-chords-p0115" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-wandering-chords">功能网与功能转换 / function-network.wandering-chords</a><br><span class="ref-text">手册提炼：游移和弦不固定属于某一调，其功能由前后和弦决定，并可在多个方向与远关系调之间连接；同一和弦因此可被重新解释。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0115" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
 
 <div class="ocr-text">102<br>
 小调<br>
@@ -766,7 +761,7 @@ b<br>
 ![勋伯格《和声学》 PDF p.146（整页影印）](../assets/books/schoenberg_harmony/p0146.jpg)
 
 <!-- MANUAL-REFS:p0146 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-neapolitan-definition-p0146" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-definition">拿波里和弦（♭II） · neapolitan.definition</a><br><span class="ref-text">手册提炼：拿波里和弦是降低二级音上建立的大三和弦，常以第一转位出现并承担属前功能。</span></li><li id="ref-claim-neapolitan-resolution-p0146" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-resolution">拿波里和弦（♭II） · neapolitan.resolution</a><br><span class="ref-text">手册提炼：拿波里的 ♭2 通常下行到导音，再进入属；应避免在它后面接 iv 或 ii。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-neapolitan-definition-p0146" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-definition">拿波里和弦（♭II） / neapolitan.definition</a><br><span class="ref-text">手册提炼：拿波里和弦是降低二级音上建立的大三和弦，常以第一转位出现并承担属前功能。</span></li><li id="ref-claim-neapolitan-resolution-p0146" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-resolution">拿波里和弦（♭II） / neapolitan.resolution</a><br><span class="ref-text">手册提炼：拿波里的 ♭2 通常下行到导音，再进入属；应避免在它后面接 iv 或 ii。</span></li></ul></div>
 
 <div class="ocr-text">133<br>
 和接受降低根音的理论相违背的，是那不勒斯六和弦使用的方式。<br>
@@ -799,7 +794,7 @@ d)<br>
 ![勋伯格《和声学》 PDF p.154（整页影印）](../assets/books/schoenberg_harmony/p0154.jpg)
 
 <!-- MANUAL-REFS:p0154 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-enharmonic-same-sound-p0154" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-same-sound">等音转调 · enharmonic.same-sound</a><br><span class="ref-text">手册提炼：同一音响可用不同方式记谱；当同一和弦被等音重释为新调中的属、导或增六功能时，记谱改变对应功能归属。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0154" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-enharmonic-same-sound-p0154" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-same-sound">等音转调 / enharmonic.same-sound</a><br><span class="ref-text">手册提炼：同一音响可用不同方式记谱；当同一和弦被等音重释为新调中的属、导或增六功能时，记谱改变对应功能归属。</span></li><li id="ref-profile-profile-schoenberg_harmony-p0154" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 勋伯格和声学</a><br><span class="ref-text">手册将本页列为《勋伯格和声学》代表页；该书定位：功能与表现性和声的理论解释，强调倾向、预备与解决、根音进行、转调的双重标记以及游移和弦的多义性。</span></li></ul></div>
 
 <div class="ocr-text">141<br>
 解决到大调，这对大调和小调的连接十分有利。学生可在转调中利用<br>
@@ -838,7 +833,7 @@ II C大调<br>
 ![勋伯格《和声学》 PDF p.155（整页影印）](../assets/books/schoenberg_harmony/p0155.jpg)
 
 <!-- MANUAL-REFS:p0155 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diminished-seventh-enharmonic-p0155" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-enharmonic">减七和弦与等音网络 · diminished-seventh.enharmonic</a><br><span class="ref-text">手册提炼：减七和弦由等分小三度构成，只有三种不同音响；每个音响可等音重写为四个不同根音的减七。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diminished-seventh-enharmonic-p0155" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-enharmonic">减七和弦与等音网络 / diminished-seventh.enharmonic</a><br><span class="ref-text">手册提炼：减七和弦由等分小三度构成，只有三种不同音响；每个音响可等音重写为四个不同根音的减七。</span></li></ul></div>
 
 <div class="ocr-text">142<br>
 【182】<br>
@@ -891,7 +886,7 @@ II—V、II—I、II—III(例 182e、f、g);<br>
 ![勋伯格《和声学》 PDF p.157（整页影印）](../assets/books/schoenberg_harmony/p0157.jpg)
 
 <!-- MANUAL-REFS:p0157 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-definition-p0157" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-definition">增六和弦 · augmented-sixth.definition</a><br><span class="ref-text">手册提炼：增六和弦以增六度音程半音向外解决到属音，是强属前和弦，包含意大利、法国、德国三类常见形态。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-definition-p0157" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-definition">增六和弦 / augmented-sixth.definition</a><br><span class="ref-text">手册提炼：增六和弦以增六度音程半音向外解决到属音，是强属前和弦，包含意大利、法国、德国三类常见形态。</span></li></ul></div>
 
 <div class="ocr-text">144<br>
 音),因此它与增六五和弦的关系就像VII上的减三和弦和Vz或者和它<br>
@@ -927,7 +922,7 @@ VI</div>
 ![勋伯格《和声学》 PDF p.202（整页影印）](../assets/books/schoenberg_harmony/p0202.jpg)
 
 <!-- MANUAL-REFS:p0202 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-pac-iac-p0202" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-pac-iac">终止式 · cadence.pac-iac</a><br><span class="ref-text">手册提炼：完满正格终止由原位属到原位主、且主音位于最高声部构成；其余 V–I 多为不完满正格终止。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-pac-iac-p0202" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-pac-iac">终止式 / cadence.pac-iac</a><br><span class="ref-text">手册提炼：完满正格终止由原位属到原位主、且主音位于最高声部构成；其余 V–I 多为不完满正格终止。</span></li></ul></div>
 
 <div class="ocr-text">189<br>
 学生应尽可能用不同的旋律做圣咏配和声的练习。我建议同一练<br>
@@ -971,7 +966,7 @@ c)用变化音(副属和弦、小下属关系，等等)。<br>
 ![勋伯格《和声学》 PDF p.203（整页影印）](../assets/books/schoenberg_harmony/p0203.jpg)
 
 <!-- MANUAL-REFS:p0203 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-half-plagal-deceptive-p0203" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-half-plagal-deceptive">终止式 · cadence.half-plagal-deceptive</a><br><span class="ref-text">手册提炼：半终止停在属功能，变格终止为 IV–I，阻碍进行为 V–vi；三者收束强度与结构作用不同。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-half-plagal-deceptive-p0203" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-half-plagal-deceptive">终止式 / cadence.half-plagal-deceptive</a><br><span class="ref-text">手册提炼：半终止停在属功能，变格终止为 IV–I，阻碍进行为 V–vi；三者收束强度与结构作用不同。</span></li></ul></div>
 
 <div class="ocr-text">190<br>
 1.不精确移位。<br>
@@ -1017,7 +1012,7 @@ b）用较不典型的和弦系列来代替上面那些不同的和弦系列，�
 ![勋伯格《和声学》 PDF p.218（整页影印）](../assets/books/schoenberg_harmony/p0218.jpg)
 
 <!-- MANUAL-REFS:p0218 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-seventh-ninth-composite-p0218" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-ninth-composite">七和弦、九和弦与不协和等级 · seventh.ninth-composite</a><br><span class="ref-text">手册提炼：属九和弦在属功能上叠入下属功能因素，形成复合功能；九音通常不可省略并下行解决。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-seventh-ninth-composite-p0218" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-ninth-composite">七和弦、九和弦与不协和等级 / seventh.ninth-composite</a><br><span class="ref-text">手册提炼：属九和弦在属功能上叠入下属功能因素，形成复合功能；九音通常不可省略并下行解决。</span></li></ul></div>
 
 <div class="ocr-text">205<br>
 们也可用跳进离开不协和音，但这却走得太远了。<br>
@@ -1064,7 +1059,7 @@ a)<br>
 ![勋伯格《和声学》 PDF p.220（整页影印）](../assets/books/schoenberg_harmony/p0220.jpg)
 
 <!-- MANUAL-REFS:p0220 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-late-tonal-p0220" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-late-tonal">色彩和声与调式色彩 · color-harmony.late-tonal</a><br><span class="ref-text">手册提炼：晚期调性和声通过六度替代属和弦、变化中音、功能九和弦、三度扩张与色彩性连续不断削弱传统功能边界。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-late-tonal-p0220" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-late-tonal">色彩和声与调式色彩 / color-harmony.late-tonal</a><br><span class="ref-text">手册提炼：晚期调性和声通过六度替代属和弦、变化中音、功能九和弦、三度扩张与色彩性连续不断削弱传统功能边界。</span></li></ul></div>
 
 <div class="ocr-text">第十六章扩大这个体系的一些增补的观念<br>
 三和弦、七和弦及九和弦的变化<br>
@@ -1101,7 +1096,7 @@ a)<br>
 ![勋伯格《和声学》 PDF p.247（整页影印）](../assets/books/schoenberg_harmony/p0247.jpg)
 
 <!-- MANUAL-REFS:p0247 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-symmetry-whole-tone-p0247" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-symmetry-whole-tone">对称音阶与有限移位 · symmetry.whole-tone</a><br><span class="ref-text">手册提炼：全音阶把八度等分为六个全音，只有两种不同组成音的移位，缺乏导音与纯五度，因而削弱功能调性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-symmetry-whole-tone-p0247" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-symmetry-whole-tone">对称音阶与有限移位 / symmetry.whole-tone</a><br><span class="ref-text">手册提炼：全音阶把八度等分为六个全音，只有两种不同组成音的移位，缺乏导音与纯五度，因而削弱功能调性。</span></li></ul></div>
 
 <div class="ocr-text">第十七章全音音阶及其五音和六音和弦<br>
 近年来，在现代作曲家的作品中，愈来愈多地出现一个等距离的<br>

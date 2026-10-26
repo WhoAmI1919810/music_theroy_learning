@@ -1,34 +1,33 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>桑桐《半音化的历史演进》</title><style>
-:root{--bg:#f1ede4;--paper:#fffdf8;--ink:#1c242d;--muted:#68727c;--line:#d7cdbd;--accent:#9b5b21;--wash:#f7f2e8}
-*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Serif SC","Source Han Serif SC","Songti SC",serif}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.layout{display:grid;grid-template-columns:230px minmax(0,980px);gap:28px;justify-content:center;max-width:1280px;margin:0 auto;padding:26px}
-aside{position:sticky;top:18px;align-self:start;max-height:calc(100vh - 36px);overflow:auto;padding:18px;background:rgba(255,253,248,.88);border:1px solid var(--line);border-radius:14px;font:13px/1.6 ui-sans-serif,"Microsoft YaHei",sans-serif}
-aside b{display:block;font-size:16px;margin-bottom:10px}aside .meta{color:var(--muted);margin-bottom:12px}.jump{display:flex;flex-wrap:wrap;gap:4px}.jump a{padding:3px 6px;border-radius:5px;background:var(--wash)}.jump a:hover{background:#eadfcd;text-decoration:none}
-main{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:38px 50px 70px;box-shadow:0 18px 50px rgba(58,45,28,.08)}
-h1,h2{font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;line-height:1.35}h1{margin:0 0 12px;font-size:30px}h2{font-size:19px;margin:0 0 14px;color:#4a3520}
-.book-head{border-bottom:2px solid var(--line);padding-bottom:24px;margin-bottom:28px}.book-head p{margin:8px 0}.book-head .hint{color:var(--muted)}
-.book-page{padding:26px 0 34px;border-bottom:1px solid var(--line);break-inside:avoid;page-break-inside:avoid;scroll-margin-top:18px}.page-image{display:block;background:#fff;border:1px solid #d9d4c9;border-radius:8px;padding:8px}.page-image img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}.page-image:hover{border-color:var(--accent)}
-.ocr-text{margin:15px 0 0;padding:13px 16px;background:var(--wash);border-left:3px solid #c6a679;color:#3d444b;font:14px/1.75 "Noto Sans SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
-.manual-refs{margin:14px 0 0;padding:12px 15px;background:#f8f1e3;border:1px solid #d8c6a6;border-radius:8px;font:13px/1.65 "Noto Sans SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}.manual-refs strong{display:block;margin-bottom:5px;color:#6f461d}.manual-refs ul{margin:0;padding-left:20px}.manual-refs li{margin:6px 0}.manual-refs .ref-kind{display:inline-block;margin-right:5px;padding:0 5px;border-radius:999px;background:#e9d7b8;color:#704719;font-size:11px}.manual-refs .ref-text{color:var(--muted)}.back{display:inline-block;margin-top:20px;font:12px ui-sans-serif,sans-serif;color:var(--muted)}
-.manual-refs li{scroll-margin-top:18px}.manual-refs li:target{background:#eadfcd;border-radius:5px;outline:1px solid #c6a679;padding:4px 5px;margin-left:-5px}
-.index-table{width:100%;border-collapse:collapse;font:13px/1.55 ui-sans-serif,"Microsoft YaHei",sans-serif}.index-table th,.index-table td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.index-table th{background:var(--wash)}.index-table td:nth-child(3),.index-table td:nth-child(4){text-align:right}.index-note{color:var(--muted)}
-@media(max-width:820px){.layout{display:block;padding:10px}aside{position:relative;top:0;max-height:none;margin-bottom:10px}main{padding:24px 16px 50px;border-radius:12px}h1{font-size:25px}.book-page{padding:20px 0 26px}}
-@media print{aside{display:none}.layout{display:block;max-width:none;padding:0}main{border:0;box-shadow:none;padding:0}.book-page{border:0}.page-image{border:0;padding:0}.page-image img{max-height:245mm}.ocr-text{background:#fff;border-left:1px solid #999}body{background:#fff}}
+<meta name="theme-color" content="#f9f9f8"><title>桑桐《半音化的历史演进》</title><style>
+*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--theme-bg);color:var(--theme-text);font:15px/1.75 "Noto Serif SC","Source Han Serif SC","Songti SC",serif}
+a{color:var(--theme-gold);text-decoration:none}a:hover{text-decoration:underline}
+.layout{display:grid;grid-template-columns:220px minmax(0,980px);gap:32px;justify-content:center;max-width:1260px;margin:0 auto;padding:22px 0 56px}
+aside{position:sticky;top:calc(var(--music-site-nav-height,46px) + 12px);align-self:start;max-height:calc(100vh - var(--music-site-nav-height,46px) - 24px);overflow:auto;padding:0 16px 0 0;border:0;background:transparent;font:12px/1.6 var(--font-ui)}
+aside b{display:block;font-size:15px;margin-bottom:5px}aside .meta{color:var(--theme-muted);margin-bottom:10px}.jump{display:flex;flex-wrap:wrap;gap:3px 8px}.jump a{padding:3px 0;color:var(--theme-muted)}.jump a:hover{color:var(--theme-text);text-decoration:none}
+main{min-width:0;padding:10px 0 64px;border:0;background:transparent}
+h1,h2{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.35}h1{margin:0 0 8px;font-size:32px}h2{font-size:22px;margin:0 0 14px;color:var(--theme-text)}
+.book-head{border-bottom:.5px solid var(--theme-line-strong);padding-bottom:16px;margin-bottom:8px}.book-head p{margin:6px 0;color:var(--theme-soft)}
+.book-page{padding:24px 0 30px;border-bottom:.5px solid var(--theme-line);break-inside:avoid;page-break-inside:avoid;scroll-margin-top:calc(var(--music-site-nav-height,46px) + 14px)}
+.page-image{display:block;background:var(--sand-1);border:.5px solid var(--theme-line);padding:0}.page-image img{display:block;width:100%;height:auto}.page-image:hover{border-color:var(--theme-line-strong)}
+.ocr-text{margin:10px 0 0;padding:10px 0 0;border-top:.5px solid var(--theme-line);color:var(--theme-soft);font:12px/1.75 var(--font-ui);overflow-wrap:anywhere}
+.manual-refs{margin:12px 0 0;padding:10px 0 0;border-top:.5px solid var(--theme-line);font:12px/1.65 var(--font-ui);overflow-wrap:anywhere}.manual-refs strong{display:block;margin-bottom:5px;color:var(--theme-text)}.manual-refs ul{margin:0;padding-left:18px}.manual-refs li{margin:5px 0;scroll-margin-top:calc(var(--music-site-nav-height,46px) + 14px)}.manual-refs .ref-kind{display:inline;margin-right:4px;color:var(--theme-muted);font-size:12px}.manual-refs .ref-kind:after{content:" / "}.manual-refs .ref-text{color:var(--theme-muted)}
+.manual-refs li:target{background:var(--amber-3)}.back{display:block;padding:7px 0;border:0;border-top:.5px solid var(--theme-line);color:var(--theme-gold);text-decoration:none}
+@media(max-width:820px){.layout{display:block;padding:10px}aside{position:relative;top:0;max-height:none;margin-bottom:10px;padding:0 0 10px}main{padding:18px 0 48px}h1{font-size:32px}.book-page{padding:18px 0 24px}}
+@media print{aside{display:none}.layout{display:block;max-width:none;padding:0}main{padding:0}.book-page{border:0}.page-image{border:0}.ocr-text{border-top:.5px solid #999}body{background:#fff}}
 </style>
 
 
-<script data-site-theme-init>(function(){var d=document.documentElement;var t='light';try{var s=localStorage.getItem('music-site-theme');if(s==='dark'||s==='light')t=s;}catch(e){}d.setAttribute('data-theme',t);d.style.colorScheme=t;var p=location.pathname;var section='home';if(p.indexOf('/harmony_atlas/docs/books/')>=0)section='harmony-books';else if(p.indexOf('/harmony_atlas/docs/')>=0)section='harmony-manual';else if(p.indexOf('/harmony_atlas/app/')>=0)section='harmony-app';else if(p.indexOf('/counterpoint_atlas/docs/books/')>=0)section='counterpoint-books';else if(p.indexOf('/counterpoint_atlas/docs/')>=0)section='counterpoint-manual';else if(p.indexOf('/counterpoint_atlas/tutorial/')>=0)section='counterpoint-tutorial';else if(p.indexOf('/counterpoint_atlas/app/')>=0)section='counterpoint-app';else if(p.indexOf('/orchestration_atlas/docs/books/')>=0)section='orchestration-books';else if(p.indexOf('/orchestration_atlas/docs/')>=0)section='orchestration-manual';else if(p.indexOf('/orchestration_atlas/app/')>=0)section='orchestration-app';d.setAttribute('data-site-section',section);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#0b1119':'#f5efe4');})();</script>
+<script data-site-theme-init>(function(){var d=document.documentElement;var t='light';try{var s=localStorage.getItem('music-site-theme');if(s==='dark'||s==='light')t=s;}catch(e){}d.setAttribute('data-theme',t);d.style.colorScheme=t;var p=location.pathname;var section='home';if(p.indexOf('/glossary/')>=0)section='glossary';else if(p.indexOf('/form_atlas/docs/books/')>=0)section='form-books';else if(p.indexOf('/form_atlas/docs/')>=0)section='form-manual';else if(p.indexOf('/form_atlas/app/')>=0)section='form-app';else if(p.indexOf('/harmony_atlas/docs/books/')>=0)section='harmony-books';else if(p.indexOf('/harmony_atlas/docs/')>=0)section='harmony-manual';else if(p.indexOf('/harmony_atlas/app/')>=0)section='harmony-app';else if(p.indexOf('/counterpoint_atlas/docs/books/')>=0)section='counterpoint-books';else if(p.indexOf('/counterpoint_atlas/docs/')>=0)section='counterpoint-manual';else if(p.indexOf('/counterpoint_atlas/tutorial/')>=0)section='counterpoint-tutorial';else if(p.indexOf('/counterpoint_atlas/app/')>=0)section='counterpoint-app';else if(p.indexOf('/orchestration_atlas/docs/books/')>=0)section='orchestration-books';else if(p.indexOf('/orchestration_atlas/docs/')>=0)section='orchestration-manual';else if(p.indexOf('/orchestration_atlas/app/')>=0)section='orchestration-app';d.setAttribute('data-site-section',section);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#111110':'#f9f9f8');})();</script>
 <link rel="stylesheet" href="../../../site-theme.css" data-site-theme-css>
 </head>
-<body><div class="layout"><aside><b>桑桐《半音化的历史演进》</b><div class="meta">PDF 469 页 · OCR 0.971</div><div class="jump"><a href="#p0007">p.7</a> · <a href="#p0009">p.9</a> · <a href="#p0015">p.15</a> · <a href="#p0028">p.28</a> · <a href="#p0031">p.31</a> · <a href="#p0032">p.32</a> · <a href="#p0033">p.33</a> · <a href="#p0034">p.34</a> · <a href="#p0041">p.41</a> · <a href="#p0047">p.47</a> · <a href="#p0100">p.100</a> · <a href="#p0114">p.114</a> · <a href="#p0128">p.128</a> · <a href="#p0194">p.194</a> · <a href="#p0219">p.219</a> · <a href="#p0388">p.388</a> · <a href="#p0389">p.389</a> · <a href="#p0434">p.434</a> · <a href="#p0436">p.436</a></div><a class="back" href="index.html">← 返回十六册总索引</a><br><a class="back" href="../和声学手册.html">← 返回理论手册</a></aside>
-<main><header class="book-head"><h1>桑桐《半音化的历史演进》</h1><p><b>PDF 文件：</b>桑桐《半音化的历史演进》.pdf</p><p><b>总页数：</b>469（PDF 物理页码）　<b>已发布引用页：</b>19　<b>OCR 平均置信度：</b>0.971　<b>字符数：</b>203869</p><p class="hint">公开部署版仅保留理论手册实际引用并建立锚点的教材页；每页先显示整页影印图，后附 OCR 文本。OCR 供检索与复制；谱例、临时记号、罗马数字与连线以图像为准。点击图片可打开原尺寸。</p></header>
+<body><div class="layout"><aside><b>桑桐《半音化的历史演进》</b><div class="meta">469 页 / 19 个引用页</div><div class="jump"><a href="#p0007">p.7</a><a href="#p0009">p.9</a><a href="#p0015">p.15</a><a href="#p0028">p.28</a><a href="#p0031">p.31</a><a href="#p0032">p.32</a><a href="#p0033">p.33</a><a href="#p0034">p.34</a><a href="#p0041">p.41</a><a href="#p0047">p.47</a><a href="#p0100">p.100</a><a href="#p0114">p.114</a><a href="#p0128">p.128</a><a href="#p0194">p.194</a><a href="#p0219">p.219</a><a href="#p0388">p.388</a><a href="#p0389">p.389</a><a href="#p0434">p.434</a><a href="#p0436">p.436</a></div><a class="back" href="index.html">返回教材总览</a><a class="back" href="../和声学手册.html">返回理论手册</a></aside>
+<main><header class="book-head"><h1>桑桐《半音化的历史演进》</h1><p><b>PDF 文件：</b>桑桐《半音化的历史演进》.pdf</p><p><b>总页数：</b>469　<b>引用页：</b>19</p></header>
 <section class="book-page" id="p0007">
 <h2>PDF p.7</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0007.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0007.jpg" alt="桑桐《半音化的历史演进》 PDF p.7（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0007"><strong>手册使用本页</strong><ul><li id="ref-claim-serialism-row-p0007" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-row">十二音序列与序列和声 · serialism.row</a><br><span class="ref-text">手册提炼：十二音技法以预先设计的十二音级排序为全曲音高材料，并通过移位、逆行、倒影、逆行倒影组织 48 种形式。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0007"><strong>手册使用本页</strong><ul><li id="ref-claim-serialism-row-p0007" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-row">十二音序列与序列和声 / serialism.row</a><br><span class="ref-text">手册提炼：十二音技法以预先设计的十二音级排序为全曲音高材料，并通过移位、逆行、倒影、逆行倒影组织 48 种形式。</span></li></ul></div>
 <div class="ocr-text">引言<br>
 在西方音乐的历史进程中，令人瞩目并具有特别重要表现意义的风<br>
 格与手法是“半音化”（Chromaticism），它包含了：半音的声部进行、和弦<br>
@@ -58,7 +57,7 @@ h1,h2{font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-ser
 <section class="book-page" id="p0009">
 <h2>PDF p.9</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0009.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0009.jpg" alt="桑桐《半音化的历史演进》 PDF p.9（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0009"><strong>手册使用本页</strong><ul><li id="ref-claim-chromaticism-historical-periodization-p0009" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-chromaticism-historical-periodization">半音化与变化和弦 · chromaticism.historical-periodization</a><br><span class="ref-text">手册提炼：半音化在不同时期承担不同功能：巴洛克用于情感与特定体裁，古典围绕调性功能与离调，19世纪成为浪漫主义主线，并延伸至20世纪。</span></li><li id="ref-period-commonpractice-2-p0009" class="manual-ref-item" data-kind="period"><span class="ref-kind">阶段依据</span><a href="../和声学手册.html#period-basis">历史阶段依据 · 古典与共同实践</a><br><span class="ref-text">阶段结论：调性中心、功能语法与声部规范<br>原文依据：18世纪古典时期，围绕着和声的调性功能而展开半音化的应用，强调了离调性半音化手法和装饰性半音化风格。</span></li><li id="ref-period-expandedtonality-2-p0009" class="manual-ref-item" data-kind="period"><span class="ref-kind">阶段依据</span><a href="../和声学手册.html#period-basis">历史阶段依据 · 浪漫主义与调性扩张</a><br><span class="ref-text">阶段结论：交替、变和弦、远关系与色彩功能<br>原文依据：19世纪的半音化是浪漫主义音乐风格的主线，感情世界的特殊载体。它既扩大了调性范围，又模糊或削弱了调性领域的区分，直接引向了20世纪广阔的半音化天地。</span></li><li id="ref-profile-profile-sangtong_chromatic-p0009" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0009"><strong>手册使用本页</strong><ul><li id="ref-claim-chromaticism-historical-periodization-p0009" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-chromaticism-historical-periodization">半音化与变化和弦 / chromaticism.historical-periodization</a><br><span class="ref-text">手册提炼：半音化在不同时期承担不同功能：巴洛克用于情感与特定体裁，古典围绕调性功能与离调，19世纪成为浪漫主义主线，并延伸至20世纪。</span></li><li id="ref-period-commonpractice-2-p0009" class="manual-ref-item" data-kind="period"><span class="ref-kind">阶段依据</span><a href="../和声学手册.html#period-basis">历史阶段依据 / 古典与共同实践</a><br><span class="ref-text">阶段结论：调性中心、功能语法与声部规范<br>原文依据：18世纪古典时期，围绕着和声的调性功能而展开半音化的应用，强调了离调性半音化手法和装饰性半音化风格。</span></li><li id="ref-period-expandedtonality-2-p0009" class="manual-ref-item" data-kind="period"><span class="ref-kind">阶段依据</span><a href="../和声学手册.html#period-basis">历史阶段依据 / 浪漫主义与调性扩张</a><br><span class="ref-text">阶段结论：交替、变和弦、远关系与色彩功能<br>原文依据：19世纪的半音化是浪漫主义音乐风格的主线，感情世界的特殊载体。它既扩大了调性范围，又模糊或削弱了调性领域的区分，直接引向了20世纪广阔的半音化天地。</span></li><li id="ref-profile-profile-sangtong_chromatic-p0009" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
 <div class="ocr-text">不认为是变音。以后由于临时变音的运用，而逐步扩大了变音的范围和作<br>
 用，因而在14世纪左右的西方音乐中，虽然在乐谱上很少见到变音的临<br>
 时符号，但在实际演唱中，变音是乐曲中虽起辅助作用而又不可或缺的因<br>
@@ -92,7 +91,7 @@ h1,h2{font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-ser
 <section class="book-page" id="p0015">
 <h2>PDF p.15</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0015.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0015.jpg" alt="桑桐《半音化的历史演进》 PDF p.15（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0015"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-v7-resolution-p0015" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-v7-resolution">属功能与属七解决 · dominant.v7-resolution</a><br><span class="ref-text">手册提炼：属七解决的基本声部规则是导音上行到主音、七音下行到三级；外声部导音尤其应上行。</span></li><li id="ref-claim-dominant-tritone-resolution-p0015" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-tritone-resolution">属功能与属七解决 · dominant.tritone-resolution</a><br><span class="ref-text">手册提炼：属七中的三全音按增四度向外、减五度向内收缩，分别解决到主和弦的六度或三度。</span></li><li id="ref-profile-profile-sangtong_chromatic-p0015" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0015"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-v7-resolution-p0015" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-v7-resolution">属功能与属七解决 / dominant.v7-resolution</a><br><span class="ref-text">手册提炼：属七解决的基本声部规则是导音上行到主音、七音下行到三级；外声部导音尤其应上行。</span></li><li id="ref-claim-dominant-tritone-resolution-p0015" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-tritone-resolution">属功能与属七解决 / dominant.tritone-resolution</a><br><span class="ref-text">手册提炼：属七中的三全音按增四度向外、减五度向内收缩，分别解决到主和弦的六度或三度。</span></li><li id="ref-profile-profile-sangtong_chromatic-p0015" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
 <div class="ocr-text">八度时，采用E与C的大六度音，而未采用E与C的方法，这是与前面<br>
 应用B、E相一致。这种低音小二度下行到停顿音的方式，类似弗里几亚<br>
 调式的结束方法。<br>
@@ -127,7 +126,7 @@ C调为例有：C、D、F、#G和"B（副属七和弦的七度音或副下属和
 <section class="book-page" id="p0028">
 <h2>PDF p.28</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0028.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0028.jpg" alt="桑桐《半音化的历史演进》 PDF p.28（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0028"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-function-sequence-p0028" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-function-sequence">自然音级功能：T–S–D · diatonic.function-sequence</a><br><span class="ref-text">手册提炼：功能和声的基本序列是稳定—不稳定—稳定，典型为 T–S–D–T；D–S 属特殊情况而非常规。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0028"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-function-sequence-p0028" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-function-sequence">自然音级功能：T–S–D / diatonic.function-sequence</a><br><span class="ref-text">手册提炼：功能和声的基本序列是稳定—不稳定—稳定，典型为 T–S–D–T；D–S 属特殊情况。</span></li></ul></div>
 <div class="ocr-text">此，小一大调的交替实际上很早即已发生，这也是为什么小调的和声色<br>
 彩比大调更多变化的原因之一。<br>
 在“大一小调”体系中，吸收了降Ⅲ级、降V级、降VI级三个变音。变<br>
@@ -167,7 +166,7 @@ bm 5+,bvI5+<br>
 <section class="book-page" id="p0031">
 <h2>PDF p.31</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0031.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0031.jpg" alt="桑桐《半音化的历史演进》 PDF p.31（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0031"><strong>手册使用本页</strong><ul><li id="ref-claim-diminished-seventh-enharmonic-p0031" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-enharmonic">减七和弦与等音网络 · diminished-seventh.enharmonic</a><br><span class="ref-text">手册提炼：减七和弦由等分小三度构成，只有三种不同音响；每个音响可等音重写为四个不同根音的减七。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0031"><strong>手册使用本页</strong><ul><li id="ref-claim-diminished-seventh-enharmonic-p0031" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-enharmonic">减七和弦与等音网络 / diminished-seventh.enharmonic</a><br><span class="ref-text">手册提炼：减七和弦由等分小三度构成，只有三种不同音响；每个音响可等音重写为四个不同根音的减七。</span></li></ul></div>
 <div class="ocr-text">例6为同主音小一—大调的乐例，旋律为旋律小音阶的进行，其中第<br>
 2小节第1个和弦为V级小三和弦，属于同主音交替和弦。低音部与上<br>
 方声部作反向的半行上下行，在写谱上，上行用#G，下行用A，和弦是同<br>
@@ -210,7 +209,7 @@ a小调为C的平行小调，A大调为a小调的同主音大调，因此A大调
 <section class="book-page" id="p0032">
 <h2>PDF p.32</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0032.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0032.jpg" alt="桑桐《半音化的历史演进》 PDF p.32（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0032"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-mixed-alternation-p0032" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-mixed-alternation">同主音调式交替（借用和弦） · modal-interchange.mixed-alternation</a><br><span class="ref-text">手册提炼：通过平行调关系引入的同主音交替变音构成混合交替，把关系调与同主音调的色彩叠合在同一主音上。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0032"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-mixed-alternation-p0032" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-mixed-alternation">同主音调式交替（借用和弦） / modal-interchange.mixed-alternation</a><br><span class="ref-text">手册提炼：通过平行调关系引入的同主音交替变音构成混合交替，把关系调与同主音调的色彩叠合在同一主音上。</span></li></ul></div>
 <div class="ocr-text">为C大调的平行大调。<br>
 通过平行调的关系所引人的同主音调交替变音，构成了混合交替的<br>
 变音和声。例如C大调中引人了A大调（包括小调）的和声，a小调中<br>
@@ -240,7 +239,7 @@ IgIA qIAIAeAAqAeAIsqIIIIIleqIII IIIlIeI:<br>
 <section class="book-page" id="p0033">
 <h2>PDF p.33</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0033.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0033.jpg" alt="桑桐《半音化的历史演进》 PDF p.33（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0033"><strong>手册使用本页</strong><ul><li id="ref-example-e01-p0033" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e01">手册案例 E01 · 远关系和弦：半音声部连接</a><br><span class="ref-text">例7｜理查·施特劳斯《埃莱克特拉》<br>原书要点：从升F大三到升C大三之间插入降VI级四六、降II级小、降V级小三和弦；旋律简单，和声因远关系插入而半音化。<br>机制：远关系根音之间可用半音声部连接：各声部取最近的半音或全音进行，纵向和弦可以相距很远，横向听感仍然连续。<br>读谱：逐声部看升F→插入和弦→升C的半音或全音移动，尤其共同音与半音级进；不要只盯根音。<br>用法：插入远关系和弦时，先写平滑的半音声部，再选择能容纳这些音的和弦；根音关系可以远，声部移动要短。</span></li><li id="ref-example-e02-p0033" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e02">手册案例 E02 · 主持续音上的调式交替</a><br><span class="ref-text">例8｜普罗科菲耶夫《罗密欧与朱丽叶》<br>原书要点：终止主和弦后保持高音主持续音，下方用同主音大小调交替与混合交替变音和弦，最后从升IV级小三和弦以增四度根音进行回到 C 主和弦。<br>机制：持续音固定低音与调中心；上方和弦可频繁改变三音、五音并借用同主音调式，而不形成新调。<br>读谱：先锁定持续音 C，再看上方和弦的三音、五音怎样改变；最后看低音是否从升IV级以增四度回到 C。<br>用法：写曲尾色彩段可用主持续音承托混合交替；上方扩大音程与调式色彩，最后用明确的根音进行收束。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0033"><strong>手册使用本页</strong><ul><li id="ref-example-e01-p0033" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e01">手册案例 E01 / 远关系和弦：半音声部连接</a><br><span class="ref-text">例7｜理查·施特劳斯《埃莱克特拉》<br>原书要点：从升F大三到升C大三之间插入降VI级四六、降II级小、降V级小三和弦；旋律简单，和声因远关系插入而半音化。<br>机制：远关系根音之间可用半音声部连接：各声部取最近的半音或全音进行，纵向和弦可以相距很远，横向听感仍然连续。<br>读谱：逐声部看升F→插入和弦→升C的半音或全音移动，尤其共同音与半音级进；不要只盯根音。<br>用法：插入远关系和弦时，先写平滑的半音声部，再选择能容纳这些音的和弦；根音关系可以远，声部移动要短。</span></li><li id="ref-example-e02-p0033" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e02">手册案例 E02 / 主持续音上的调式交替</a><br><span class="ref-text">例8｜普罗科菲耶夫《罗密欧与朱丽叶》<br>原书要点：终止主和弦后保持高音主持续音，下方用同主音大小调交替与混合交替变音和弦，最后从升IV级小三和弦以增四度根音进行回到 C 主和弦。<br>机制：持续音固定低音与调中心；上方和弦可频繁改变三音、五音并借用同主音调式，而不形成新调。<br>读谱：先锁定持续音 C，再看上方和弦的三音、五音怎样改变；最后看低音是否从升IV级以增四度回到 C。<br>用法：写曲尾色彩段可用主持续音承托混合交替；上方扩大音程与调式色彩，最后用明确的根音进行收束。</span></li></ul></div>
 <div class="ocr-text">可能性，因此，其声部的半音进行亦相应增加，并为和声进行提供了更多<br>
 变化、转换的机会，亦为远关系调性的频繁变换创造了条件。<br>
 例7<br>
@@ -269,7 +268,7 @@ C:VI<br>
 <section class="book-page" id="p0034">
 <h2>PDF p.34</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0034.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0034.jpg" alt="桑桐《半音化的历史演进》 PDF p.34（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0034"><strong>手册使用本页</strong><ul><li id="ref-example-e03-p0034" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e03">手册案例 E03 · 同名大小三和弦并置</a><br><span class="ref-text">例9｜李斯特《奥菲欧》<br>原书要点：尾声在主和弦延伸中并置大、小主和弦，上方向高音区扩展、低音反向下行，再以 V7–I 收束；其间插入混合交替变音和弦。<br>机制：同一主音上的大三和弦与小三和弦共享根音；三音相差半音，五音相同或相近。并置时中心音不变，和弦性质改变。<br>读谱：以持续的主音或主和弦为参照，观察三音的大/小三度替换、五音是否保持，以及外声部是否反向扩张；最后找 V7→I。<br>用法：终曲需要延续主和弦时，保持主音，交换大小三音并做反向音区扩张，最后以 V7–I 明确收束。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0034"><strong>手册使用本页</strong><ul><li id="ref-example-e03-p0034" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e03">手册案例 E03 / 同名大小三和弦并置</a><br><span class="ref-text">例9｜李斯特《奥菲欧》<br>原书要点：尾声在主和弦延伸中并置大、小主和弦，上方向高音区扩展、低音反向下行，再以 V7–I 收束；其间插入混合交替变音和弦。<br>机制：同一主音上的大三和弦与小三和弦共享根音；三音相差半音，五音相同或相近。并置时中心音不变，和弦性质改变。<br>读谱：以持续的主音或主和弦为参照，观察三音的大/小三度替换、五音是否保持，以及外声部是否反向扩张；最后找 V7→I。<br>用法：终曲需要延续主和弦时，保持主音，交换大小三音并做反向音区扩张，最后以 V7–I 明确收束。</span></li></ul></div>
 <div class="ocr-text">例9是李斯特的交响诗《奥菲欧》的尾声结束处，在主和弦的延伸<br>
 中，先是大、小主和弦的并置对照，接着从主和弦开始，上方声部向高音区<br>
 扩展，低音作反向下行，最后由属七和弦进人主和弦。在这一段由主和弦<br>
@@ -298,7 +297,7 @@ VIlV,<br>
 <section class="book-page" id="p0041">
 <h2>PDF p.41</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0041.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0041.jpg" alt="桑桐《半音化的历史演进》 PDF p.41（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0041"><strong>手册使用本页</strong><ul><li id="ref-example-e06-p0041" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e06">手册案例 E06 · 变属和弦作为终止音响</a><br><span class="ref-text">例13｜斯克里亚宾《愿望》Op.57 No.1<br>原书要点：结尾经降II级七和弦进入属九、属七九十三与升五音属七九，最后低音到 C 五度而上方保留未解决复合和弦。<br>机制：变音扩张后的属和弦可以保留不解决，低音落到主音，上方保持属功能复合体，使未解决张力成为终止音响。<br>读谱：看最后和弦的低音是否到 C，而上方是否仍是升五音属七或属九的延续；找哪些音没有按传统倾向解决。<br>用法：写悬停终止时，让低音到主音，上方保留属九或升五音属七；降II7 与变属和弦可加强最后的半音进行。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0041"><strong>手册使用本页</strong><ul><li id="ref-example-e06-p0041" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e06">手册案例 E06 / 变属和弦作为终止音响</a><br><span class="ref-text">例13｜斯克里亚宾《愿望》Op.57 No.1<br>原书要点：结尾经降II级七和弦进入属九、属七九十三与升五音属七九，最后低音到 C 五度而上方保留未解决复合和弦。<br>机制：变音扩张后的属和弦可以保留不解决，低音落到主音，上方保持属功能复合体，使未解决张力成为终止音响。<br>读谱：看最后和弦的低音是否到 C，而上方是否仍是升五音属七或属九的延续；找哪些音没有按传统倾向解决。<br>用法：写悬停终止时，让低音到主音，上方保留属九或升五音属七；降II7 与变属和弦可加强最后的半音进行。</span></li></ul></div>
 <div class="ocr-text">望》（“Desir”）的开始（a）与结束（b）处。C大调,a例中的开始和弦是<br>
 C音上的降五音（写为增四度）七和弦，第二个和弦为包含有升五音的<br>
 属七和弦。b例是乐曲的终止和声进行。第一个和弦为降Ⅱ级七和弦，这<br>
@@ -319,7 +318,7 @@ A.Scriabine:Desir Op.57No.1<br>
 <section class="book-page" id="p0047">
 <h2>PDF p.47</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0047.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0047.jpg" alt="桑桐《半音化的历史演进》 PDF p.47（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0047"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_chromatic-p0047" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0047"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_chromatic-p0047" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
 <div class="ocr-text">例19<br>
 E.Grieg:Eros Op.70No.1<br>
 以上叙述了各类半音化音乐语言中所应用的变音素材，这些变音素<br>
@@ -333,7 +332,7 @@ E.Grieg:Eros Op.70No.1<br>
 <section class="book-page" id="p0100">
 <h2>PDF p.100</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0100.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0100.jpg" alt="桑桐《半音化的历史演进》 PDF p.100（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0100"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_chromatic-p0100" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0100"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_chromatic-p0100" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
 <div class="ocr-text">在半音化的表情方面，快乐章或舞曲风格的作品中，半音化所表达的<br>
 感情大都属于抒情的、细腻的、感叹的或是幽默性的，有时尚带有淡淡的<br>
 优郁或哀愁。而在慢乐章中，则大都用以表达悲伤的、渴望的、深沉的、悲<br>
@@ -371,7 +370,7 @@ E.Grieg:Eros Op.70No.1<br>
 <section class="book-page" id="p0114">
 <h2>PDF p.114</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0114.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0114.jpg" alt="桑桐《半音化的历史演进》 PDF p.114（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0114"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0114" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 · voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-sangtong_chromatic-p0114-1-p0114" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_chromatic-p0114-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0114"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0114" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 / voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-sangtong_chromatic-p0114-1-p0114" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_chromatic-p0114-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li></ul></div>
 <div class="ocr-text">和弦）、那不勒斯六和弦和减七和弦，这些和弦，除增三四和弦外，早在巴<br>
 洛克时期即已形成和应用。减七和弦由于其特殊的音响色彩，较早用于表<br>
 现特定的情景。那不勒斯六和弦，主要用于加强至小调主音的半音进行。<br>
@@ -410,7 +409,7 @@ E.Grieg:Eros Op.70No.1<br>
 <section class="book-page" id="p0128">
 <h2>PDF p.128</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0128.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0128.jpg" alt="桑桐《半音化的历史演进》 PDF p.128（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0128"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_chromatic-p0128" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0128"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_chromatic-p0128" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
 <div class="ocr-text">音手法表现与描绘了五种不同的情景。<br>
 半音化的表现作用、应用方法和风格特点与作曲家的整体音乐风格<br>
 与音乐性格有密切关系，是音乐的整体性格产生了他作品中半音化的特<br>
@@ -448,7 +447,7 @@ E.Grieg:Eros Op.70No.1<br>
 <section class="book-page" id="p0194">
 <h2>PDF p.194</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0194.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0194.jpg" alt="桑桐《半音化的历史演进》 PDF p.194（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0194"><strong>手册使用本页</strong><ul><li id="ref-claim-chromaticism-functional-control-p0194" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-chromaticism-functional-control">半音化与变化和弦 · chromaticism.functional-control</a><br><span class="ref-text">手册提炼：19 世纪半音和声即使高度复杂，整体仍受调性功能控制；分析时应区分功能扩张与真正的调性解体。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0194"><strong>手册使用本页</strong><ul><li id="ref-claim-chromaticism-functional-control-p0194" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-chromaticism-functional-control">半音化与变化和弦 / chromaticism.functional-control</a><br><span class="ref-text">手册提炼：19 世纪半音和声即使高度复杂，整体仍受调性功能控制；分析时应区分功能扩张与真正的调性解体。</span></li></ul></div>
 <div class="ocr-text">到。他的半音化曲例不胜枚举，此处只能简略介绍，以见一斑。<br>
 半音化的历史发展，至19世纪后期，已达到相当复杂的程度，所谓复<br>
 杂，一是指在半音素材方面，本文第一部分中所介绍的各类变音均在过程<br>
@@ -486,7 +485,7 @@ E.Grieg:Eros Op.70No.1<br>
 <section class="book-page" id="p0219">
 <h2>PDF p.219</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0219.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0219.jpg" alt="桑桐《半音化的历史演进》 PDF p.219（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0219"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_chromatic-p0219" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0219"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-sangtong_chromatic-p0219" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
 <div class="ocr-text">的半音化是他音乐的特色之一。这种半音化也是19世纪末、20世纪初法<br>
 国音乐中的特色之一。除此以外，迪帕克的歌曲尚有其他富于色彩和表现<br>
 作用的半音化手法。例如上述《菲迪莱》一一歌中，迪帕克除了调式化或大<br>
@@ -511,7 +510,7 @@ Re-p<br>
 <section class="book-page" id="p0388">
 <h2>PDF p.388</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0388.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0388.jpg" alt="桑桐《半音化的历史演进》 PDF p.388（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0388"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-late-tonal-p0388" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-late-tonal">色彩和声与调式色彩 · color-harmony.late-tonal</a><br><span class="ref-text">手册提炼：晚期调性和声通过六度替代属和弦、变化中音、功能九和弦、三度扩张与色彩性连续不断削弱传统功能边界。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0388"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-late-tonal-p0388" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-late-tonal">色彩和声与调式色彩 / color-harmony.late-tonal</a><br><span class="ref-text">手册提炼：晚期调性和声通过六度替代属和弦、变化中音、功能九和弦、三度扩张与色彩性连续不断削弱传统功能边界。</span></li></ul></div>
 <div class="ocr-text">弱了和弦之间的功能关系，增添了和声的模糊性、多义性与游移性。和声，<br>
 从半音化的高度发展中获得了大量的色彩资源。<br>
 3.在扩展调性范围或削弱调性感觉方面的作用<br>
@@ -543,7 +542,7 @@ e.极大地丰富了音乐语言的表现力。<br>
 <section class="book-page" id="p0389">
 <h2>PDF p.389</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0389.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0389.jpg" alt="桑桐《半音化的历史演进》 PDF p.389（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0389"><strong>手册使用本页</strong><ul><li id="ref-claim-chromaticism-twentieth-century-p0389" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-chromaticism-twentieth-century">半音化与变化和弦 · chromaticism.twentieth-century</a><br><span class="ref-text">手册提炼：20世纪半音化从19世纪末的浪漫主义继承中分化，走向独立不协和和弦、自由半音化与更整体的半音阶基础。</span></li><li id="ref-profile-profile-sangtong_chromatic-p0389" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0389"><strong>手册使用本页</strong><ul><li id="ref-claim-chromaticism-twentieth-century-p0389" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-chromaticism-twentieth-century">半音化与变化和弦 / chromaticism.twentieth-century</a><br><span class="ref-text">手册提炼：20世纪半音化从19世纪末的浪漫主义继承中分化，走向独立不协和和弦、自由半音化与更整体的半音阶基础。</span></li><li id="ref-profile-profile-sangtong_chromatic-p0389" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
 <div class="ocr-text">三、20世纪的半音化<br>
 西方音乐，从19世纪末20世纪初开始，各家各派，摆脱浪漫主义思<br>
 想的束缚，消解瓦格纳风格的影响，冲破传统手法的规范，争奇斗妍，多元<br>
@@ -572,7 +571,7 @@ e.极大地丰富了音乐语言的表现力。<br>
 <section class="book-page" id="p0434">
 <h2>PDF p.434</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0434.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0434.jpg" alt="桑桐《半音化的历史演进》 PDF p.434（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0434"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-features-p0434" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-features">无调性与自由音高组织 · atonal.features</a><br><span class="ref-text">手册提炼：自由无调性常避免主和弦与大三、小三和弦，自由运用半音阶与不协和音，并让每首作品自定进行规则。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0434"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-features-p0434" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-features">无调性与自由音高组织 / atonal.features</a><br><span class="ref-text">手册提炼：自由无调性常避免主和弦与大三、小三和弦，自由运用半音阶与不协和音，并让每首作品自定进行规则。</span></li></ul></div>
 <div class="ocr-text">88<br>
 例393（b）<br>
 以上以巴托克与兴德米特的几首作品片断为例，略见调性半音阶和<br>
@@ -599,7 +598,7 @@ e.极大地丰富了音乐语言的表现力。<br>
 <section class="book-page" id="p0436">
 <h2>PDF p.436</h2>
 <a class="page-image" href="../assets/books/sangtong_chromatic/p0436.jpg" target="_blank" rel="noopener" title="打开原尺寸图"><img loading="lazy" decoding="async" width="800" height="1190" src="../assets/books/sangtong_chromatic/p0436.jpg" alt="桑桐《半音化的历史演进》 PDF p.436（整页影印）"></a>
-<div class="manual-refs" id="manual-refs-p0436"><strong>手册使用本页</strong><ul><li id="ref-period-modernposttonal-2-p0436" class="manual-ref-item" data-kind="period"><span class="ref-kind">阶段依据</span><a href="../和声学手册.html#period-basis">历史阶段依据 · 现代与后调性</a><br><span class="ref-text">阶段结论：对称音阶、集合、无调性与十二音<br>原文依据：十二音体系的写作，亦属于无调性音乐范围，但以特定的十二音列为基础</span></li><li id="ref-profile-profile-sangtong_chromatic-p0436" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
+<div class="manual-refs" id="manual-refs-p0436"><strong>手册使用本页</strong><ul><li id="ref-period-modernposttonal-2-p0436" class="manual-ref-item" data-kind="period"><span class="ref-kind">阶段依据</span><a href="../和声学手册.html#period-basis">历史阶段依据 / 现代与后调性</a><br><span class="ref-text">阶段结论：对称音阶、集合、无调性与十二音<br>原文依据：十二音体系的写作，亦属于无调性音乐范围，但以特定的十二音列为基础</span></li><li id="ref-profile-profile-sangtong_chromatic-p0436" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 半音化历史</a><br><span class="ref-text">手册将本页列为《半音化历史》代表页；该书定位：以历史演进为线索：从14–15世纪伪乐、巴洛克情感表达、古典离调、19世纪浪漫半音化，到20世纪无调性与十二音。</span></li></ul></div>
 <div class="ocr-text">十二音体系的写作，亦属于无调性音乐范围，但以特定的十二音列为<br>
 基础，旋律与和声横纵两方面均在十二音列基础上，根据音列原型、转位、<br>
 逆行、逆行转位以及它们的移位等处理方法而构成，但其和声结构特色仍<br>
@@ -621,5 +620,5 @@ e.极大地丰富了音乐语言的表现力。<br>
 半音化的、不协和的横向声部与声部层的进行以及纵向的和声组合，充分<br>
 ·430.</div>
 </section>
-<section class="back"><a href="index.html">返回总索引</a> · <a href="../和声学手册.html">返回理论手册</a></section></main></div><script src="../../../site-nav.js" data-site-nav></script>
+</main></div><script src="../../../site-nav.js" data-site-nav></script>
 </body></html>

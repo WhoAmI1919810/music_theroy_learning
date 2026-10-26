@@ -1,15 +1,10 @@
 # 徐平力《高级和声学教程》
 
 > **PDF 文件**：`徐平力《高级和声学教程》.pdf`  
-> **物理页数**：490（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.968  
-> **字符数**：216129
+> **总页数**：490  
+> **引用页**：39
 
-本文件收录**理论手册实际引用的 39 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.12](#p0012) · [p.16](#p0016) · [p.18](#p0018) · [p.24](#p0024) · [p.25](#p0025) · [p.33](#p0033) · [p.46](#p0046) · [p.49](#p0049) · [p.54](#p0054) · [p.60](#p0060) · [p.74](#p0074) · [p.75](#p0075) · [p.81](#p0081) · [p.83](#p0083) · [p.94](#p0094) · [p.96](#p0096) · [p.103](#p0103) · [p.107](#p0107) · [p.121](#p0121) · [p.145](#p0145) · [p.151](#p0151) · [p.172](#p0172) · [p.186](#p0186) · [p.206](#p0206) · [p.247](#p0247) · [p.257](#p0257) · [p.273](#p0273) · [p.278](#p0278) · [p.345](#p0345) · [p.347](#p0347) · [p.364](#p0364) · [p.379](#p0379) · [p.380](#p0380) · [p.389](#p0389) · [p.429](#p0429) · [p.434](#p0434) · [p.469](#p0469) · [p.474](#p0474) · [p.485](#p0485)
+**快速跳页**：[p.12](#p0012) [p.16](#p0016) [p.18](#p0018) [p.24](#p0024) [p.25](#p0025) [p.33](#p0033) [p.46](#p0046) [p.49](#p0049) [p.54](#p0054) [p.60](#p0060) [p.74](#p0074) [p.75](#p0075) [p.81](#p0081) [p.83](#p0083) [p.94](#p0094) [p.96](#p0096) [p.103](#p0103) [p.107](#p0107) [p.121](#p0121) [p.145](#p0145) [p.151](#p0151) [p.172](#p0172) [p.186](#p0186) [p.206](#p0206) [p.247](#p0247) [p.257](#p0257) [p.273](#p0273) [p.278](#p0278) [p.345](#p0345) [p.347](#p0347) [p.364](#p0364) [p.379](#p0379) [p.380](#p0380) [p.389](#p0389) [p.429](#p0429) [p.434](#p0434) [p.469](#p0469) [p.474](#p0474) [p.485](#p0485)
 
 ---
 
@@ -20,7 +15,7 @@
 ![徐平力《高级和声学教程》 PDF p.12（整页影印）](../assets/books/xu_advanced/p0012.jpg)
 
 <!-- MANUAL-REFS:p0012 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-chromaticism-four-sources-p0012" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-chromaticism-four-sources">半音化与变化和弦 · chromaticism.four-sources</a><br><span class="ref-text">手册提炼：变化音需区分四类来源：离调、调式交替、变和弦、装饰性外音；四者的调性与功能含义不同。</span></li><li id="ref-prose-cite-xu_advanced-p0012-1-p0012" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-xu_advanced-p0012-1">手册正文引用</a><br><span class="ref-text">徐平力 PDF p.12 把变化音分为四类，这一分类对分析极有用：</span></li><li id="ref-profile-profile-xu_advanced-p0012" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-chromaticism-four-sources-p0012" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-chromaticism-four-sources">半音化与变化和弦 / chromaticism.four-sources</a><br><span class="ref-text">手册提炼：变化音需区分四类来源：离调、调式交替、变和弦、装饰性外音；四者的调性与功能含义不同。</span></li><li id="ref-prose-cite-xu_advanced-p0012-1-p0012" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-xu_advanced-p0012-1">手册正文引用</a><br><span class="ref-text">徐平力 PDF p.12 把变化音分为四类，这一分类对分析极有用：</span></li><li id="ref-profile-profile-xu_advanced-p0012" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
 
 <div class="ocr-text">第一章<br>
 属组变和弦<br>
@@ -54,7 +49,7 @@
 ![徐平力《高级和声学教程》 PDF p.16（整页影印）](../assets/books/xu_advanced/p0016.jpg)
 
 <!-- MANUAL-REFS:p0016 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-e04-p0016" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e04">手册案例 E04 · 同一和弦的功能重释</a><br><span class="ref-text">例1-6｜瓦格纳《特里斯坦与伊索尔德》序曲<br>原书要点：同一“特里斯坦和弦”在降E、a小调、C大调等语境中被重释为不同功能，音高关系不变而调性归属改变。<br>机制：同一组音在和弦结构上可以不变，但前后和弦、低音与解决目标会指定不同的临时主音，从而改变其功能与张力方向。<br>读谱：找反复出现的同一音集或同一和弦，比较它每次前后的功能标记与低音；不要急着重算音名。<br>用法：写模糊调性时，固定一个音集，改变它的前后文、低音或解决目标；功能多义由上下文建立，无需增加音高。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-e04-p0016" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e04">手册案例 E04 / 同一和弦的功能重释</a><br><span class="ref-text">例1-6｜瓦格纳《特里斯坦与伊索尔德》序曲<br>原书要点：同一“特里斯坦和弦”在降E、a小调、C大调等语境中被重释为不同功能，音高关系不变而调性归属改变。<br>机制：同一组音在和弦结构上可以不变，但前后和弦、低音与解决目标会指定不同的临时主音，从而改变其功能与张力方向。<br>读谱：找反复出现的同一音集或同一和弦，比较它每次前后的功能标记与低音；不要急着重算音名。<br>用法：写模糊调性时，固定一个音集，改变它的前后文、低音或解决目标；功能多义由上下文建立，无需增加音高。</span></li></ul></div>
 
 <div class="ocr-text">第一章属组变和弦5<br>
 例1-6<br>
@@ -104,7 +99,7 @@ D7</div>
 ![徐平力《高级和声学教程》 PDF p.18（整页影印）](../assets/books/xu_advanced/p0018.jpg)
 
 <!-- MANUAL-REFS:p0018 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-resolution-p0018" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-resolution">增六和弦 · augmented-sixth.resolution</a><br><span class="ref-text">手册提炼：增六度的两个外音半音向外扩张到八度属音；上方音偶尔可下行成为 V7 的七音。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-resolution-p0018" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-resolution">增六和弦 / augmented-sixth.resolution</a><br><span class="ref-text">手册提炼：增六度的两个外音半音向外扩张到八度属音；上方音偶尔可下行成为 V7 的七音。</span></li></ul></div>
 
 <div class="ocr-text">第一章属组变和弦7<br>
 （四）D变和弦的预备与解决<br>
@@ -143,7 +138,7 @@ P<br>
 ![徐平力《高级和声学教程》 PDF p.24（整页影印）](../assets/books/xu_advanced/p0024.jpg)
 
 <!-- MANUAL-REFS:p0024 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-definition-p0024" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-definition">增六和弦 · augmented-sixth.definition</a><br><span class="ref-text">手册提炼：增六和弦以增六度音程半音向外解决到属音，是强属前和弦，包含意大利、法国、德国三类常见形态。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-definition-p0024" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-definition">增六和弦 / augmented-sixth.definition</a><br><span class="ref-text">手册提炼：增六和弦以增六度音程半音向外解决到属音，是强属前和弦，包含意大利、法国、德国三类常见形态。</span></li></ul></div>
 
 <div class="ocr-text">第一章属组变和弦13<br>
 下面介绍一些常见的副属组变和弦：<br>
@@ -186,7 +181,7 @@ P<br>
 ![徐平力《高级和声学教程》 PDF p.25（整页影印）](../assets/books/xu_advanced/p0025.jpg)
 
 <!-- MANUAL-REFS:p0025 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-e08-p0025" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e08">手册案例 E08 · 变副属：按解决目标命名</a><br><span class="ref-text">例1-23｜舒曼《幻想曲集》Op.12 No.6<br>原书要点：升五音副属变和弦到下属的用法与升五音属到主的用法相同；此例为舒曼《幻想曲集》片段。<br>机制：变副属的结构可能与另一调的导七相同；判断功能应看它解决到哪个和弦，以及升高三音或五音形成的半音方向。<br>读谱：先确认目标和弦是否为下属，再检查所谓“属”的三音或五音是否升高；命名以解决目标为准。<br>用法：为下属和弦加强导向时，可写升五音副属到下属；命名依据是解决目标与声部方向，和弦外形只是线索。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-e08-p0025" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e08">手册案例 E08 / 变副属：按解决目标命名</a><br><span class="ref-text">例1-23｜舒曼《幻想曲集》Op.12 No.6<br>原书要点：升五音副属变和弦到下属的用法与升五音属到主的用法相同；此例为舒曼《幻想曲集》片段。<br>机制：变副属的结构可能与另一调的导七相同；判断功能应看它解决到哪个和弦，以及升高三音或五音形成的半音方向。<br>读谱：先确认目标和弦是否为下属，再检查所谓“属”的三音或五音是否升高；命名以解决目标为准。<br>用法：为下属和弦加强导向时，可写升五音副属到下属；命名依据是解决目标与声部方向，和弦外形只是线索。</span></li></ul></div>
 
 <div class="ocr-text">14高级和声学教程<br>
 1."Dg/S—S较常见，在和弦结构、声部进行等方面用法同"D—T一样。前面曾<br>
@@ -211,7 +206,7 @@ No.6）片段。<br>
 ![徐平力《高级和声学教程》 PDF p.33（整页影印）](../assets/books/xu_advanced/p0033.jpg)
 
 <!-- MANUAL-REFS:p0033 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-neapolitan-definition-p0033" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-definition">拿波里和弦（♭II） · neapolitan.definition</a><br><span class="ref-text">手册提炼：拿波里和弦是降低二级音上建立的大三和弦，常以第一转位出现并承担属前功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-neapolitan-definition-p0033" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-definition">拿波里和弦（♭II） / neapolitan.definition</a><br><span class="ref-text">手册提炼：拿波里和弦是降低二级音上建立的大三和弦，常以第一转位出现并承担属前功能。</span></li></ul></div>
 
 <div class="ocr-text">22高级和声学教程<br>
 性质）这种只有小调专用的变和弦。此外，在格里格《致春天》（例2-49）中还有<br>
@@ -239,7 +234,7 @@ No.6）片段。<br>
 ![徐平力《高级和声学教程》 PDF p.46（整页影印）](../assets/books/xu_advanced/p0046.jpg)
 
 <!-- MANUAL-REFS:p0046 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-xu_advanced-p0046" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-xu_advanced-p0046" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
 
 <div class="ocr-text">第三章<br>
 持续音与持续音型<br>
@@ -271,7 +266,7 @@ No.6）片段。<br>
 ![徐平力《高级和声学教程》 PDF p.49（整页影印）](../assets/books/xu_advanced/p0049.jpg)
 
 <!-- MANUAL-REFS:p0049 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-compound-chord-precursor-p0049" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-compound-chord-precursor">无调性与自由音高组织 · atonal.compound-chord-precursor</a><br><span class="ref-text">手册提炼：复合和弦把不同根音/结构的和弦同时叠合，可产生复合调性与高密度音响；贝多芬的复调化写法已显示其先声。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-compound-chord-precursor-p0049" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-compound-chord-precursor">无调性与自由音高组织 / atonal.compound-chord-precursor</a><br><span class="ref-text">手册提炼：复合和弦把不同根音/结构的和弦同时叠合，可产生复合调性与高密度音响；贝多芬的复调化写法已显示其先声。</span></li></ul></div>
 
 <div class="ocr-text">38高级和声学教程<br>
 同各种外音一样，持续音也是带有典型风格特征的一种用法，也会形成典型的音<br>
@@ -307,7 +302,7 @@ D7/s</div>
 ![徐平力《高级和声学教程》 PDF p.54（整页影印）](../assets/books/xu_advanced/p0054.jpg)
 
 <!-- MANUAL-REFS:p0054 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-sustained-dominant-p0054" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-sustained-dominant">延长、层次与曲式 · prolongation.sustained-dominant</a><br><span class="ref-text">手册提炼：属持续音把属功能保持在同一低音上，常用于再现前的属准备，延迟并强化结构回归。</span></li><li id="ref-profile-profile-xu_advanced-p0054" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-sustained-dominant-p0054" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-sustained-dominant">延长、层次与曲式 / prolongation.sustained-dominant</a><br><span class="ref-text">手册提炼：属持续音把属功能保持在同一低音上，常用于再现前的属准备，延迟并强化结构回归。</span></li><li id="ref-profile-profile-xu_advanced-p0054" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
 
 <div class="ocr-text">第三章持续音与持续音型43<br>
 另外在再现前的属准备中采用属持续音，特别是奏鸣曲式展开部前的返回阶段。<br>
@@ -346,7 +341,7 @@ Di持续音（或dⅢ）一通常替代D持续音，例如柴科夫斯基《第�
 ![徐平力《高级和声学教程》 PDF p.60（整页影印）](../assets/books/xu_advanced/p0060.jpg)
 
 <!-- MANUAL-REFS:p0060 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-fixed-bass-p0060" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-fixed-bass">延长、层次与曲式 · prolongation.fixed-bass</a><br><span class="ref-text">手册提炼：固定低音反复同一短小低音模式，上方声部作连续发展与变奏；这种重复把局部和声组织成可延长的结构层。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-fixed-bass-p0060" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-fixed-bass">延长、层次与曲式 / prolongation.fixed-bass</a><br><span class="ref-text">手册提炼：固定低音反复同一短小低音模式，上方声部作连续发展与变奏；这种重复把局部和声组织成可延长的结构层。</span></li></ul></div>
 
 <div class="ocr-text">第三章持续音与持续音型49<br>
 例3-81<br>
@@ -379,7 +374,7 @@ Andante sostenuto</div>
 ![徐平力《高级和声学教程》 PDF p.74（整页影印）](../assets/books/xu_advanced/p0074.jpg)
 
 <!-- MANUAL-REFS:p0074 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-chromatic-mediants-p0074" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-chromatic-mediants">色彩和声与调式色彩 · color-harmony.chromatic-mediants</a><br><span class="ref-text">手册提炼：色彩性和弦连续常通过变化中音关系连接非本调和弦，以意外根音进行制造色彩而不必立即转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-chromatic-mediants-p0074" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-chromatic-mediants">色彩和声与调式色彩 / color-harmony.chromatic-mediants</a><br><span class="ref-text">手册提炼：色彩性和弦连续常通过变化中音关系连接非本调和弦，以意外根音进行制造色彩而不必立即转调。</span></li></ul></div>
 
 <div class="ocr-text">第四章同主音交替与平行交替63<br>
 上例的四个和弦中，两头为主和弦，中间两个为变化中音和弦，分别来自同主音<br>
@@ -424,7 +419,7 @@ T（辟卡迪三度）等。<br>
 ![徐平力《高级和声学教程》 PDF p.75（整页影印）](../assets/books/xu_advanced/p0075.jpg)
 
 <!-- MANUAL-REFS:p0075 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-pac-iac-p0075" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-pac-iac">终止式 · cadence.pac-iac</a><br><span class="ref-text">手册提炼：完满正格终止由原位属到原位主、且主音位于最高声部构成；其余 V–I 多为不完满正格终止。</span></li><li id="ref-claim-cadence-half-plagal-deceptive-p0075" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-half-plagal-deceptive">终止式 · cadence.half-plagal-deceptive</a><br><span class="ref-text">手册提炼：半终止停在属功能，变格终止为 IV–I，阻碍进行为 V–vi；三者收束强度与结构作用不同。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-pac-iac-p0075" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-pac-iac">终止式 / cadence.pac-iac</a><br><span class="ref-text">手册提炼：完满正格终止由原位属到原位主、且主音位于最高声部构成；其余 V–I 多为不完满正格终止。</span></li><li id="ref-claim-cadence-half-plagal-deceptive-p0075" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-half-plagal-deceptive">终止式 / cadence.half-plagal-deceptive</a><br><span class="ref-text">手册提炼：半终止停在属功能，变格终止为 IV–I，阻碍进行为 V–vi；三者收束强度与结构作用不同。</span></li></ul></div>
 
 <div class="ocr-text">64高级和声学教程<br>
 每个调式中能够代表本调式特征的和声语言，与传统大小调和声中类型相似的和<br>
@@ -459,7 +454,7 @@ C大调与c弗里几亚交替所形成的终止为弗里几亚终止。凡采用
 ![徐平力《高级和声学教程》 PDF p.81（整页影印）](../assets/books/xu_advanced/p0081.jpg)
 
 <!-- MANUAL-REFS:p0081 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-usage-p0081" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-usage">副属和弦与离调 · secondary-dominant.usage</a><br><span class="ref-text">手册提炼：副属和弦可用于任何能被自然音级目标和弦接收的位置，但实际用法受根音进行与不协和音处理约束。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-usage-p0081" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-usage">副属和弦与离调 / secondary-dominant.usage</a><br><span class="ref-text">手册提炼：副属和弦可用于任何能被自然音级目标和弦接收的位置，但实际用法受根音进行与不协和音处理约束。</span></li></ul></div>
 
 <div class="ocr-text">70高级和声学教程<br>
 由于某种特定的组合方式所形成的其他调式的典型进行）。<br>
@@ -501,7 +496,7 @@ s、T—t）。例如舒伯特《孤居》：</div>
 ![徐平力《高级和声学教程》 PDF p.83（整页影印）](../assets/books/xu_advanced/p0083.jpg)
 
 <!-- MANUAL-REFS:p0083 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-natural-modes-p0083" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-natural-modes">调式、音阶与音级 · scale.natural-modes</a><br><span class="ref-text">手册提炼：自然七调式可由同一音列移位并更换中心音得到；中心音与调式名称共同决定音阶身份。</span></li><li id="ref-claim-form-sonata-conflict-p0083" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-sonata-conflict">曲式中的和声策略 · form.sonata-conflict</a><br><span class="ref-text">手册提炼：奏鸣曲呈示部建立主调与副调的主题/调性冲突，展开部扩大不稳定，再现部把副调主题带回主调解决冲突。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-natural-modes-p0083" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-natural-modes">调式、音阶与音级 / scale.natural-modes</a><br><span class="ref-text">手册提炼：自然七调式可由同一音列移位并更换中心音得到；中心音与调式名称共同决定音阶身份。</span></li><li id="ref-claim-form-sonata-conflict-p0083" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-sonata-conflict">曲式中的和声策略 / form.sonata-conflict</a><br><span class="ref-text">手册提炼：奏鸣曲呈示部建立主调与副调的主题/调性冲突，展开部扩大不稳定，再现部把副调主题带回主调解决冲突。</span></li></ul></div>
 
 <div class="ocr-text">72高级和声学教程<br>
 调式、调性思维的发展过程中，从音乐发展史的角度来看，古典大小调时期更注重调<br>
@@ -538,7 +533,7 @@ D大调之间的交替现象。下面我们看一下李斯特《旅行家的画�
 ![徐平力《高级和声学教程》 PDF p.94（整页影印）](../assets/books/xu_advanced/p0094.jpg)
 
 <!-- MANUAL-REFS:p0094 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-distance-p0094" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-distance">转调体系：类型、距离与确认 · modulation.distance</a><br><span class="ref-text">手册提炼：调性远近应综合调号、共同和弦、主音距离与转调方法来判定，不能只看调号差。</span></li><li id="ref-prose-cite-xu_advanced-p0094-1-p0094" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-xu_advanced-p0094-1">手册正文引用</a><br><span class="ref-text">徐平力 PDF p.94 给出四个标准：</span></li><li id="ref-profile-profile-xu_advanced-p0094" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-distance-p0094" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-distance">转调体系：类型、距离与确认 / modulation.distance</a><br><span class="ref-text">手册提炼：调性远近应综合调号、共同和弦、主音距离与转调方法来判定，不能只看调号差。</span></li><li id="ref-prose-cite-xu_advanced-p0094-1-p0094" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-xu_advanced-p0094-1">手册正文引用</a><br><span class="ref-text">徐平力 PDF p.94 给出四个标准：</span></li><li id="ref-profile-profile-xu_advanced-p0094" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
 
 <div class="ocr-text">第五章调性关系远近划分与二级关系转调83<br>
 对置（横向）来进行结构的调性处理（这方面内容在第十六章“极音对置与极音复合”<br>
@@ -580,7 +575,7 @@ D大调之间的交替现象。下面我们看一下李斯特《旅行家的画�
 ![徐平力《高级和声学教程》 PDF p.96（整页影印）](../assets/books/xu_advanced/p0096.jpg)
 
 <!-- MANUAL-REFS:p0096 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-xu_advanced-p0096" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-xu_advanced-p0096" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
 
 <div class="ocr-text">第五章调性关系远近划分与二级关系转调85<br>
 在转调过程中，采用的方法决定了转调的性质。如：①通过自然和弦的转调，每<br>
@@ -621,7 +616,7 @@ B大调）<br>
 ![徐平力《高级和声学教程》 PDF p.103（整页影印）](../assets/books/xu_advanced/p0103.jpg)
 
 <!-- MANUAL-REFS:p0103 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-time-structure-p0103" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-time-structure">临时主音化（离调） · tonicization.time-structure</a><br><span class="ref-text">手册提炼：离调与转调的界限主要取决于持续时间、结构位置与终止确认；单靠一个变化和弦不能判定转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-time-structure-p0103" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-time-structure">临时主音化（离调） / tonicization.time-structure</a><br><span class="ref-text">手册提炼：离调与转调的界限主要取决于持续时间、结构位置与终止确认；单靠一个变化和弦不能判定转调。</span></li></ul></div>
 
 <div class="ocr-text">92高级和声学教程<br>
 1.通过中介和弦的转调。<br>
@@ -656,7 +651,7 @@ E大调：Dii6</div>
 ![徐平力《高级和声学教程》 PDF p.107（整页影印）](../assets/books/xu_advanced/p0107.jpg)
 
 <!-- MANUAL-REFS:p0107 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-flat-degrees-p0107" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-flat-degrees">同主音调式交替（借用和弦） · modal-interchange.flat-degrees</a><br><span class="ref-text">手册提炼：大调借用中最常见的是含 ♭6 的 iv、♭VI、iiø7、vii°7；♭3 与 ♭7 进一步扩展色彩。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-flat-degrees-p0107" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-flat-degrees">同主音调式交替（借用和弦） / modal-interchange.flat-degrees</a><br><span class="ref-text">手册提炼：大调借用中最常见的是含 ♭6 的 iv、♭VI、iiø7、vii°7；♭3 与 ♭7 进一步扩展色彩。</span></li></ul></div>
 
 <div class="ocr-text">96高级和声学教程<br>
 该例是一首再现单三部曲式结构，主调为C大调。呈示段（A）为两句结构的乐<br>
@@ -699,7 +694,7 @@ C<br>
 ![徐平力《高级和声学教程》 PDF p.121（整页影印）](../assets/books/xu_advanced/p0121.jpg)
 
 <!-- MANUAL-REFS:p0121 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0121" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 · modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0121" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 / modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li></ul></div>
 
 <div class="ocr-text">110高级和声学教程<br>
 同呈示段终止式一样<br>
@@ -743,7 +738,7 @@ E大调上作准备。这里采用的是引伸对比式的写法及典型的展�
 ![徐平力《高级和声学教程》 PDF p.145（整页影印）](../assets/books/xu_advanced/p0145.jpg)
 
 <!-- MANUAL-REFS:p0145 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-parallel-key-modulation-p0145" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-parallel-key-modulation">同主音调式交替（借用和弦） · modal-interchange.parallel-key-modulation</a><br><span class="ref-text">手册提炼：以同主音交替和弦转调需检查前后调关系、交替和弦的引入、音级计算与新调终止式四个要点。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-parallel-key-modulation-p0145" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-parallel-key-modulation">同主音调式交替（借用和弦） / modal-interchange.parallel-key-modulation</a><br><span class="ref-text">手册提炼：以同主音交替和弦转调需检查前后调关系、交替和弦的引入、音级计算与新调终止式四个要点。</span></li></ul></div>
 
 <div class="ocr-text">134高级和声学教程<br>
 特征：先转调后并置。<br>
@@ -777,7 +772,7 @@ E-e。<br>
 ![徐平力《高级和声学教程》 PDF p.151（整页影印）](../assets/books/xu_advanced/p0151.jpg)
 
 <!-- MANUAL-REFS:p0151 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-opening-chord-p0151" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-opening-chord">临时主音化（离调） · tonicization.opening-chord</a><br><span class="ref-text">手册提炼：段落开头的和弦会被听觉暂时赋予主和弦权重；判断离调或转调时应结合开头、持续与终止，而不只看单个和弦的调性归属。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-opening-chord-p0151" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-opening-chord">临时主音化（离调） / tonicization.opening-chord</a><br><span class="ref-text">手册提炼：段落开头的和弦会被听觉暂时赋予主和弦权重；判断离调或转调时应结合开头、持续与终止，而不只看单个和弦的调性归属。</span></li></ul></div>
 
 <div class="ocr-text">140高级和声学教程<br>
 上例如果将前调是f小调的t和弦作为中介，等于后调D大调的Di，通过（大小调）<br>
@@ -814,7 +809,7 @@ K<br>
 ![徐平力《高级和声学教程》 PDF p.172（整页影印）](../assets/books/xu_advanced/p0172.jpg)
 
 <!-- MANUAL-REFS:p0172 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-transposition-p0172" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-transposition">模进与五度循环 · sequence.transposition</a><br><span class="ref-text">手册提炼：模进把同一和声单元整体移位，可保持局部连接语法，同时累积离开原调的压力。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-transposition-p0172" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-transposition">模进与五度循环 / sequence.transposition</a><br><span class="ref-text">手册提炼：模进把同一和声单元整体移位，可保持局部连接语法，同时累积离开原调的压力。</span></li></ul></div>
 
 <div class="ocr-text">第九章模进现象综述161<br>
 2.模进音组（动机）移位一—按全音向上或向下移位。音程：上下方大二度。风<br>
@@ -856,7 +851,7 @@ D7<br>
 ![徐平力《高级和声学教程》 PDF p.186（整页影印）](../assets/books/xu_advanced/p0186.jpg)
 
 <!-- MANUAL-REFS:p0186 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-seventh-general-resolution-p0186" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 · seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-seventh-general-resolution-p0186" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 / seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li></ul></div>
 
 <div class="ocr-text">第十章换调与意外进行175<br>
 例10-248<br>
@@ -891,7 +886,7 @@ T）等。<br>
 ![徐平力《高级和声学教程》 PDF p.206（整页影印）](../assets/books/xu_advanced/p0206.jpg)
 
 <!-- MANUAL-REFS:p0206 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-wandering-chords-p0206" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-wandering-chords">功能网与功能转换 · function-network.wandering-chords</a><br><span class="ref-text">手册提炼：游移和弦不固定属于某一调，其功能由前后和弦决定，并可在多个方向与远关系调之间连接；同一和弦因此可被重新解释。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-wandering-chords-p0206" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-wandering-chords">功能网与功能转换 / function-network.wandering-chords</a><br><span class="ref-text">手册提炼：游移和弦不固定属于某一调，其功能由前后和弦决定，并可在多个方向与远关系调之间连接；同一和弦因此可被重新解释。</span></li></ul></div>
 
 <div class="ocr-text">第十一章等音转调（一）195<br>
 之间的联系是通过增四等于减五的等音关系（F与B等于F与C）来进行过渡的，<br>
@@ -939,7 +934,7 @@ ffrit.</div>
 ![徐平力《高级和声学教程》 PDF p.247（整页影印）](../assets/books/xu_advanced/p0247.jpg)
 
 <!-- MANUAL-REFS:p0247 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-xu_advanced-p0247" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-xu_advanced-p0247" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
 
 <div class="ocr-text">236高级和声学教程<br>
 C大调：TsVI(+)<br>
@@ -974,7 +969,7 @@ D<br>
 ![徐平力《高级和声学教程》 PDF p.257（整页影印）](../assets/books/xu_advanced/p0257.jpg)
 
 <!-- MANUAL-REFS:p0257 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-mixed-alternation-p0257" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-mixed-alternation">同主音调式交替（借用和弦） · modal-interchange.mixed-alternation</a><br><span class="ref-text">手册提炼：通过平行调关系引入的同主音交替变音构成混合交替，把关系调与同主音调的色彩叠合在同一主音上。</span></li><li id="ref-profile-profile-xu_advanced-p0257" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-mixed-alternation-p0257" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-mixed-alternation">同主音调式交替（借用和弦） / modal-interchange.mixed-alternation</a><br><span class="ref-text">手册提炼：通过平行调关系引入的同主音交替变音构成混合交替，把关系调与同主音调的色彩叠合在同一主音上。</span></li><li id="ref-profile-profile-xu_advanced-p0257" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
 
 <div class="ocr-text">246高级和声学教程<br>
 已经不是当初16世纪以前的教会调式和声了，它是建立在大小调基础之上的一种新<br>
@@ -1015,7 +1010,7 @@ D<br>
 ![徐平力《高级和声学教程》 PDF p.273（整页影印）](../assets/books/xu_advanced/p0273.jpg)
 
 <!-- MANUAL-REFS:p0273 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-brightness-order-p0273" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-brightness-order">调式、音阶与音级 · scale.brightness-order</a><br><span class="ref-text">手册提炼：调式色彩可按主音上方大音程、增音程的数量排序，形成从利底亚到洛克里亚的明亮度序列。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-brightness-order-p0273" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-brightness-order">调式、音阶与音级 / scale.brightness-order</a><br><span class="ref-text">手册提炼：调式色彩可按主音上方大音程、增音程的数量排序，形成从利底亚到洛克里亚的明亮度序列。</span></li></ul></div>
 
 <div class="ocr-text">262高级和声学教程<br>
 新理念是近现代作曲家所追求的有别于传统的创作手法之一。它既联系着过去，又代<br>
@@ -1079,7 +1074,7 @@ t-S-dt<br>
 ![徐平力《高级和声学教程》 PDF p.278（整页影印）](../assets/books/xu_advanced/p0278.jpg)
 
 <!-- MANUAL-REFS:p0278 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-late-tonal-p0278" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-late-tonal">色彩和声与调式色彩 · color-harmony.late-tonal</a><br><span class="ref-text">手册提炼：晚期调性和声通过六度替代属和弦、变化中音、功能九和弦、三度扩张与色彩性连续不断削弱传统功能边界。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-late-tonal-p0278" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-late-tonal">色彩和声与调式色彩 / color-harmony.late-tonal</a><br><span class="ref-text">手册提炼：晚期调性和声通过六度替代属和弦、变化中音、功能九和弦、三度扩张与色彩性连续不断削弱传统功能边界。</span></li></ul></div>
 
 <div class="ocr-text">第十五章<br>
 中音对置与三度循环<br>
@@ -1113,7 +1108,7 @@ V）；浪漫主义时期强调变格进行（S—T）、强调色彩音级（�
 ![徐平力《高级和声学教程》 PDF p.345（整页影印）](../assets/books/xu_advanced/p0345.jpg)
 
 <!-- MANUAL-REFS:p0345 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-xu_advanced-p0345" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-xu_advanced-p0345" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
 
 <div class="ocr-text">334高级和声学教程<br>
 例18-432<br>
@@ -1144,7 +1139,7 @@ PP<br>
 ![徐平力《高级和声学教程》 PDF p.347（整页影印）](../assets/books/xu_advanced/p0347.jpg)
 
 <!-- MANUAL-REFS:p0347 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-xu_advanced-p0347" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-xu_advanced-p0347" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 徐平力高级</a><br><span class="ref-text">手册将本页列为《徐平力高级》代表页；该书定位：高级功能和声：变和弦、持续音、调性远近、交替转调、线性与平行进行。</span></li></ul></div>
 
 <div class="ocr-text">336高级和声学教程<br>
 例18-435<br>
@@ -1179,7 +1174,7 @@ PP<br>
 ![徐平力《高级和声学教程》 PDF p.364（整页影印）](../assets/books/xu_advanced/p0364.jpg)
 
 <!-- MANUAL-REFS:p0364 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-seventh-ninth-composite-p0364" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-ninth-composite">七和弦、九和弦与不协和等级 · seventh.ninth-composite</a><br><span class="ref-text">手册提炼：属九和弦在属功能上叠入下属功能因素，形成复合功能；九音通常不可省略并下行解决。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-seventh-ninth-composite-p0364" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-ninth-composite">七和弦、九和弦与不协和等级 / seventh.ninth-composite</a><br><span class="ref-text">手册提炼：属九和弦在属功能上叠入下属功能因素，形成复合功能；九音通常不可省略并下行解决。</span></li></ul></div>
 
 <div class="ocr-text">第十八章线性和声与平行进行353<br>
 上例是平行九和弦的例子，这里采用线性和声的方式，所进行的半音级进下行。<br>
@@ -1213,7 +1208,7 @@ rit<br>
 ![徐平力《高级和声学教程》 PDF p.379（整页影印）](../assets/books/xu_advanced/p0379.jpg)
 
 <!-- MANUAL-REFS:p0379 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0379" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 · voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-xu_advanced-p0379-1-p0379" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-xu_advanced-p0379-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0379" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 / voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-xu_advanced-p0379-1-p0379" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-xu_advanced-p0379-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li></ul></div>
 
 <div class="ocr-text">第十九章<br>
 和声演变的几个问题<br>
@@ -1247,7 +1242,7 @@ rit<br>
 ![徐平力《高级和声学教程》 PDF p.380（整页影印）](../assets/books/xu_advanced/p0380.jpg)
 
 <!-- MANUAL-REFS:p0380 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-features-p0380" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-features">无调性与自由音高组织 · atonal.features</a><br><span class="ref-text">手册提炼：自由无调性常避免主和弦与大三、小三和弦，自由运用半音阶与不协和音，并让每首作品自定进行规则。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-features-p0380" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-features">无调性与自由音高组织 / atonal.features</a><br><span class="ref-text">手册提炼：自由无调性常避免主和弦与大三、小三和弦，自由运用半音阶与不协和音，并让每首作品自定进行规则。</span></li></ul></div>
 
 <div class="ocr-text">第十九章和声演变的几个问题369<br>
 所谓“解放”就是要使它们获得与和弦音平等的地位。<br>
@@ -1291,7 +1286,7 @@ rit<br>
 ![徐平力《高级和声学教程》 PDF p.389（整页影印）](../assets/books/xu_advanced/p0389.jpg)
 
 <!-- MANUAL-REFS:p0389 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-function-sequence-p0389" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-function-sequence">自然音级功能：T–S–D · diatonic.function-sequence</a><br><span class="ref-text">手册提炼：功能和声的基本序列是稳定—不稳定—稳定，典型为 T–S–D–T；D–S 属特殊情况而非常规。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-function-sequence-p0389" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-function-sequence">自然音级功能：T–S–D / diatonic.function-sequence</a><br><span class="ref-text">手册提炼：功能和声的基本序列是稳定—不稳定—稳定，典型为 T–S–D–T；D–S 属特殊情况。</span></li></ul></div>
 
 <div class="ocr-text">378高级和声学教程<br>
 四、调性的建立与瓦解问题<br>
@@ -1325,7 +1320,7 @@ Allegretto<br>
 ![徐平力《高级和声学教程》 PDF p.429（整页影印）](../assets/books/xu_advanced/p0429.jpg)
 
 <!-- MANUAL-REFS:p0429 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-tonic-subdominant-dominant-p0429" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-tonic-subdominant-dominant">自然音级功能：T–S–D · diatonic.tonic-subdominant-dominant</a><br><span class="ref-text">手册提炼：大调 I、IV、V 分别承担主、下属、属的核心功能，其他自然三和弦按共同音与倾向归入功能组。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-tonic-subdominant-dominant-p0429" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-tonic-subdominant-dominant">自然音级功能：T–S–D / diatonic.tonic-subdominant-dominant</a><br><span class="ref-text">手册提炼：大调 I、IV、V 分别承担主、下属、属的核心功能，其他自然三和弦按共同音与倾向归入功能组。</span></li></ul></div>
 
 <div class="ocr-text">418高级和声学教程<br>
 属七连锁式的<br>
@@ -1362,7 +1357,7 @@ Allegretto<br>
 ![徐平力《高级和声学教程》 PDF p.434（整页影印）](../assets/books/xu_advanced/p0434.jpg)
 
 <!-- MANUAL-REFS:p0434 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-borrowed-p0434" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-borrowed">同主音调式交替（借用和弦） · modal-interchange.borrowed</a><br><span class="ref-text">手册提炼：同主音交替以主音不变为前提，把另一调式的特性音级与和弦借入当前调式，是变化和弦的重要来源。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-borrowed-p0434" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-borrowed">同主音调式交替（借用和弦） / modal-interchange.borrowed</a><br><span class="ref-text">手册提炼：同主音交替以主音不变为前提，把另一调式的特性音级与和弦借入当前调式，是变化和弦的重要来源。</span></li></ul></div>
 
 <div class="ocr-text">第二十一章浪漫主义和声的理论与实践423<br>
 确切地说，同主音调式交替与同主音调式交替有所不同。同主音调式交替属于主<br>
@@ -1419,7 +1414,7 @@ d小调：DDVII7</div>
 ![徐平力《高级和声学教程》 PDF p.469（整页影印）](../assets/books/xu_advanced/p0469.jpg)
 
 <!-- MANUAL-REFS:p0469 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-symmetry-whole-tone-p0469" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-symmetry-whole-tone">对称音阶与有限移位 · symmetry.whole-tone</a><br><span class="ref-text">手册提炼：全音阶把八度等分为六个全音，只有两种不同组成音的移位，缺乏导音与纯五度，因而削弱功能调性。</span></li><li id="ref-claim-scale-twentieth-century-materials-p0469" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-twentieth-century-materials">调式、音阶与音级 · scale.twentieth-century-materials</a><br><span class="ref-text">手册提炼：二十世纪音阶材料扩展到多种人工音阶、五声/六声、全音与半音音阶；七种自然调式仍可使用，但中心与用法不再受共同实践语法约束。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-symmetry-whole-tone-p0469" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-symmetry-whole-tone">对称音阶与有限移位 / symmetry.whole-tone</a><br><span class="ref-text">手册提炼：全音阶把八度等分为六个全音，只有两种不同组成音的移位，缺乏导音与纯五度，因而削弱功能调性。</span></li><li id="ref-claim-scale-twentieth-century-materials-p0469" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-twentieth-century-materials">调式、音阶与音级 / scale.twentieth-century-materials</a><br><span class="ref-text">手册提炼：二十世纪音阶材料扩展到多种人工音阶、五声/六声、全音与半音音阶；七种自然调式仍可使用，但中心与用法不再受共同实践语法约束。</span></li></ul></div>
 
 <div class="ocr-text">458高级和声学教程<br>
 将不同地区、不同民族、不同调式风格特征的带有个性化的音乐语言呈现出来，成为<br>
@@ -1455,7 +1450,7 @@ E大调：D9<br>
 ![徐平力《高级和声学教程》 PDF p.474（整页影印）](../assets/books/xu_advanced/p0474.jpg)
 
 <!-- MANUAL-REFS:p0474 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-chromaticism-nineteenth-century-complexity-p0474" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-chromaticism-nineteenth-century-complexity">半音化与变化和弦 · chromaticism.nineteenth-century-complexity</a><br><span class="ref-text">手册提炼：19 世纪后期起，表现需求推动和弦结构复杂化：高度叠置、附加音、非三度叠置与复合和弦共同扩大色彩与紧张度。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-chromaticism-nineteenth-century-complexity-p0474" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-chromaticism-nineteenth-century-complexity">半音化与变化和弦 / chromaticism.nineteenth-century-complexity</a><br><span class="ref-text">手册提炼：19 世纪后期起，表现需求推动和弦结构复杂化：高度叠置、附加音、非三度叠置与复合和弦共同扩大色彩与紧张度。</span></li></ul></div>
 
 <div class="ocr-text">第二十三章和声教学中的近现代和声理论463<br>
 成的小品。<br>
@@ -1498,7 +1493,7 @@ E大调：D9<br>
 ![徐平力《高级和声学教程》 PDF p.485（整页影印）](../assets/books/xu_advanced/p0485.jpg)
 
 <!-- MANUAL-REFS:p0485 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-definition-p0485" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-definition">无调性与自由音高组织 · atonal.definition</a><br><span class="ref-text">手册提炼：无调性避免形成任何调中心；音高、音程、和弦与节奏关系仍需组织，只是功能进行不再承担调性结构。</span></li><li id="ref-claim-atonal-definition-persichetti-p0485" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-definition-persichetti">无调性与自由音高组织 · atonal.definition-persichetti</a><br><span class="ref-text">手册提炼：无调性指明确调性感觉的削弱或消失，以及音乐中不存在调引力；无调性写作仍通过音程、音区、旋律与排列组织音响。</span></li><li id="ref-claim-atonal-expanded-tonality-overlap-p0485" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-expanded-tonality-overlap">无调性与自由音高组织 · atonal.expanded-tonality-overlap</a><br><span class="ref-text">手册提炼：扩展调性、自由无调性与十二音在同一时期并存；各流派都以不同方式控制纵向和声事件，年代上并无截然断裂。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-definition-p0485" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-definition">无调性与自由音高组织 / atonal.definition</a><br><span class="ref-text">手册提炼：无调性避免形成任何调中心；音高、音程、和弦与节奏关系仍需组织，只是功能进行不再承担调性结构。</span></li><li id="ref-claim-atonal-definition-persichetti-p0485" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-definition-persichetti">无调性与自由音高组织 / atonal.definition-persichetti</a><br><span class="ref-text">手册提炼：无调性指明确调性感觉的削弱或消失，以及音乐中不存在调引力；无调性写作仍通过音程、音区、旋律与排列组织音响。</span></li><li id="ref-claim-atonal-expanded-tonality-overlap-p0485" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-expanded-tonality-overlap">无调性与自由音高组织 / atonal.expanded-tonality-overlap</a><br><span class="ref-text">手册提炼：扩展调性、自由无调性与十二音在同一时期并存；各流派都以不同方式控制纵向和声事件，年代上并无截然断裂。</span></li></ul></div>
 
 <div class="ocr-text">474高级和声学教程<br>
 无调性是指没有调性中心，音响组织缺乏调性感觉的创作手法与音乐类型。所谓<br>

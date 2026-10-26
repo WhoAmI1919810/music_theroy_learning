@@ -91,7 +91,7 @@
       const href = '../docs/books/' + ref.book + '.html#' +
         refAnchor('period', period.id + '-' + (index + 1), ref.page);
       return '<a href="' + esc(href) + '" target="_blank" rel="noopener" title="' + esc(ref.quote) + '">' +
-        esc(label) + ' · PDF p.' + ref.page + '</a>';
+        esc(label) + ' / PDF p.' + ref.page + '</a>';
     }).join('');
   }
 
@@ -111,7 +111,7 @@
     return state.requiredPcs.map((pc) => {
       const role = E.chordToneRole(chord, pc);
       return noteLabel(pc, state.preferFlats) + (role ? '＝' + role : '（缺）');
-    }).join(' · ');
+    }).join(' / ');
   }
 
   function inversionText(inversion) {
@@ -150,7 +150,7 @@
   function voiceConstraintSummary() {
     const soprano = state.sopranoMidi == null ? '高音不限' : '固定高音 ' + midiNoteLabel(state.sopranoMidi);
     const inversion = state.inversionChoice === 'auto' ? '转位自动' : inversionText(Number(state.inversionChoice));
-    return soprano + ' · ' + inversion + '（SATB）';
+    return soprano + ' / ' + inversion + '（SATB）';
   }
 
   function renderMelodyPcs() {
@@ -187,7 +187,7 @@
       { value:'3', label:'第三转位' }
     ], state.inversionChoice);
     $('#voiceConstraintNote').textContent = voiceConstraintSummary() +
-      (state.inversionChoice === '3' ? ' · 第三转位只用于四音及以上和弦' : '') + '。';
+      (state.inversionChoice === '3' ? ' / 第三转位只用于四音及以上和弦' : '') + '。';
     $$('#periodStyle [data-period-style]').forEach((btn) => {
       const active = btn.dataset.periodStyle === state.periodStyle;
       btn.classList.toggle('active', active);
@@ -208,7 +208,7 @@
     if (state.sopranoMidi != null) constraints.push('高音 ' + midiNoteLabel(state.sopranoMidi));
     if (state.inversionChoice !== 'auto') constraints.push(inversionText(Number(state.inversionChoice)));
     $('#harmonizeStatus').innerHTML = constraints.length
-      ? '<span class="' + (matches ? 'ok' : 'warn') + '">' + esc(constraints.join(' · ')) + '</span><span>当前匹配 ' + matches + ' 个和弦</span>' +
+      ? '<span class="' + (matches ? 'ok' : 'warn') + '">' + esc(constraints.join(' / ')) + '</span><span>当前匹配 ' + matches + ' 个和弦</span>' +
         (matches ? '' : '<span class="warn">没有和弦能同时满足音级、高音与时期条件；请放宽一项。</span>')
       : (matches ? '<span>未固定旋律音；当前显示 ' + matches + ' 个符合时期语法的和弦。</span>'
         : '<span class="warn">当前调式与所选时期没有共享的和弦库存；请切换调式或时期。</span>');
@@ -283,7 +283,7 @@
 
   function chordTitle(chord) {
     const notes = chord.noteNames.map(pretty).join('–');
-    return chord.roman + ' · ' + notes + ' · ' + chord.quality.name;
+    return chord.roman + ' / ' + notes + ' / ' + chord.quality.name;
   }
 
   function filteredCatalog() {
@@ -316,7 +316,7 @@
         const selected = state.selectedKey === chord.key;
         return '<button class="chord-card ' + categoryClass(cat) + (selected ? ' is-selected' : '') + '" data-chord-key="' + esc(chord.key) + '" title="' + esc(chordTitle(chord)) + '">' +
           '<span class="numeral">' + esc(pretty(chord.roman)) + '</span>' +
-          '<span class="chord-mini"><strong>' + esc(chord.noteNames.map(pretty).join(' · ')) + '</strong><span>' + esc(chord.quality.name) + '</span></span>' +
+          '<span class="chord-mini"><strong>' + esc(chord.noteNames.map(pretty).join(' / ')) + '</strong><span>' + esc(chord.quality.name) + '</span></span>' +
         '</button>';
       }).join('');
       return '<div class="palette-group"><div class="palette-group-head">' + esc(CATEGORY_NAMES[cat] || cat) + '</div><div class="palette-items">' + cards + '</div></div>';
@@ -388,13 +388,13 @@
       box.innerHTML = state.progression.map((chord, i) => {
         const voicing = E.voicingFromChord(chord);
         const inversion = voicing ? voicing.inversion : (chord.inversion || 0);
-        const voicingTitle = voicing ? ' · ' + satbNotesHtml(voicing).replace(/<[^>]+>/g, ' ') : '';
+        const voicingTitle = voicing ? ' / ' + satbNotesHtml(voicing).replace(/<[^>]+>/g, ' ') : '';
         return '<div class="prog-item" data-prog="' + i + '">' +
           '<button class="prog-main" data-select-prog="' + i + '" title="选择并查看 ' + esc(chordTitle(chord) + voicingTitle) + '">' +
             '<span class="prog-head"><span class="prog-index">' + String(i + 1).padStart(2, '0') + '</span>' +
               '<span class="prog-inversion">' + esc(inversionText(inversion)) + '</span></span>' +
             '<span class="prog-roman">' + esc(pretty(chord.roman)) + '</span>' +
-            '<span class="prog-notes">' + esc(chord.noteNames.map(pretty).join(' · ')) + '</span>' +
+            '<span class="prog-notes">' + esc(chord.noteNames.map(pretty).join(' / ')) + '</span>' +
             satbNotesHtml(voicing, 'prog-satb') +
             '<span class="prog-periods">' + periodBadgesForChord(chord) + '</span>' +
           '</button>' +
@@ -427,7 +427,7 @@
     $('#analysis').innerHTML = result.rows.map((row, i) => {
       const cad = cadenceAt.get(i);
       return '<span class="analysis-item' + (cad ? ' cadence' : '') + '"><strong>' + esc(pretty(row.roman)) + '</strong> ' + esc(row.function) +
-        (cad ? ' · ' + esc(cad.join(' / ')) : '') + '</span>';
+        (cad ? ' / ' + esc(cad.join(' / ')) : '') + '</span>';
     }).join('') + '<span class="analysis-item">功能链 ' + esc(result.rows.map((r) => r.function).join(' → ')) + '</span>' +
       (() => {
         const usage = {};
@@ -435,7 +435,7 @@
         const labels = (D.PERIODS || []).filter((period) => usage[period.id]).map((period) => period.short);
         const selected = periodById(state.periodStyle);
         return '<span class="analysis-item period-summary" title="标签表示和弦可适用的历史语法；同一和弦可以跨阶段存在。">' +
-          esc(selected ? selected.short + '语法 · 进行覆盖' : '时期覆盖') + '：' + esc(labels.join(' / ')) + '</span>';
+          esc(selected ? selected.short + '语法 / 进行覆盖' : '时期覆盖') + '：' + esc(labels.join(' / ')) + '</span>';
       })() + (() => {
         const cards = [];
         for (let i = 1; i < state.progression.length; i++) {
@@ -453,7 +453,7 @@
             : '<div class="vl-ok">✓ 无平行五/八度、隐伏五八、交叉、重叠与倾向音解决问题</div>';
           cards.push('<div class="vl-card' + (report.issues.length ? ' has-issue' : '') + '">' +
             '<div class="vl-head"><b>' + esc(pretty(state.progression[i - 1].roman)) + ' → ' + esc(pretty(state.progression[i].roman)) + '</b>' +
-              '<span>' + report.totalMotion + ' 半音 · ' + (report.issues.length ? report.issues.length + ' 项检查未通过' : '检查通过') + '</span></div>' +
+              '<span>' + report.totalMotion + ' 半音 / ' + (report.issues.length ? report.issues.length + ' 项检查未通过' : '检查通过') + '</span></div>' +
             '<div class="vl-motions">' + motions + '</div>' + issues +
           '</div>');
         }
@@ -475,11 +475,11 @@
     nextItems = (grouped[state.nextFilter] || []).slice(0, 12);
     const last = state.progression[state.progression.length - 1];
     const selectedPeriod = periodById(state.periodStyle);
-    const noteHint = state.requiredPcs.length ? ' · 必含 ' + state.requiredPcs.map((pc) => noteLabel(pc, state.preferFlats)).join('＋') : '';
-    const voiceHint = (state.sopranoMidi == null ? '' : ' · 高音 ' + midiNoteLabel(state.sopranoMidi)) +
-      (state.inversionChoice === 'auto' ? '' : ' · ' + inversionText(Number(state.inversionChoice)));
+    const noteHint = state.requiredPcs.length ? ' / 必含 ' + state.requiredPcs.map((pc) => noteLabel(pc, state.preferFlats)).join('＋') : '';
+    const voiceHint = (state.sopranoMidi == null ? '' : ' / 高音 ' + midiNoteLabel(state.sopranoMidi)) +
+      (state.inversionChoice === 'auto' ? '' : ' / ' + inversionText(Number(state.inversionChoice)));
     $('#nextHint').textContent = (last ? '从 ' + pretty(last.roman) + ' 出发' : '建立初始中心') +
-      (selectedPeriod ? ' · ' + selectedPeriod.short : '') + noteHint + voiceHint;
+      (selectedPeriod ? ' / ' + selectedPeriod.short : '') + noteHint + voiceHint;
     if (!nextItems.length) {
       const reason = grouped.emptyReason || '此分类暂无推荐。换成“平滑”或“色彩”，或减少约束。';
       $('#nextList').innerHTML = '<div class="next-empty">' + esc(reason) + '</div>';
@@ -489,18 +489,18 @@
       const chord = item.chord;
       const score = Math.max(0, Math.min(1, Number(item.score) || 0));
       const targetRoman = item.targetRoman && state.nextFilter === 'modulation' ? ' → ' + pretty(item.targetRoman) : '';
-      const reasons = (item.reasons || []).slice(0, 2).join(' · ');
+      const reasons = (item.reasons || []).slice(0, 2).join(' / ');
       const warnings = [...new Set(item.warnings || [])];
       const periods = (item.periodFits || E.chordPeriodFits(chord)).map(periodBadgeHtml).join('');
       const roles = (item.constraintRoles || []).filter((entry) => entry.role)
-        .map((entry) => noteLabel(entry.pc, state.preferFlats) + '＝' + entry.role).join(' · ');
-      return '<button class="next-item' + (warnings.length ? ' has-issue' : '') + '" data-next="' + i + '" title="' + esc(chordTitle(chord) + (item.voicing ? ' · ' + inversionText(item.voicing.inversion) : '')) + '">' +
-        '<span class="next-top"><span class="next-roman">' + esc(pretty(chord.roman)) + targetRoman + '</span><span class="next-chord">' + esc(chord.noteNames.map(pretty).join(' · ')) +
+        .map((entry) => noteLabel(entry.pc, state.preferFlats) + '＝' + entry.role).join(' / ');
+      return '<button class="next-item' + (warnings.length ? ' has-issue' : '') + '" data-next="' + i + '" title="' + esc(chordTitle(chord) + (item.voicing ? ' / ' + inversionText(item.voicing.inversion) : '')) + '">' +
+        '<span class="next-top"><span class="next-roman">' + esc(pretty(chord.roman)) + targetRoman + '</span><span class="next-chord">' + esc(chord.noteNames.map(pretty).join(' / ')) +
           (item.voicing ? '<small>' + esc(inversionText(item.voicing.inversion)) + '</small>' : '') + '</span><span class="next-score"><i style="width:' + Math.round(score * 100) + '%"></i></span></span>' +
         (item.voicing ? satbNotesHtml(item.voicing, 'next-satb') : '') +
         '<span class="next-reason">' + esc(reasons || chord.functionLabel || '可用连接') + '</span>' +
         '<span class="next-periods">' + periods + (roles ? '<span class="next-constraint">含 ' + esc(roles) + '</span>' : '') + '</span>' +
-        (warnings.length ? '<span class="next-warning">⚠ ' + esc(warnings.slice(0, 2).join(' · ')) + (warnings.length > 2 ? ' …' : '') + '</span>' : '') +
+        (warnings.length ? '<span class="next-warning">⚠ ' + esc(warnings.slice(0, 2).join(' / ')) + (warnings.length > 2 ? ' …' : '') + '</span>' : '') +
       '</button>';
     }).join('');
     $$('#nextList [data-next]').forEach((btn) => btn.addEventListener('click', () => {
@@ -541,7 +541,7 @@
       ? '<div class="detail-period-basis"><b>本档教材依据</b>' + periodBasisLinks(selectedPeriod.id) + '</div>'
       : '<div class="detail-period-basis">标签表示和弦可适用的历史语法；同一和弦可以跨阶段出现。</div>';
     const constraintInfo = state.requiredPcs.length
-      ? '<div class="info-line"><b>指定音</b><span>' + esc(constraintRoleText(chord)) + ' · ' +
+      ? '<div class="info-line"><b>指定音</b><span>' + esc(constraintRoleText(chord)) + ' / ' +
         (E.chordIncludesPcs(chord, state.requiredPcs) ? '已满足' : '未满足') + '</span></div>'
       : '';
     const selectedIndex = state.progression.indexOf(chord);
@@ -551,8 +551,8 @@
     const detailReport = detailVoicing && previous ? E.analyzeVoiceLeading(previous, E.materializeVoicing(chord, detailVoicing)) : null;
     const playableChord = detailVoicing && !E.voicingFromChord(chord) ? E.materializeVoicing(chord, detailVoicing) : chord;
     const detailVoiceInfo = detailVoicing
-      ? '<div class="info-line"><b>SATB</b><span>' + satbNotesHtml(detailVoicing) + ' · ' + esc(inversionText(detailVoicing.inversion)) +
-        ' · 低音 ' + esc(midiNoteLabel(detailVoicing.bass)) + '</span></div>'
+      ? '<div class="info-line"><b>SATB</b><span>' + satbNotesHtml(detailVoicing) + ' / ' + esc(inversionText(detailVoicing.inversion)) +
+        ' / 低音 ' + esc(midiNoteLabel(detailVoicing.bass)) + '</span></div>'
       : '<div class="info-line"><b>SATB</b><span class="warn-text">' + esc(E.voicingFailureReason(chord, harmonizationOptions())) + '</span></div>';
     const detailMotion = detailReport ? [3, 2, 1, 0].map((index) => {
       const voice = detailReport.voices[index];
@@ -572,25 +572,25 @@
       limit: 8, preferFlats: state.preferFlats
     });
     const interpretations = detailInterpretations.map((item, i) => {
-      const role = pretty(item.targetRoman) + ' · ' + (CATEGORY_NAMES[item.targetCategory] || item.targetCategory);
-      return '<button class="interpret-item" data-interpret="' + i + '" title="' + esc(item.reasons.join(' · ')) + '">' +
+      const role = pretty(item.targetRoman) + ' / ' + (CATEGORY_NAMES[item.targetCategory] || item.targetCategory);
+      return '<button class="interpret-item" data-interpret="' + i + '" title="' + esc(item.reasons.join(' / ')) + '">' +
         '<b>' + esc(pretty(item.targetLabel)) + '</b><span>' + esc(role) + '</span>' +
-        '<small>' + esc(item.reasons.slice(0, 2).join(' · ')) + '</small>' +
+        '<small>' + esc(item.reasons.slice(0, 2).join(' / ')) + '</small>' +
       '</button>';
     }).join('') || '<span class="muted">当前和弦没有可比对的调式重释。</span>';
     const connections = detailConnections.map((item, i) => {
-      return '<button class="connection-pill" data-detail-conn="' + i + '">' + esc(pretty(item.chord.roman)) + ' · ' + esc(item.chord.noteNames.map(pretty).join(' ')) + '</button>';
+      return '<button class="connection-pill" data-detail-conn="' + i + '">' + esc(pretty(item.chord.roman)) + ' / ' + esc(item.chord.noteNames.map(pretty).join(' ')) + '</button>';
     }).join('') || '<span class="muted">没有足够材料生成连接。</span>';
     $('#detailContent').innerHTML =
       '<div class="detail-hero"><div class="hero-main"><div class="detail-roman">' + esc(pretty(chord.roman)) + '</div>' +
-        '<div class="detail-title"><h3>' + esc(chord.noteNames.map(pretty).join(' · ')) + '</h3><p>' + esc(chord.quality.name) + ' · 根音 ' + esc(pretty(fallback)) + ' · ' + esc(CATEGORY_NAMES[chord.category] || chord.category) + '</p></div></div>' +
+        '<div class="detail-title"><h3>' + esc(chord.noteNames.map(pretty).join(' / ')) + '</h3><p>' + esc(chord.quality.name) + ' / 根音 ' + esc(pretty(fallback)) + ' / ' + esc(CATEGORY_NAMES[chord.category] || chord.category) + '</p></div></div>' +
         '<div class="detail-actions"><button class="small" id="detailPlay">▶ 试听</button><button class="small" id="detailRoll">琶音</button><button class="small primary" id="detailAdd">加入进行</button></div>' +
       '</div>' +
       '<div class="detail-body"><div>' +
         '<h4>原理与应用</h4><p>' + esc(chord.description || chord.functionLabel || '和弦的功能由当前调域与上下文决定。') + '</p>' +
-        '<div class="info-list"><div class="info-line"><b>当前功能</b><span>' + esc(chord.function) + ' · ' + esc(chord.functionLabel || '') + '</span></div>' +
-        '<div class="info-line"><b>音集</b><span>[' + chord.pcs.join(', ') + '] · ' + chord.pcs.length + ' 音</span></div>' +
-        '<div class="info-line"><b>稳定度</b><span>' + Math.round((chord.stability || 0) * 100) + '% · 色彩度 ' + Math.round((chord.color || 0) * 100) + '%</span></div>' +
+        '<div class="info-list"><div class="info-line"><b>当前功能</b><span>' + esc(chord.function) + ' / ' + esc(chord.functionLabel || '') + '</span></div>' +
+        '<div class="info-line"><b>音集</b><span>[' + chord.pcs.join(', ') + '] / ' + chord.pcs.length + ' 音</span></div>' +
+        '<div class="info-line"><b>稳定度</b><span>' + Math.round((chord.stability || 0) * 100) + '% / 色彩度 ' + Math.round((chord.color || 0) * 100) + '%</span></div>' +
         constraintInfo + detailVoiceInfo + '</div>' +
         '<div class="tag-row"><span class="tag ' + tagClass + '">' + esc(chord.functionLabel || chord.function) + '</span>' +
         uniq((chord.tags || []).concat(chord.seventh ? ['七和弦'] : [])).slice(0, 7).map((tag) => '<span class="tag">' + esc(tag) + '</span>').join('') + '</div>' +
@@ -598,7 +598,7 @@
         '<div class="period-usage-list">' + periodUsage + '</div>' + periodBasis +
       '</div><div>' +
         detailVoiceCheck + '<h4>倾向音与解决</h4>' + (tendency ? '<ul class="tendency-list">' + tendency + '</ul>' : '<p>没有必须解决的强倾向音；可用共同音、级进或色彩关系连接。</p>') +
-        '<h4>在此调中的其他解释</h4><div class="tag-row">' + replacements.map((r) => '<span class="tag gold">' + esc(pretty(r.roman)) + ' · ' + esc(r.function) + '</span>').join('') + '</div>' +
+        '<h4>在此调中的其他解释</h4><div class="tag-row">' + replacements.map((r) => '<span class="tag gold">' + esc(pretty(r.roman)) + ' / ' + esc(r.function) + '</span>').join('') + '</div>' +
         '<h4 style="margin-top:12px">跨调式用途 <span class="muted">点击设为目标</span></h4><div class="interpret-list">' + interpretations + '</div>' +
         '<h4 style="margin-top:12px">推荐后续</h4><div class="connection-list">' + connections + '</div>' +
       '</div></div>';
@@ -623,8 +623,8 @@
       const prepared = chordWithVoicing(chord, previous);
       const notes = A.playChord(prepared, { roll: !!roll, duration: 1.5 });
       const voicing = E.voicingFromChord(prepared);
-      $('#keyboardReadout').textContent = '正在试听 ' + chord.roman + '：' + chord.noteNames.map(pretty).join(' · ') +
-        (voicing ? '（S ' + midiNoteLabel(voicing.soprano) + ' · A ' + midiNoteLabel(voicing.alto) + ' · T ' + midiNoteLabel(voicing.tenor) + ' · B ' + midiNoteLabel(voicing.bass) + '）' : '') +
+      $('#keyboardReadout').textContent = '正在试听 ' + chord.roman + '：' + chord.noteNames.map(pretty).join(' / ') +
+        (voicing ? '（S ' + midiNoteLabel(voicing.soprano) + ' / A ' + midiNoteLabel(voicing.alto) + ' / T ' + midiNoteLabel(voicing.tenor) + ' / B ' + midiNoteLabel(voicing.bass) + '）' : '') +
         '（MIDI ' + notes.join(', ') + '）';
     } catch (error) {
       toast(error.message);
@@ -680,7 +680,7 @@
       ? '｜必含 ' + state.requiredPcs.map((pc) => noteLabel(pc, state.preferFlats)).join('、') : '';
     const sopranoReadout = state.sopranoMidi == null ? '' : '｜固定高音 ' + midiNoteLabel(state.sopranoMidi);
     if (chord) {
-      $('#keyboardReadout').textContent = chord.roman + '：' + chord.noteNames.map(pretty).join(' · ') + requiredReadout + sopranoReadout + '｜点击琴键可单独试听';
+      $('#keyboardReadout').textContent = chord.roman + '：' + chord.noteNames.map(pretty).join(' / ') + requiredReadout + sopranoReadout + '｜点击琴键可单独试听';
     } else if (requiredReadout) {
       $('#keyboardReadout').textContent = '必含音高亮' + requiredReadout + sopranoReadout + '｜点击琴键可单独试听';
     }
@@ -716,10 +716,10 @@
       const role = item.pivotRoman
         ? (last ? pretty(last.roman) + ' = ' + pretty(item.pivotRoman) : '中介和弦')
         : (item.targetTonicRoman ? '目标主和弦 ' + pretty(item.targetTonicRoman) : item.relation.label);
-      return '<button class="radar-item' + (active ? ' active' : '') + '" data-radar="' + i + '" title="' + esc(item.reasons.join(' · ')) + '">' +
+      return '<button class="radar-item' + (active ? ' active' : '') + '" data-radar="' + i + '" title="' + esc(item.reasons.join(' / ')) + '">' +
         '<span class="radar-top"><span class="radar-target">' + esc(pretty(item.targetLabel)) + '</span><span class="radar-score">' + Math.round(item.score * 100) + '</span></span>' +
         '<span class="radar-role">' + esc(role) + '</span>' +
-        '<span class="radar-reason">' + esc(item.reasons.slice(0, 2).join(' · ')) + '</span>' +
+        '<span class="radar-reason">' + esc(item.reasons.slice(0, 2).join(' / ')) + '</span>' +
       '</button>';
     }).join('');
     $$('#targetRadar [data-radar]').forEach((btn) => btn.addEventListener('click', () => {
@@ -735,7 +735,7 @@
     renderRadar();
     const lastChord = state.progression[state.progression.length - 1] || null;
     const relation = E.keyRelation(state.tonic, state.mode, state.targetTonic, state.targetMode);
-    const shared = relation.sharedPcs.map((pc) => noteLabel(pc, state.preferFlats || state.targetTonic.includes('b'))).join(' · ');
+    const shared = relation.sharedPcs.map((pc) => noteLabel(pc, state.preferFlats || state.targetTonic.includes('b'))).join(' / ');
     const sourceLabel = keyLabel();
     const targetLabel = pretty(state.targetTonic) + ' ' + E.getMode(state.targetMode).short;
     $('#relationLabel').textContent = relation.label;
@@ -746,14 +746,14 @@
         '<div class="relation-stat"><span>难度</span><b>' + Math.round(relation.difficulty * 100) + '%</b></div>' +
         '<div class="relation-stat" style="grid-column:1/-1"><span>共同音级</span><b>' + esc(shared || '无') + '</b></div>' +
       '</div>' +
-      '<div class="mod-start">' + (lastChord ? '当前进行起点：' + esc(pretty(lastChord.roman)) + ' · ' + esc(lastChord.noteNames.map(pretty).join(' · ')) : '当前从主调开始；加入和弦后会按最后一个和弦反查。') + '</div>';
+      '<div class="mod-start">' + (lastChord ? '当前进行起点：' + esc(pretty(lastChord.roman)) + ' / ' + esc(lastChord.noteNames.map(pretty).join(' / ')) : '当前从主调开始；加入和弦后会按最后一个和弦反查。') + '</div>';
     const pivots = E.commonPivots(state.tonic, state.mode, state.targetTonic, state.targetMode, { limit: 12 });
     if (!pivots.length) {
       $('#pivotList').innerHTML = '<div class="next-empty">两调没有完全同音集的大/小三和弦；可用共同音、半音声部或新调属和弦直接进入。</div>';
     } else {
       $('#pivotList').innerHTML = pivots.map((p) => {
-        return '<div class="pivot-item" title="' + esc(p.explanation) + '"><div class="pivot-item-top"><span class="pivot-note">' + esc(p.noteNames.map(pretty).join(' · ')) + '</span><span class="pivot-functions"><b>' + esc(pretty(p.sourceRoman)) + '</b> → <b>' + esc(pretty(p.targetRoman)) + '</b></span></div>' +
-          '<div class="pivot-explain">' + esc(p.sourceFunction) + ' 功能 → ' + esc(p.targetFunction) + ' 功能 · 中介评分 ' + Math.round(p.score * 100) + '</div></div>';
+        return '<div class="pivot-item" title="' + esc(p.explanation) + '"><div class="pivot-item-top"><span class="pivot-note">' + esc(p.noteNames.map(pretty).join(' / ')) + '</span><span class="pivot-functions"><b>' + esc(pretty(p.sourceRoman)) + '</b> → <b>' + esc(pretty(p.targetRoman)) + '</b></span></div>' +
+          '<div class="pivot-explain">' + esc(p.sourceFunction) + ' 功能 → ' + esc(p.targetFunction) + ' 功能 / 中介评分 ' + Math.round(p.score * 100) + '</div></div>';
       }).join('');
     }
     routes = E.modulationRoutes(state.tonic, state.mode, state.targetTonic, state.targetMode, {
@@ -770,7 +770,7 @@
         else if (j === 0) classNames.push('is-source');
         if (j === route.steps.length - 1) classNames.push('is-target');
         const roman = step.sourceRoman && step.targetRoman ? pretty(step.sourceRoman) + ' = ' + pretty(step.targetRoman) : pretty(step.roman);
-        return '<div class="' + classNames.join(' ') + '"><span class="step-key">' + esc(step.key || '') + '</span><span class="step-roman">' + esc(roman) + '</span><span class="step-notes">' + esc(step.noteNames.map(pretty).join(' · ')) + '</span></div>';
+        return '<div class="' + classNames.join(' ') + '"><span class="step-key">' + esc(step.key || '') + '</span><span class="step-roman">' + esc(roman) + '</span><span class="step-notes">' + esc(step.noteNames.map(pretty).join(' / ')) + '</span></div>';
       }).join('');
       return '<article class="route-card" data-route="' + i + '">' +
         '<div class="route-head"><div class="route-title"><span class="tag gold">' + String(i + 1).padStart(2, '0') + '</span><strong>' + esc(route.recipe) + '</strong><span class="route-score">' + Math.round(route.score * 100) + '%</span></div>' +
@@ -806,7 +806,7 @@
         },
         onDone: () => { if (token === playbackToken) toast('路线试听结束'); }
       });
-      toast('▶ ' + route.recipe + ' · ' + route.steps.map((s) => pretty(s.roman)).join(' → '));
+      toast('▶ ' + route.recipe + ' / ' + route.steps.map((s) => pretty(s.roman)).join(' → '));
     } catch (error) { toast(error.message); }
   }
 
@@ -831,7 +831,7 @@
     const rows = list.map((chord, i) => {
       const cat = CATEGORY_NAMES[chord.category] || chord.category;
       const tendencies = (chord.tendency || []).map((t) => t.label).slice(0, 1).join('；');
-      return '<tr><td class="t-roman">' + esc(pretty(chord.roman)) + '</td><td class="t-notes">' + esc(chord.noteNames.map(pretty).join(' · ')) + '</td>' +
+      return '<tr><td class="t-roman">' + esc(pretty(chord.roman)) + '</td><td class="t-notes">' + esc(chord.noteNames.map(pretty).join(' / ')) + '</td>' +
         '<td>' + esc(chord.quality.name) + '</td><td>' + esc(chord.functionLabel || chord.function) + (tendencies ? '<div class="t-cat">' + esc(tendencies) + '</div>' : '') + '</td>' +
         '<td class="t-cat">' + esc(cat) + '</td><td class="t-action"><button class="small" data-lib-select="' + i + '">原理</button><button class="small" data-lib-play="' + i + '">▶</button><button class="small primary" data-lib-add="' + i + '">加入</button></td></tr>';
     }).join('');
@@ -856,7 +856,7 @@
       const scale = E.scale(state.tonic, mode.id);
       return '<button class="mode-card' + (mode.id === state.mode ? ' active' : '') + '" data-mode-id="' + esc(mode.id) + '">' +
         '<strong>' + esc(mode.name) + '</strong><span>' + esc(mode.mood) + '</span>' +
-        '<div class="mode-notes">' + esc(scale.notes.map((n) => pretty(n.name)).join(' · ')) + '</div>' +
+        '<div class="mode-notes">' + esc(scale.notes.map((n) => pretty(n.name)).join(' / ')) + '</div>' +
       '</button>';
     }).join('');
     $$('#modeGallery [data-mode-id]').forEach((btn) => btn.addEventListener('click', () => {
@@ -920,8 +920,8 @@
     const common = D.COMMON_SET_CLASSES.find((item) => E.primeForm(item.pcs).join(',') === primeKey);
     const complementPcs = info.complement;
     $('#setResult').innerHTML =
-      '<div class="set-summary"><div class="set-notes">' + esc(pcs.map((pc) => setNoteLabel(pc)).join(' · ')) + '</div>' +
-        '<div class="set-prime">' + (common ? esc(common.name) + ' · ' + esc(common.note) : '音级集合 · 无序') + '</div></div>' +
+      '<div class="set-summary"><div class="set-notes">' + esc(pcs.map((pc) => setNoteLabel(pc)).join(' / ')) + '</div>' +
+        '<div class="set-prime">' + (common ? esc(common.name) + ' / ' + esc(common.note) : '音级集合 / 无序') + '</div></div>' +
       '<div class="stat-row">' +
         '<div class="stat-box"><span>常态</span><b>[' + info.normalForm.join(', ') + ']</b></div>' +
         '<div class="stat-box"><span>基本形</span><b>[' + info.primeForm.join(', ') + ']</b></div>' +
@@ -965,7 +965,7 @@
     }));
     const chords = E.chordsContaining(target, state.tonic, state.mode).slice(0, 24);
     $('#setChords').innerHTML = chords.map((chord, i) => {
-      return '<button class="chip" data-set-chord="' + i + '">' + esc(pretty(chord.roman)) + '<small>' + esc(chord.noteNames.map(pretty).join(' · ')) + '</small></button>';
+      return '<button class="chip" data-set-chord="' + i + '">' + esc(pretty(chord.roman)) + '<small>' + esc(chord.noteNames.map(pretty).join(' / ')) + '</small></button>';
     }).join('') || '<span class="chip-empty">当前调性库存中没有完整包含该集合的和弦。</span>';
     $$('#setChords [data-set-chord]').forEach((btn) => btn.addEventListener('click', () => {
       const chord = chords[Number(btn.dataset.setChord)];
@@ -984,7 +984,7 @@
     const current = state.neo.path[state.neo.path.length - 1];
     const chord = chordFromNeo(current);
     $('#neoRiemann').innerHTML =
-      '<div class="neo-current"><div><strong>' + esc(chord.noteNames.map(pretty).join(' · ')) + '</strong><span>' + (current.quality === 'maj' ? '大三和弦' : '小三和弦') + ' · pc ' + current.rootPc + '</span></div><button class="small primary" id="neoPlay">▶</button></div>' +
+      '<div class="neo-current"><div><strong>' + esc(chord.noteNames.map(pretty).join(' / ')) + '</strong><span>' + (current.quality === 'maj' ? '大三和弦' : '小三和弦') + ' / pc ' + current.rootPc + '</span></div><button class="small primary" id="neoPlay">▶</button></div>' +
       '<div class="neo-ops"><button class="small" data-neo-op="P">P 平行</button><button class="small" data-neo-op="L">L 导音</button><button class="small" data-neo-op="R">R 关系</button><button class="small" id="neoReset">重置</button></div>' +
       '<div class="neo-path">' + state.neo.path.map((node, i) => '<b>' + esc(P.prettyAccidental(P.enharmonicName(node.rootPc, state.preferFlats))) + (node.quality === 'min' ? 'm' : '') + '</b>' + (i < state.neo.path.length - 1 ? '<i>' + esc((state.neo.ops && state.neo.ops[i]) || '→') + '</i>' : '')).join('') + '</div>' +
       '<div class="muted" style="font-size:10px;line-height:1.5">P 保持根音/五音、换三音；L 与 R 分别沿三度轴移动，是调性内部与色彩中介的桥梁。</div>';
@@ -1040,15 +1040,15 @@
       const file = '../docs/books/' + ref.book + '.html#' +
         refAnchor('period', period.id + '-' + (index + 1), ref.page);
       const source = file
-        ? '<a href="' + esc(file) + '" target="_blank" rel="noopener">' + esc(label) + ' · PDF p.' + ref.page + ' · 原文定位</a>'
-        : esc(label) + ' · PDF p.' + ref.page;
+        ? '<a href="' + esc(file) + '" target="_blank" rel="noopener">' + esc(label) + ' / PDF p.' + ref.page + ' / 原文定位</a>'
+        : esc(label) + ' / PDF p.' + ref.page;
       return '<li>' + source + '　<q>' + esc(ref.quote) + '</q></li>';
     }).join('');
     const variables = '<b>新增变量</b>：' + esc((period.changes || []).join('；')) +
       '<br><b>和声结果</b>：' + esc((period.consequences || []).join('；')) +
       '<br><b>未变条件</b>：' + esc((period.unchanged || []).join('；'));
     host.innerHTML = '<div class="period-basis-card"><div class="period-basis-head"><strong>' + esc(period.name) + '</strong>' +
-      '<span class="period-basis-time">' + esc(period.span) + ' · ' + esc(period.tagline) + '</span></div>' +
+      '<span class="period-basis-time">' + esc(period.span) + ' / ' + esc(period.tagline) + '</span></div>' +
       '<p>' + esc(period.note) + '</p><p>' + variables + '</p>' +
       (refs ? '<ul class="period-basis-refs">' + refs + '</ul>' : '') + '</div>';
   }
@@ -1062,7 +1062,7 @@
         '<span class="period-span">' + esc(period.span) + '</span>' +
         '<strong>' + esc(period.name) + '</strong>' +
         '<p>' + esc(period.tagline) + '</p>' +
-        '<span class="period-meta">' + period.nodes.length + ' 个节点 · ' + period.books.length + ' 本参考</span>' +
+        '<span class="period-meta">' + period.nodes.length + ' 个节点 / ' + period.books.length + ' 本参考</span>' +
       '</button>';
     }).join('');
     $$('#periodTimeline [data-period-id]').forEach((btn) => btn.addEventListener('click', () => {
@@ -1083,7 +1083,7 @@
         layers[layer].map((node) => {
           const periodClass = !period ? '' : (period.nodes.includes(node.id) ? ' period-focus' : ' period-muted');
           return '<button class="theory-node' + (state.theoryNode === node.id ? ' selected' : '') + periodClass + '" data-node-id="' + esc(node.id) + '">' +
-          '<span class="node-layer">L' + node.layer + ' · ' + node.prerequisites.length + ' 先修</span><strong>' + esc(node.title) + '</strong>' +
+          '<span class="node-layer">L' + node.layer + ' / ' + node.prerequisites.length + ' 先修</span><strong>' + esc(node.title) + '</strong>' +
           '<span class="node-links">' + (node.enables.length ? '→ ' + node.enables.length + ' 后续' : '终点节点') + '</span></button>';
         }).join('') + '</div>';
     }).join('<div class="map-layer" aria-hidden="true"></div>');
@@ -1129,9 +1129,9 @@
         path.setAttribute('d', 'M ' + x1 + ' ' + y1 + ' C ' + (x1 + bend) + ' ' + y1 + ', ' + (x2 - bend) + ' ' + y2 + ', ' + x2 + ' ' + y2);
         path.setAttribute('fill', 'none');
         path.setAttribute('stroke', period
-          ? (period.nodes.includes(node.id) && period.nodes.includes(prereq) ? 'rgba(240,180,91,0.38)' : 'rgba(150,174,205,0.07)')
-          : 'rgba(150,174,205,0.26)');
-        path.setAttribute('stroke-width', '1');
+          ? (period.nodes.includes(node.id) && period.nodes.includes(prereq) ? 'var(--amber-7)' : 'var(--sand-3)')
+          : 'var(--sand-6)');
+        path.setAttribute('stroke-width', '0.5');
         svg.appendChild(path);
       });
     });
@@ -1152,9 +1152,9 @@
       ? '<button class="relation-chip" data-map-rel="' + esc(id) + '">' + esc(title(id)) + '</button>'
       : '<span class="relation-chip external" title="应用结果">' + esc(title(id)) + '</span>';
     const periods = (D.PERIODS || []).filter((period) => period.nodes.includes(node.id));
-    $('#mapDetail').innerHTML = '<div class="map-detail-content"><span class="layer-badge">' + esc(LAYER_NAMES[node.layer] || ('层 ' + node.layer)) + ' · L' + node.layer + '</span>' +
+    $('#mapDetail').innerHTML = '<div class="map-detail-content"><span class="layer-badge">' + esc(LAYER_NAMES[node.layer] || ('层 ' + node.layer)) + ' / L' + node.layer + '</span>' +
       '<h3>' + esc(node.title) + '</h3>' +
-      '<div class="period-chips">' + periods.map((period) => '<button class="period-chip' + (state.periodFilter === period.id ? ' active' : '') + '" data-map-period="' + esc(period.id) + '">' + esc(period.short) + ' · ' + esc(period.span) + '</button>').join('') + '</div>' +
+      '<div class="period-chips">' + periods.map((period) => '<button class="period-chip' + (state.periodFilter === period.id ? ' active' : '') + '" data-map-period="' + esc(period.id) + '">' + esc(period.short) + ' / ' + esc(period.span) + '</button>').join('') + '</div>' +
       '<p>' + esc(node.principle) + '</p>' +
       '<h4>操作</h4><ul>' + node.operations.map((x) => '<li>' + esc(x) + '</li>').join('') + '</ul>' +
       '<h4>应用</h4><div class="tag-row">' + node.applications.map((x) => '<span class="tag gold">' + esc(x) + '</span>').join('') + '</div>' +
@@ -1182,10 +1182,10 @@
         const profile = profiles[ref.book] || {};
         const label = profile.short || ref.book;
         const file = '../docs/books/' + ref.book + '.html#' + refAnchor('claim', claim.id, ref.page);
-        const page = '<a href="' + esc(file) + '" target="_blank" rel="noopener">PDF p.' + ref.page + ' · 原文定位</a>';
-        return '<div class="source-ref"><span>' + esc(label) + ' · ' + page + '</span><q>' + esc(ref.quote) + '</q></div>';
+        const page = '<a href="' + esc(file) + '" target="_blank" rel="noopener">PDF p.' + ref.page + ' / 原文定位</a>';
+        return '<div class="source-ref"><span>' + esc(label) + ' / ' + page + '</span><q>' + esc(ref.quote) + '</q></div>';
       }).join('');
-      return '<li><b>' + esc(claim.claim) + '</b>' + refs + '<span class="source-id">' + esc(claim.id) + ' · ' + esc(claim.confidence) + '</span></li>';
+      return '<li><b>' + esc(claim.claim) + '</b>' + refs + '<span class="source-id">' + esc(claim.id) + ' / ' + esc(claim.confidence) + '</span></li>';
     }).join('') + '</ul>';
   }
 
@@ -1203,8 +1203,8 @@
           const item = $('#progression .prog-item[data-prog="' + i + '"]');
           if (item) item.classList.add('playing');
           const voicing = E.voicingFromChord(chord);
-          $('#progressionHint').textContent = '正在播放：' + pretty(chord.roman) + ' · ' + chord.noteNames.map(pretty).join(' · ') +
-            (voicing ? ' · S ' + midiNoteLabel(voicing.soprano) + ' / B ' + midiNoteLabel(voicing.bass) : '');
+          $('#progressionHint').textContent = '正在播放：' + pretty(chord.roman) + ' / ' + chord.noteNames.map(pretty).join(' / ') +
+            (voicing ? ' / S ' + midiNoteLabel(voicing.soprano) + ' / B ' + midiNoteLabel(voicing.bass) : '');
         },
         onDone: () => {
           if (token !== playbackToken) return;
@@ -1366,7 +1366,7 @@
 
   function init() {
     if (!D || !E || !P || !A || !M) {
-      document.body.innerHTML = '<div style="padding:40px;color:#fff;font-family:sans-serif">资源加载失败：请确认 js/ 目录中的 pitch.js、theory-data.js、engine.js、audio.js 与 app.js 均存在。</div>';
+      document.body.innerHTML = '<div style="padding:40px;color:var(--theme-text);font-family:sans-serif">资源加载失败：请确认 js/ 目录中的 pitch.js、theory-data.js、engine.js、audio.js 与 app.js 均存在。</div>';
       return;
     }
     initHeader();
@@ -1390,7 +1390,7 @@
     renderNeo();
     analyzeCurrentSet();
     renderTheoryMap();
-    $('#footerMeta').textContent = '16 本独立教材 · ' + D.THEORY_MAP.length + ' 个理论节点 · 离线运行';
+    $('#footerMeta').textContent = '16 本独立教材 / ' + D.THEORY_MAP.length + ' 个理论节点 / 离线运行';
     window.addEventListener('resize', () => {
       clearTimeout(mapResizeTimer);
       mapResizeTimer = setTimeout(drawMapThreads, 160);

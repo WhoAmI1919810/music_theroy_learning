@@ -354,7 +354,7 @@
       const hasSamePitch = shifts.has(0);
       const hasOctave = [...shifts].some((shift) => shift !== 0);
       const kind = hasSamePitch && hasOctave ? "同度＋八度叠置" : hasOctave ? "八度叠置" : "同度叠置";
-      return "手选 " + assignments.length + " 件 · " + kind;
+      return "手选 " + assignments.length + " 件 / " + kind;
     }
     if (!assignments.length) return "未分配";
     if (assignments.length === 1) return "单件/单组";

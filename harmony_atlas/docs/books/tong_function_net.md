@@ -1,15 +1,10 @@
 # 童忠良《近现代和声的功能网》
 
 > **PDF 文件**：`童忠良《近现代和声的功能网》.pdf`  
-> **物理页数**：141（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.942  
-> **字符数**：38785
+> **总页数**：141  
+> **引用页**：13
 
-本文件收录**理论手册实际引用的 13 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.4](#p0004) · [p.5](#p0005) · [p.6](#p0006) · [p.9](#p0009) · [p.15](#p0015) · [p.16](#p0016) · [p.18](#p0018) · [p.28](#p0028) · [p.34](#p0034) · [p.95](#p0095) · [p.111](#p0111) · [p.112](#p0112) · [p.113](#p0113)
+**快速跳页**：[p.4](#p0004) [p.5](#p0005) [p.6](#p0006) [p.9](#p0009) [p.15](#p0015) [p.16](#p0016) [p.18](#p0018) [p.28](#p0028) [p.34](#p0034) [p.95](#p0095) [p.111](#p0111) [p.112](#p0112) [p.113](#p0113)
 
 ---
 
@@ -20,7 +15,7 @@
 ![童忠良《近现代和声的功能网》 PDF p.4（整页影印）](../assets/books/tong_function_net/p0004.jpg)
 
 <!-- MANUAL-REFS:p0004 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-medieval-expansion-p0004" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-medieval-expansion">功能网与功能转换 · function-network.medieval-expansion</a><br><span class="ref-text">手册提炼：同主音大小调互换属于传统手法；同中音大小调互换则把调性关系扩展为功能网。</span></li><li id="ref-profile-profile-tong_function_net-p0004" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-medieval-expansion-p0004" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-medieval-expansion">功能网与功能转换 / function-network.medieval-expansion</a><br><span class="ref-text">手册提炼：同主音大小调互换属于传统手法；同中音大小调互换则把调性关系扩展为功能网。</span></li><li id="ref-profile-profile-tong_function_net-p0004" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
 
 <div class="ocr-text">序<br>
 这本书是童忠良同志研究近现代和声的一篇论文，1979年<br>
@@ -50,7 +45,7 @@
 ![童忠良《近现代和声的功能网》 PDF p.5（整页影印）](../assets/books/tong_function_net/p0005.jpg)
 
 <!-- MANUAL-REFS:p0005 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-tong_function_net-p0005" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-tong_function_net-p0005" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
 
 <div class="ocr-text">前言<br>
 “插上功能族的翅膀”，“驰骋于重同名之间”，“音级与<br>
@@ -84,7 +79,7 @@
 ![童忠良《近现代和声的功能网》 PDF p.6（整页影印）](../assets/books/tong_function_net/p0006.jpg)
 
 <!-- MANUAL-REFS:p0006 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-tong_function_net-p0006" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-tong_function_net-p0006" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
 
 <div class="ocr-text">言。<br>
 .近现代和声包括的课题很多。在这里，我们暂不研究和弦的<br>
@@ -117,7 +112,7 @@
 ![童忠良《近现代和声的功能网》 PDF p.9（整页影印）](../assets/books/tong_function_net/p0009.jpg)
 
 <!-- MANUAL-REFS:p0009 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-e05-p0009" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e05">手册案例 E05 · 半音根音与无主和弦段落</a><br><span class="ref-text">例2｜瓦格纳《特里斯坦与伊索尔德》<br>原书要点：降A与A两个大三和弦被直接连接；这段音乐建立在 c 小调上，但主和弦从未出现，形成“浮荡的调性”。<br>机制：根音相差半音的两个三和弦可直接连接；若主和弦长期缺席，属功能会成为临时参照，调中心因此不稳定。<br>读谱：看低音降A→A的半音进行，以及前后是否出现 c 小调主和弦；注意“没有主和弦”本身怎样制造浮荡。<br>用法：需要无主和弦的段落时，可用半音根音直接连接，并以属或导音暗示中心；不要补主和弦，否则中心会立即明确。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-e05-p0009" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e05">手册案例 E05 / 半音根音与无主和弦段落</a><br><span class="ref-text">例2｜瓦格纳《特里斯坦与伊索尔德》<br>原书要点：降A与A两个大三和弦被直接连接；这段音乐建立在 c 小调上，但主和弦从未出现，形成“浮荡的调性”。<br>机制：根音相差半音的两个三和弦可直接连接；若主和弦长期缺席，属功能会成为临时参照，调中心因此不稳定。<br>读谱：看低音降A→A的半音进行，以及前后是否出现 c 小调主和弦；注意“没有主和弦”本身怎样制造浮荡。<br>用法：需要无主和弦的段落时，可用半音根音直接连接，并以属或导音暗示中心；不要补主和弦，否则中心会立即明确。</span></li></ul></div>
 
 <div class="ocr-text">例中*①处的小六度音程，似乎预示作F大调（其主和弦应为<br>
 f-a一c);又好象暗示着d小调(其主和弦应为d—f-a)。然而，<br>
@@ -148,7 +143,7 @@ f-a一c);又好象暗示着d小调(其主和弦应为d—f-a)。然而，<br>
 ![童忠良《近现代和声的功能网》 PDF p.15（整页影印）](../assets/books/tong_function_net/p0015.jpg)
 
 <!-- MANUAL-REFS:p0015 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-tong_function_net-p0015" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-tong_function_net-p0015" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
 
 <div class="ocr-text">和声功能关系有统一而简明的理解。<br>
 由于调性扩张与功能延伸，就引起传统和声理论中的某些其<br>
@@ -197,7 +192,7 @@ M<br>
 ![童忠良《近现代和声的功能网》 PDF p.16（整页影印）](../assets/books/tong_function_net/p0016.jpg)
 
 <!-- MANUAL-REFS:p0016 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-three-functions-p0016" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-three-functions">功能网与功能转换 · function-network.three-functions</a><br><span class="ref-text">手册提炼：近现代功能理论把功能重划为调功能、双属功能与中音功能三类；中音功能获得独立地位。</span></li><li id="ref-profile-profile-tong_function_net-p0016" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-three-functions-p0016" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-three-functions">功能网与功能转换 / function-network.three-functions</a><br><span class="ref-text">手册提炼：近现代功能理论把功能重划为调功能、双属功能与中音功能三类；中音功能获得独立地位。</span></li><li id="ref-profile-profile-tong_function_net-p0016" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
 
 <div class="ocr-text">（1）调性扩张是一种广义调性思维即表现为同名调概念的<br>
 逐步扩展。它大致分为三级：第-级是核心调与同主音调的相互<br>
@@ -229,7 +224,7 @@ C大调的同名调除同主音调（c小调）外，还有同中音调（#c小�
 ![童忠良《近现代和声的功能网》 PDF p.18（整页影印）](../assets/books/tong_function_net/p0018.jpg)
 
 <!-- MANUAL-REFS:p0018 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-leading-tone-p0018" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-leading-tone">声部进行与不协和解决 · voice-leading.leading-tone</a><br><span class="ref-text">手册提炼：导音具有上行到主音的强烈倾向；当它位于外声部时，这一解决要求尤其严格。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-leading-tone-p0018" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-leading-tone">声部进行与不协和解决 / voice-leading.leading-tone</a><br><span class="ref-text">手册提炼：导音具有上行到主音的强烈倾向；当它位于外声部时，这一解决要求尤其严格。</span></li></ul></div>
 
 <div class="ocr-text">直至十六世纪之前的以中古调式为统治的时期，在六个常用的教<br>
 会调式中，只有两个调式的V级音是导音。当“人工导音”逐渐<br>
@@ -262,7 +257,7 @@ sS</div>
 ![童忠良《近现代和声的功能网》 PDF p.28（整页影印）](../assets/books/tong_function_net/p0028.jpg)
 
 <!-- MANUAL-REFS:p0028 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-c07-p0028" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c07">手册案例 C07 · T–s–T：下属回落式终止</a><br><span class="ref-text">例20｜肖邦《降b小调奏鸣曲》<br>原书要点：此例为 T–s–T 终止式：主功能—下属功能—主功能，用变格关系完成收束。<br>机制：属和弦以导音和根音支持推进，下属和弦则以低音下行与主音回归收束；T–s–T 的终止力来自低音进行和功能回落。<br>读谱：看低音与功能和弦：T 之后是否下沉到 s，再回到同一主音；不要找 V。<br>用法：需要安静收束或避免强属终止时，可用 T–s–T；由下属低音下行回到主音，并以主和弦稳定结束。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-c07-p0028" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c07">手册案例 C07 / T–s–T：下属回落式终止</a><br><span class="ref-text">例20｜肖邦《降b小调奏鸣曲》<br>原书要点：此例为 T–s–T 终止式：主功能—下属功能—主功能，用变格关系完成收束。<br>机制：属和弦以导音和根音支持推进，下属和弦则以低音下行与主音回归收束；T–s–T 的终止力来自低音进行和功能回落。<br>读谱：看低音与功能和弦：T 之后是否下沉到 s，再回到同一主音；不要找 V。<br>用法：需要安静收束或避免强属终止时，可用 T–s–T；由下属低音下行回到主音，并以主和弦稳定结束。</span></li></ul></div>
 
 <div class="ocr-text">例19<br>
 此例中，①可看作和声大调的副格终止；②为自然大调与和声大<br>
@@ -286,7 +281,7 @@ T<br>
 ![童忠良《近现代和声的功能网》 PDF p.34（整页影印）](../assets/books/tong_function_net/p0034.jpg)
 
 <!-- MANUAL-REFS:p0034 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-c08-p0034" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c08">手册案例 C08 · 三度关系：根音落点分析</a><br><span class="ref-text">例30｜巴赫《马太受难曲》<br>原书要点：教材把该转调片段压缩为三度关系的根音落点。<br>机制：把转调片段压成根音落点，可看出多个远关系和弦由三度或六度根音关系串联；表面声部运动不改变这一框架。<br>读谱：把每小节压成一个根音或功能和弦，忽略经过音；看这些落点是否按三度或六度排列。<br>用法：写色彩转调时先定两三个三度根音落点，再以半音或共同音声部连接填中间；分析时先看落点，不逐和弦贴功能标签。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-c08-p0034" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c08">手册案例 C08 / 三度关系：根音落点分析</a><br><span class="ref-text">例30｜巴赫《马太受难曲》<br>原书要点：教材把该转调片段压缩为三度关系的根音落点。<br>机制：把转调片段压成根音落点，可看出多个远关系和弦由三度或六度根音关系串联；表面声部运动不改变这一框架。<br>读谱：把每小节压成一个根音或功能和弦，忽略经过音；看这些落点是否按三度或六度排列。<br>用法：写色彩转调时先定两三个三度根音落点，再以半音或共同音声部连接填中间；分析时先看落点，不逐和弦贴功能标签。</span></li></ul></div>
 
 <div class="ocr-text">例29<br>
 贝多芬《钢琴奏鸣曲》作品2之三<br>
@@ -309,7 +304,7 @@ T<br>
 ![童忠良《近现代和声的功能网》 PDF p.95（整页影印）](../assets/books/tong_function_net/p0095.jpg)
 
 <!-- MANUAL-REFS:p0095 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-mediant-cycle-p0095" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-mediant-cycle">功能网与功能转换 · function-network.mediant-cycle</a><br><span class="ref-text">手册提炼：重中音和弦沿三度关系延伸，把核心调、同名调与重同名调的骨干和弦直接连接成循环，并改变功能属性。</span></li><li id="ref-profile-profile-tong_function_net-p0095" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-mediant-cycle-p0095" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-mediant-cycle">功能网与功能转换 / function-network.mediant-cycle</a><br><span class="ref-text">手册提炼：重中音和弦沿三度关系延伸，把核心调、同名调与重同名调的骨干和弦直接连接成循环，并改变功能属性。</span></li><li id="ref-profile-profile-tong_function_net-p0095" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
 
 <div class="ocr-text">重中音循环与功能网辩证<br>
 【本章要点】发展中音理论，提出独立的中音功<br>
@@ -339,7 +334,7 @@ T<br>
 ![童忠良《近现代和声的功能网》 PDF p.111（整页影印）](../assets/books/tong_function_net/p0111.jpg)
 
 <!-- MANUAL-REFS:p0111 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-tong_function_net-p0111" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-tong_function_net-p0111" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
 
 <div class="ocr-text">的替代。<br>
 自从近现代和声实践将中音和弦提到从未有过的重要地位之<br>
@@ -371,7 +366,7 @@ T<br>
 ![童忠良《近现代和声的功能网》 PDF p.112（整页影印）](../assets/books/tong_function_net/p0112.jpg)
 
 <!-- MANUAL-REFS:p0112 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-tong_function_net-p0112" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-tong_function_net-p0112" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
 
 <div class="ocr-text">功能网(C大调)<br>
 图23<br>
@@ -430,7 +425,7 @@ ss<br>
 ![童忠良《近现代和声的功能网》 PDF p.113（整页影印）](../assets/books/tong_function_net/p0113.jpg)
 
 <!-- MANUAL-REFS:p0113 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-definition-p0113" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-definition">功能网与功能转换 · function-network.definition</a><br><span class="ref-text">手册提炼：功能网是诸种和声进行与调性中心之间的逻辑关系及其相互关系的总图，而非单一和弦的功能标签。</span></li><li id="ref-profile-profile-tong_function_net-p0113" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-definition-p0113" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-definition">功能网与功能转换 / function-network.definition</a><br><span class="ref-text">手册提炼：功能网是诸种和声进行与调性中心之间的逻辑关系及其相互关系的总图；单个和弦标签不足以概括。</span></li><li id="ref-profile-profile-tong_function_net-p0113" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 功能网</a><br><span class="ref-text">手册将本页列为《功能网》代表页；该书定位：把近现代和声功能扩展为网络：同名/同中音、功能族、重中音循环与三大功能重划。</span></li></ul></div>
 
 <div class="ocr-text">小调的功能网图示与此同理，只须将上表的功能标记全部向<br>
 左上方移动一个和弦即可。现将小调的功能族和弦列表如下：<br>

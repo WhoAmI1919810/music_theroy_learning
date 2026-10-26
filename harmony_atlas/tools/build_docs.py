@@ -280,7 +280,7 @@ def mode_rows(data):
     rows = []
     for mode in data['modes']:
         if mode['heptatonic']:
-            chords = '；'.join('%s %s' % (x['roman'], '·'.join(x['notes'])) for x in mode['triads'])
+            chords = '；'.join('%s %s' % (x['roman'], '–'.join(x['notes'])) for x in mode['triads'])
         else:
             chords = '无七声三度叠置库存；由音阶子集生成 %d 个三/七和弦' % mode['subsetCount']
         rows.append([
@@ -304,7 +304,7 @@ def mode_action_rows(data):
             continue
         for chord in mode['chords']:
             next_text = '；'.join(
-                '%s(%s)' % (item['roman'], '·'.join(item['notes']))
+                '%s(%s)' % (item['roman'], '–'.join(item['notes']))
                 for item in chord.get('next', [])
             ) or '—'
             target_labels = []
@@ -314,12 +314,12 @@ def mode_action_rows(data):
                     marks.append('中介')
                 if item.get('category') == 'borrowed':
                     marks.append('借')
-                suffix = '（%s）' % '·'.join(marks) if marks else ''
+                suffix = '（%s）' % '–'.join(marks) if marks else ''
                 target_labels.append('%s %s%s' % (item['label'], item['roman'], suffix))
             target_text = '；'.join(target_labels) or '—'
             rows.append([
                 '%s (`%s`)' % (mode['name'], mode['id']),
-                '%s %s' % (chord['roman'], '·'.join(chord['notes'])),
+                '%s %s' % (chord['roman'], '–'.join(chord['notes'])),
                 chord['functionLabel'],
                 next_text,
                 target_text
@@ -332,7 +332,7 @@ def route_rows(data):
     mode_labels = {mode['id']: mode.get('short', mode['id']) for mode in data['modes']}
     for item in data['routes']:
         for index, route in enumerate(item['routes'][:2], 1):
-            path = ' → '.join('%s(%s)' % (x['roman'], '·'.join(x['notes'])) for x in route['steps'])
+            path = ' → '.join('%s(%s)' % (x['roman'], '–'.join(x['notes'])) for x in route['steps'])
             source_label = item.get('sourceLabel') or '%s %s' % (
                 item['sourceTonic'], mode_labels.get(item['sourceMode'], item['sourceMode'])
             )
@@ -427,7 +427,7 @@ def evidence_block(source_map, data):
     out = []
     for node in data['theory']:
         node_id = node['id']
-        out.append('### %s · `%s`' % (titles.get(node_id, node['title']), node_id))
+        out.append('### %s / `%s`' % (titles.get(node_id, node['title']), node_id))
         claims = by_node.get(node_id, [])
         if not claims:
             out.append('尚无直接证据。')
@@ -457,7 +457,7 @@ def example_gallery_block(gallery, data, source_map):
     out = []
     for index, stage_id in enumerate(gallery['stageOrder'], 1):
         period = periods.get(stage_id, {})
-        out.append('### 13.%d %s · %s' % (
+        out.append('### 13.%d %s / %s' % (
             index, period.get('name', stage_id), period.get('span', '')
         ))
         note = gallery.get('stageNotes', {}).get(stage_id)
@@ -509,7 +509,7 @@ def build_book_annotations(data, source_map, gallery, prose_entries):
                 'kind': 'claim',
                 'id': claim['id'],
                 'anchor': ref_anchor('claim', claim['id'], ref['page']),
-                'label': '%s · %s' % (titles.get(claim['node'], claim['node']), claim['id']),
+                'label': '%s / %s' % (titles.get(claim['node'], claim['node']), claim['id']),
                 'text': '手册提炼：%s' % claim['claim'],
                 'href': '../和声学手册.html#' + claim_anchor(claim['id']),
             })
@@ -521,7 +521,7 @@ def build_book_annotations(data, source_map, gallery, prose_entries):
                 'kind': 'period',
                 'id': period['id'],
                 'anchor': ref_anchor('period', identifier, ref['page']),
-                'label': '历史阶段依据 · %s' % period['name'],
+                'label': '历史阶段依据 / %s' % period['name'],
                 'text': '阶段结论：%s\n原文依据：%s' % (
                     period.get('tagline', ''), ref['quote']
                 ),
@@ -536,7 +536,7 @@ def build_book_annotations(data, source_map, gallery, prose_entries):
                 'kind': 'example',
                 'id': item['id'],
                 'anchor': ref_anchor('example', item['id'], page),
-                'label': '手册案例 %s · %s' % (item['id'], item['title']),
+                'label': '手册案例 %s / %s' % (item['id'], item['title']),
                 'text': '%s｜%s\n原书要点：%s\n机制：%s\n读谱：%s\n用法：%s' % (
                     item['exampleLabel'], item['work'], item['bookPoint'],
                     item['lever'], item['reading'], item['use']
@@ -557,7 +557,7 @@ def build_book_annotations(data, source_map, gallery, prose_entries):
                 'kind': 'profile',
                 'id': 'profile-%s-p%04d' % (book_id, int(page)),
                 'anchor': ref_anchor('profile', 'profile-%s' % book_id, page),
-                'label': '教材代表页 · %s' % profile.get('short', book_id),
+                'label': '教材代表页 / %s' % profile.get('short', book_id),
                 'text': '手册将本页列为《%s》代表页；该书定位：%s' % (
                     profile.get('short', book_id), profile.get('role', '')
                 ),
@@ -763,7 +763,7 @@ def md_to_html(markdown):
                 list_kind = kind
             content = (ordered or unordered).group(1)
             if stripped.startswith('  - '):
-                content = '· ' + content
+                content = '— ' + content
             list_items.append(content)
             i += 1
             continue
@@ -814,7 +814,7 @@ def write_html(markdown, data):
     visual_data = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
     document = '''<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:,"><title>和声学理论手册 · Harmony Atlas</title><style>%s</style><link rel="stylesheet" href="manual-visuals.css"></head>
+<link rel="icon" href="data:,"><title>和声学理论手册 / Harmony Atlas</title><style>%s</style><link rel="stylesheet" href="manual-visuals.css"></head>
 <body><div class="layout"><aside><div class="brand"><div class="mark">H</div><b>和声学理论手册</b></div><nav>%s</nav><a class="back" href="../app/index.html">← 返回推演台</a></aside><main>%s</main></div><script type="application/json" id="manual-visual-data">%s</script><script src="manual-visuals.js"></script></body></html>''' % (HTML_CSS, toc, body, visual_data)
     with open(MANUAL_HTML, 'w', encoding='utf-8', newline='\n') as handle:
         handle.write(document)

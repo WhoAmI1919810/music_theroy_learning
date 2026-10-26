@@ -51,22 +51,21 @@ JPEG_QUALITY = 84
 MIN_IMAGE_BYTES = 1024
 
 BOOK_CSS = r'''
-:root{--bg:#f1ede4;--paper:#fffdf8;--ink:#1c242d;--muted:#68727c;--line:#d7cdbd;--accent:#9b5b21;--wash:#f7f2e8}
-*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Serif SC","Source Han Serif SC","Songti SC",serif}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.layout{display:grid;grid-template-columns:230px minmax(0,980px);gap:28px;justify-content:center;max-width:1280px;margin:0 auto;padding:26px}
-aside{position:sticky;top:18px;align-self:start;max-height:calc(100vh - 36px);overflow:auto;padding:18px;background:rgba(255,253,248,.88);border:1px solid var(--line);border-radius:14px;font:13px/1.6 ui-sans-serif,"Microsoft YaHei",sans-serif}
-aside b{display:block;font-size:16px;margin-bottom:10px}aside .meta{color:var(--muted);margin-bottom:12px}.jump{display:flex;flex-wrap:wrap;gap:4px}.jump a{padding:3px 6px;border-radius:5px;background:var(--wash)}.jump a:hover{background:#eadfcd;text-decoration:none}
-main{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:38px 50px 70px;box-shadow:0 18px 50px rgba(58,45,28,.08)}
-h1,h2{font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;line-height:1.35}h1{margin:0 0 12px;font-size:30px}h2{font-size:19px;margin:0 0 14px;color:#4a3520}
-.book-head{border-bottom:2px solid var(--line);padding-bottom:24px;margin-bottom:28px}.book-head p{margin:8px 0}.book-head .hint{color:var(--muted)}
-.book-page{padding:26px 0 34px;border-bottom:1px solid var(--line);break-inside:avoid;page-break-inside:avoid;scroll-margin-top:18px}.page-image{display:block;background:#fff;border:1px solid #d9d4c9;border-radius:8px;padding:8px}.page-image img{display:block;width:100%;height:auto;background:#fff;border-radius:4px}.page-image:hover{border-color:var(--accent)}
-.ocr-text{margin:15px 0 0;padding:13px 16px;background:var(--wash);border-left:3px solid #c6a679;color:#3d444b;font:14px/1.75 "Noto Sans SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
-.manual-refs{margin:14px 0 0;padding:12px 15px;background:#f8f1e3;border:1px solid #d8c6a6;border-radius:8px;font:13px/1.65 "Noto Sans SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}.manual-refs strong{display:block;margin-bottom:5px;color:#6f461d}.manual-refs ul{margin:0;padding-left:20px}.manual-refs li{margin:6px 0}.manual-refs .ref-kind{display:inline-block;margin-right:5px;padding:0 5px;border-radius:999px;background:#e9d7b8;color:#704719;font-size:11px}.manual-refs .ref-text{color:var(--muted)}.back{display:inline-block;margin-top:20px;font:12px ui-sans-serif,sans-serif;color:var(--muted)}
-.manual-refs li{scroll-margin-top:18px}.manual-refs li:target{background:#eadfcd;border-radius:5px;outline:1px solid #c6a679;padding:4px 5px;margin-left:-5px}
-.index-table{width:100%;border-collapse:collapse;font:13px/1.55 ui-sans-serif,"Microsoft YaHei",sans-serif}.index-table th,.index-table td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.index-table th{background:var(--wash)}.index-table td:nth-child(3),.index-table td:nth-child(4){text-align:right}.index-note{color:var(--muted)}
-@media(max-width:820px){.layout{display:block;padding:10px}aside{position:relative;top:0;max-height:none;margin-bottom:10px}main{padding:24px 16px 50px;border-radius:12px}h1{font-size:25px}.book-page{padding:20px 0 26px}}
-@media print{aside{display:none}.layout{display:block;max-width:none;padding:0}main{border:0;box-shadow:none;padding:0}.book-page{border:0}.page-image{border:0;padding:0}.page-image img{max-height:245mm}.ocr-text{background:#fff;border-left:1px solid #999}body{background:#fff}}
+*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--theme-bg);color:var(--theme-text);font:15px/1.75 "Noto Serif SC","Source Han Serif SC","Songti SC",serif}
+a{color:var(--theme-gold);text-decoration:none}a:hover{text-decoration:underline}
+.layout{display:grid;grid-template-columns:220px minmax(0,980px);gap:32px;justify-content:center;max-width:1260px;margin:0 auto;padding:22px 0 56px}
+aside{position:sticky;top:calc(var(--music-site-nav-height,46px) + 12px);align-self:start;max-height:calc(100vh - var(--music-site-nav-height,46px) - 24px);overflow:auto;padding:0 16px 0 0;border:0;background:transparent;font:12px/1.6 var(--font-ui)}
+aside b{display:block;font-size:15px;margin-bottom:5px}aside .meta{color:var(--theme-muted);margin-bottom:10px}.jump{display:flex;flex-wrap:wrap;gap:3px 8px}.jump a{padding:3px 0;color:var(--theme-muted)}.jump a:hover{color:var(--theme-text);text-decoration:none}
+main{min-width:0;padding:10px 0 64px;border:0;background:transparent}
+h1,h2{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.35}h1{margin:0 0 8px;font-size:32px}h2{font-size:22px;margin:0 0 14px;color:var(--theme-text)}
+.book-head{border-bottom:.5px solid var(--theme-line-strong);padding-bottom:16px;margin-bottom:8px}.book-head p{margin:6px 0;color:var(--theme-soft)}
+.book-page{padding:24px 0 30px;border-bottom:.5px solid var(--theme-line);break-inside:avoid;page-break-inside:avoid;scroll-margin-top:calc(var(--music-site-nav-height,46px) + 14px)}
+.page-image{display:block;background:var(--sand-1);border:.5px solid var(--theme-line);padding:0}.page-image img{display:block;width:100%;height:auto}.page-image:hover{border-color:var(--theme-line-strong)}
+.ocr-text{margin:10px 0 0;padding:10px 0 0;border-top:.5px solid var(--theme-line);color:var(--theme-soft);font:12px/1.75 var(--font-ui);overflow-wrap:anywhere}
+.manual-refs{margin:12px 0 0;padding:10px 0 0;border-top:.5px solid var(--theme-line);font:12px/1.65 var(--font-ui);overflow-wrap:anywhere}.manual-refs strong{display:block;margin-bottom:5px;color:var(--theme-text)}.manual-refs ul{margin:0;padding-left:18px}.manual-refs li{margin:5px 0;scroll-margin-top:calc(var(--music-site-nav-height,46px) + 14px)}.manual-refs .ref-kind{display:inline;margin-right:4px;color:var(--theme-muted);font-size:12px}.manual-refs .ref-kind:after{content:" / "}.manual-refs .ref-text{color:var(--theme-muted)}
+.manual-refs li:target{background:var(--amber-3)}.back{display:block;padding:7px 0;border:0;border-top:.5px solid var(--theme-line);color:var(--theme-gold);text-decoration:none}
+@media(max-width:820px){.layout{display:block;padding:10px}aside{position:relative;top:0;max-height:none;margin-bottom:10px;padding:0 0 10px}main{padding:18px 0 48px}h1{font-size:32px}.book-page{padding:18px 0 24px}}
+@media print{aside{display:none}.layout{display:block;max-width:none;padding:0}main{padding:0}.book-page{border:0}.page-image{border:0}.ocr-text{border-top:.5px solid #999}body{background:#fff}}
 '''
 
 
@@ -170,25 +169,20 @@ def manual_refs_html(page, items):
 
 def page_links(pages):
     picks = sorted({int(page) for page in pages})
-    return ' · '.join('[p.%d](#p%04d)' % (page, page) for page in picks)
+    return ' '.join('[p.%d](#p%04d)' % (page, page) for page in picks)
 
 
 def book_header(book, index_row, archive_pages, duplicate_of=None, canonical_title=None):
     title = book['title']
     lines = ['# ' + title, '']
     lines.append('> **PDF 文件**：`%s`  ' % book['file'])
-    lines.append('> **物理页数**：%d（从 PDF 第 1 页起计）  ' % book['pages'])
-    lines.append('> **OCR 平均置信度**：%s  ' % index_row.get('mean_conf', '—'))
-    lines.append('> **字符数**：%s' % index_row.get('chars', '—'))
+    lines.append('> **总页数**：%d  ' % book['pages'])
+    lines.append('> **引用页**：%d' % len(archive_pages))
     if duplicate_of:
-        lines.append('> **版本说明**：本文件是 `%s` 的重复扫描本；逐页影印图复用《%s》的页面图，文字按同一 OCR 页面生成。' % (
+        lines.append('> **版本**：`%s` 是《%s》的重复扫描本。' % (
             book['file'], canonical_title or duplicate_of
         ))
     lines.extend([
-        '',
-        '本文件收录**理论手册实际引用的 %d 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。' % len(archive_pages),
-        '',
-        '页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。',
         '',
         '**快速跳页**：' + page_links(archive_pages),
         '',
@@ -234,13 +228,13 @@ def page_html(book, page, image_rel, ocr_row, image_size, manual_refs=None):
 
 def book_html(book, index_row, ocr_pages, image_prefix, image_sizes,
               archive_pages, duplicate_of=None, canonical_title=None, page_annotations=None):
-    jump = ' · '.join('<a href="#p%04d">p.%d</a>' % (page, page)
-                       for page in archive_pages)
+    jump = ''.join('<a href="#p%04d">p.%d</a>' % (page, page)
+                   for page in archive_pages)
     title = html.escape(book['title'])
     source = html.escape(book['file'])
     duplicate = ''
     if duplicate_of:
-        duplicate = '<p class="hint"><b>版本说明：</b>本文件是重复扫描本，页面图复用《%s》；文字按同一 OCR 页面生成。</p>' % html.escape(canonical_title or duplicate_of)
+        duplicate = '<p><b>版本：</b>本文件是《%s》的重复扫描本。</p>' % html.escape(canonical_title or duplicate_of)
     body = '\n'.join(page_html(
                          book, page, image_prefix + page_image_name(page),
                          ocr_pages[page], image_sizes[page],
@@ -249,13 +243,12 @@ def book_html(book, index_row, ocr_pages, image_prefix, image_sizes,
                      for page in archive_pages)
     return '''<!doctype html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>%s</title><style>%s</style></head>
-<body><div class="layout"><aside><b>%s</b><div class="meta">PDF %d 页 · OCR %s</div><div class="jump">%s</div><a class="back" href="index.html">← 返回十六册总索引</a><br><a class="back" href="../和声学手册.html">← 返回理论手册</a></aside>
-<main><header class="book-head"><h1>%s</h1><p><b>PDF 文件：</b>%s</p><p><b>总页数：</b>%d（PDF 物理页码）　<b>已发布引用页：</b>%d　<b>OCR 平均置信度：</b>%s　<b>字符数：</b>%s</p>%s<p class="hint">公开部署版仅保留理论手册实际引用并建立锚点的教材页；每页先显示整页影印图，后附 OCR 文本。OCR 供检索与复制；谱例、临时记号、罗马数字与连线以图像为准。点击图片可打开原尺寸。</p></header>
-%s<section class="back"><a href="index.html">返回总索引</a> · <a href="../和声学手册.html">返回理论手册</a></section></main></div></body></html>''' % (
-        title, BOOK_CSS, title, book['pages'], index_row.get('mean_conf', '—'), jump,
-        title, source, book['pages'], len(archive_pages), index_row.get('mean_conf', '—'), index_row.get('chars', '—'),
-        duplicate, body
+<meta name="theme-color" content="#f9f9f8"><title>%s</title><style>%s</style></head>
+<body><div class="layout"><aside><b>%s</b><div class="meta">%d 页 / %d 个引用页</div><div class="jump">%s</div><a class="back" href="index.html">返回教材总览</a><a class="back" href="../和声学手册.html">返回理论手册</a></aside>
+<main><header class="book-head"><h1>%s</h1><p><b>PDF 文件：</b>%s</p><p><b>总页数：</b>%d　<b>引用页：</b>%d</p>%s</header>
+%s</main></div></body></html>''' % (
+        title, BOOK_CSS, title, book['pages'], len(archive_pages), jump,
+        title, source, book['pages'], len(archive_pages), duplicate, body
     )
 
 
@@ -397,65 +390,44 @@ def build_index(results, books_meta):
     total_cited = sum(item['archivePages'] for item in results)
     total_source_pages = sum(item['pages'] for item in results)
     lines = [
-        '# 和声学教材 · 引用页影印与 OCR 文本',
+        '# 和声学教材 / 引用页',
         '',
-        '> 共 %d 种独立教材，公开部署 %d 个被理论手册实际引用的 PDF 页。每页保留整版影印图，并在图后附 OCR 文本与手册回跳链接。所有页码均为 PDF 物理页码。' % (len(results), total_cited),
+        '> %d 种教材，%d 个引用页，%d 个总页。' % (len(results), total_cited, total_source_pages),
         '',
-        '## 使用说明',
-        '',
-        '- 每册 Markdown 的每个被引用页先给整页图，再给 OCR 文本；点击图片可打开原尺寸。',
-        '- OCR 用于检索、复制和定位，谱例、临时记号、罗马数字与连线以整页图为准。',
-        '- 被理论手册引用的页面在图后列出“手册使用本页”，其中包括论点提炼、案例的原书要点与机制、阶段依据和正文引用，并可回跳到手册中的对应条目。',
-        '- 快速跳页在每册开头列出全部已发布引用页；每页也有 `p0001` 形式的锚点。',
-        '',
-        '## 总览',
-        '',
-        '| # | 教材 | 总页数 | 已引用页 | OCR 置信度 | Markdown |',
-        '| --- | --- | ---: | ---: | ---: | --- |',
+        '| # | 教材 | 引用页 | 总页数 | Markdown |',
+        '| --- | --- | ---: | ---: | --- |',
     ]
     for number, item in enumerate(results, 1):
-        lines.append('| %d | %s | %d | %d | %s | [打开](%s) |' % (
-            number, item['title'], item['pages'], item['archivePages'],
-            item['ocrMeanConfidence'], item['id'] + '.md'
+        lines.append('| %d | %s | %d | %d | [打开](%s) |' % (
+            number, item['title'], item['archivePages'], item['pages'],
+            item['id'] + '.md'
         ))
-    lines.extend([
-        '',
-        '## 归档统计',
-        '',
-        '- 独立教材：%d 种' % len(results),
-        '- 教材总页数：%d' % total_source_pages,
-        '- 公开引用页：%d' % total_cited,
-        '',
-        '机器可读清单见 [`../evidence/book-archives.json`](../evidence/book-archives.json)。',
-        '',
-    ])
+    lines.append('')
     write_text(os.path.join(BOOKS_DIR, 'README.md'), '\n'.join(lines))
     index_css = r'''
-:root{--bg:#0d131c;--panel:#141d29;--text:#e8edf4;--muted:#9aabc0;--gold:#efb45b;--teal:#61c7bd;--line:#2a394b}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 12% -10%,#2b2632 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.7 ui-sans-serif,"Noto Sans SC","Microsoft YaHei",sans-serif}
-a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(calc(100% - 28px),1080px);margin:0 auto;padding:34px 0 60px}
-.top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:28px}.brand{display:flex;align-items:center;gap:11px}.mark{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#f0bd6c,#8d6230);color:#20180f;font-weight:800}.brand b{display:block;font-size:14px}.brand small{display:block;color:var(--muted);font-size:11px}.back{font-size:12px;color:var(--teal);white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:7px 11px}
-h1{margin:0 0 9px;font-size:clamp(28px,5vw,44px);line-height:1.2;letter-spacing:-.035em}.lead{margin:0 0 28px;color:var(--muted);max-width:760px}.lead strong{color:var(--text)}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.book{border:1px solid var(--line);border-radius:14px;background:rgba(20,29,41,.86);padding:18px;min-width:0}.book-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.book h2{font-size:15px;line-height:1.45;margin:0;color:#f1d3a1}.book-head span{font:11px ui-monospace,Consolas,monospace;color:var(--teal);white-space:nowrap}.book-note{margin:8px 0 12px;color:var(--muted);font-size:11px}.pages{display:flex;flex-wrap:wrap;gap:5px}.pages a{display:inline-flex;align-items:center;justify-content:center;min-width:42px;min-height:30px;padding:2px 7px;border:1px solid var(--line);border-radius:6px;background:#101924;color:#c6d3e0;font:11px ui-monospace,Consolas,monospace}.pages a:hover{border-color:#5a7189;color:#fff;text-decoration:none}
-footer{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:11px}
-@media(max-width:720px){.wrap{width:min(calc(100% - 20px),1080px);padding-top:22px}.grid{grid-template-columns:1fr}.top{margin-bottom:22px}.back{font-size:11px}.book{padding:15px}.pages a{min-height:32px}.lead{font-size:13px}}
-'''
+*{box-sizing:border-box}body{margin:0;background:var(--theme-bg);color:var(--theme-text);font:15px/1.7 var(--font-ui)}
+a{color:var(--theme-gold);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(calc(100% - 40px),1080px);margin:0 auto;padding:28px 0 56px}
+.top{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;padding-bottom:18px;border-bottom:.5px solid var(--theme-line-strong)}h1{margin:0 0 6px;font-size:32px;line-height:1.2;letter-spacing:-.025em}.lead{margin:0;color:var(--theme-muted);font-size:15px}
+.back{font-size:12px;color:var(--theme-gold);white-space:nowrap;padding:4px 0}
+.grid{display:block}.book{border-bottom:.5px solid var(--theme-line);padding:18px 0;min-width:0}.book-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}.book h2{font-size:15px;line-height:1.45;margin:0;color:var(--theme-text)}.book-head span{font:12px var(--font-mono);color:var(--theme-muted);white-space:nowrap}
+.pages{display:flex;flex-wrap:wrap;gap:4px 8px;margin-top:8px}.pages a{display:inline-flex;align-items:center;min-height:28px;color:var(--theme-soft);font:12px var(--font-mono)}.pages a:hover{color:var(--theme-text)}
+@media(max-width:720px){.wrap{width:calc(100% - 20px);padding-top:18px}.top{display:block}.back{display:inline-block;margin-top:10px}.book{padding:15px 0}.book-head{display:block}.book-head span{display:block;margin-top:3px}}
+    '''
     cards = []
     for item in results:
         pages = ''.join('<a href="%s.html#p%04d">p.%d</a>' % (item['id'], page, page)
                         for page in item['citedPages'])
         cards.append(
             '<article class="book"><div class="book-head"><h2>%s</h2>'
-            '<span>%d 页</span></div><p class="book-note">公开引用页；总页数 %d。</p>'
+            '<span>%d / %d 页</span></div>'
             '<div class="pages">%s</div></article>' % (
                 html.escape(item['title']), item['archivePages'], item['pages'], pages
             )
         )
-    index_html = '''<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0d131c"><title>和声教材证据索引 · Harmony Atlas</title><style>%s</style></head>
-<body><main class="wrap"><div class="top"><div class="brand"><span class="mark">H</span><span><b>和声教材证据索引</b><small>Harmony Atlas · Source Anchors</small></span></div><a class="back" href="../和声学手册.html">← 返回理论手册</a></div>
-<h1>教材页与论点锚点</h1><p class="lead">共 <strong>%d</strong> 个被理论手册实际引用的页面，覆盖 <strong>%d</strong> 种教材。点击页码可直达对应页的影印、OCR 和页内论点位置。公开部署版不包含未引用扫描页。</p>
-<section class="grid">%s</section><footer>共 %d 种教材，教材总页数 %d。页码均为 PDF 物理页码，可能与书内印刷页码不同。</footer></main></body></html>''' % (
-        index_css, total_cited, len(results), ''.join(cards), len(results), total_source_pages
+    index_html = '''<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f9f9f8"><title>和声学教材原页</title><style>%s</style></head>
+<body><main class="wrap"><header class="top"><div><h1>和声学教材原页</h1><p class="lead">%d 种教材，%d 个引用页。</p></div><a class="back" href="../和声学手册.html">返回理论手册</a></header>
+<section class="grid">%s</section></main></body></html>''' % (
+        index_css, len(results), total_cited, ''.join(cards)
     )
     write_text(os.path.join(BOOKS_DIR, 'index.html'), index_html)
 

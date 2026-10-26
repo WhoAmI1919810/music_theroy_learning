@@ -1,15 +1,10 @@
 # 斯波索宾和声学下册答案
 
 > **PDF 文件**：`斯波索宾和声学下册答案.pdf`  
-> **物理页数**：232（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.986  
-> **字符数**：82670
+> **总页数**：232  
+> **引用页**：14
 
-本文件收录**理论手册实际引用的 14 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.2](#p0002) · [p.3](#p0003) · [p.12](#p0012) · [p.40](#p0040) · [p.42](#p0042) · [p.45](#p0045) · [p.63](#p0063) · [p.69](#p0069) · [p.188](#p0188) · [p.192](#p0192) · [p.201](#p0201) · [p.205](#p0205) · [p.221](#p0221) · [p.225](#p0225)
+**快速跳页**：[p.2](#p0002) [p.3](#p0003) [p.12](#p0012) [p.40](#p0040) [p.42](#p0042) [p.45](#p0045) [p.63](#p0063) [p.69](#p0069) [p.188](#p0188) [p.192](#p0192) [p.201](#p0201) [p.205](#p0205) [p.221](#p0221) [p.225](#p0225)
 
 ---
 
@@ -20,7 +15,7 @@
 ![斯波索宾和声学下册答案 PDF p.2（整页影印）](../assets/books/spossbin_answers_2/p0002.jpg)
 
 <!-- MANUAL-REFS:p0002 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_2-p0002" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_2-p0002" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
 
 <div class="ocr-text">第二十八章<br>
 23 第二十八章<br>
@@ -58,7 +53,7 @@ DD，KD3<br>
 ![斯波索宾和声学下册答案 PDF p.3（整页影印）](../assets/books/spossbin_answers_2/p0003.jpg)
 
 <!-- MANUAL-REFS:p0003 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-phrase-extension-p0003" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-phrase-extension">延长、层次与曲式 · prolongation.phrase-extension</a><br><span class="ref-text">手册提炼：终止后继续的小节若不属于补充变格终止，可视为乐段扩展；判定要看它是否继续结构过程，而不只看和弦名称。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-phrase-extension-p0003" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-phrase-extension">延长、层次与曲式 / prolongation.phrase-extension</a><br><span class="ref-text">手册提炼：终止后继续的小节若不属于补充变格终止，可视为乐段扩展；判定要看它是否继续结构过程，而不只看和弦名称。</span></li></ul></div>
 
 <div class="ocr-text">和声习题写作指南<br>
 节的进行分开了；二是第六小节强拍这五度出现在一不协和和弦中，也遮掩了空泛的纯<br>
@@ -98,7 +93,7 @@ D<br>
 ![斯波索宾和声学下册答案 PDF p.12（整页影印）](../assets/books/spossbin_answers_2/p0012.jpg)
 
 <!-- MANUAL-REFS:p0012 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-dd-targets-p0012" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-dd-targets">副属和弦与离调 · secondary-dominant.dd-targets</a><br><span class="ref-text">手册提炼：重属和弦既可解决到属和弦或主和弦，也可进入下属组和弦；其具体形态、转位与变音须由终止位置和声部进行决定。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-dd-targets-p0012" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-dd-targets">副属和弦与离调 / secondary-dominant.dd-targets</a><br><span class="ref-text">手册提炼：重属和弦既可解决到属和弦或主和弦，也可进入下属组和弦；其具体形态、转位与变音须由终止位置和声部进行决定。</span></li></ul></div>
 
 <div class="ocr-text">第二十九章<br>
 24.第二十九章<br>
@@ -143,7 +138,7 @@ K:<br>
 ![斯波索宾和声学下册答案 PDF p.40（整页影印）](../assets/books/spossbin_answers_2/p0040.jpg)
 
 <!-- MANUAL-REFS:p0040 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_2-p0040" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_2-p0040" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
 
 <div class="ocr-text">第三十二章<br>
 26第三十二章<br>
@@ -162,7 +157,7 @@ K:<br>
 ![斯波索宾和声学下册答案 PDF p.42（整页影印）](../assets/books/spossbin_answers_2/p0042.jpg)
 
 <!-- MANUAL-REFS:p0042 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-ambiguity-p0042" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-ambiguity">临时主音化（离调） · tonicization.ambiguity</a><br><span class="ref-text">手册提炼：同一变化音可能解释为自然调式音、副属和弦音或其他功能和弦音；判断离调必须结合前后和弦与临时主音，而不能只看单个音。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-ambiguity-p0042" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-ambiguity">临时主音化（离调） / tonicization.ambiguity</a><br><span class="ref-text">手册提炼：同一变化音可能解释为自然调式音、副属和弦音或其他功能和弦音；判断离调必须结合前后和弦与临时主音，而不能只看单个音。</span></li></ul></div>
 
 <div class="ocr-text">第三十二章<br>
 此题为é小调，其导音是"d，第四小节强拍可是d。从和声考虑，这d可能是弗里吉<br>
@@ -192,7 +187,7 @@ ttsVI—ssII—K—D，而tsVI与s用了离调。<br>
 ![斯波索宾和声学下册答案 PDF p.45（整页影印）](../assets/books/spossbin_answers_2/p0045.jpg)
 
 <!-- MANUAL-REFS:p0045 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-v7-resolution-p0045" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-v7-resolution">属功能与属七解决 · dominant.v7-resolution</a><br><span class="ref-text">手册提炼：属七解决的基本声部规则是导音上行到主音、七音下行到三级；外声部导音尤其应上行。</span></li><li id="ref-claim-seventh-general-resolution-p0045" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 · seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-v7-resolution-p0045" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-v7-resolution">属功能与属七解决 / dominant.v7-resolution</a><br><span class="ref-text">手册提炼：属七解决的基本声部规则是导音上行到主音、七音下行到三级；外声部导音尤其应上行。</span></li><li id="ref-claim-seventh-general-resolution-p0045" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 / seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li></ul></div>
 
 <div class="ocr-text">和声习磨写作指南<br>
 半小节)就可见到其踪影。<br>
@@ -222,7 +217,7 @@ S,即E大调的SS。所以以A为根音的D,用在E大调中是可能的—向SS
 ![斯波索宾和声学下册答案 PDF p.63（整页影印）](../assets/books/spossbin_answers_2/p0063.jpg)
 
 <!-- MANUAL-REFS:p0063 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_2-p0063" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_2-p0063" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
 
 <div class="ocr-text">和声习题写作指南<br>
 28 第三十五章<br>
@@ -248,7 +243,7 @@ D:s<br>
 ![斯波索宾和声学下册答案 PDF p.69（整页影印）](../assets/books/spossbin_answers_2/p0069.jpg)
 
 <!-- MANUAL-REFS:p0069 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0069" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 · modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0069" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 / modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li></ul></div>
 
 <div class="ocr-text">和声习题写作指南<br>
 例a这样写，模进音组的和声由D2一t6一D一t的和声模式构成，第四小节就形不<br>
@@ -283,7 +278,7 @@ G<br>
 ![斯波索宾和声学下册答案 PDF p.188（整页影印）](../assets/books/spossbin_answers_2/p0188.jpg)
 
 <!-- MANUAL-REFS:p0188 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_2-p0188" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_2-p0188" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
 
 <div class="ocr-text">第四十八章<br>
 41第四十八章<br>
@@ -312,7 +307,7 @@ G<br>
 ![斯波索宾和声学下册答案 PDF p.192（整页影印）](../assets/books/spossbin_answers_2/p0192.jpg)
 
 <!-- MANUAL-REFS:p0192 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-pedal-reinterpretation-p0192" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-pedal-reinterpretation">延长、层次与曲式 · prolongation.pedal-reinterpretation</a><br><span class="ref-text">手册提炼：持续音上的局部和声可随转调被重新解释：同一低音先作为旧调属持续音，随后可成为新调主持续音，从而延长结构过渡。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-pedal-reinterpretation-p0192" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-pedal-reinterpretation">延长、层次与曲式 / prolongation.pedal-reinterpretation</a><br><span class="ref-text">手册提炼：持续音上的局部和声可随转调被重新解释：同一低音先作为旧调属持续音，随后可成为新调主持续音，从而延长结构过渡。</span></li></ul></div>
 
 <div class="ocr-text">第四十八章<br>
 节第一拍就是配以以F为根音的大三和弦。它后面进至bsDDVII，又继续进行至K。<br>
@@ -346,7 +341,7 @@ G<br>
 ![斯波索宾和声学下册答案 PDF p.201（整页影印）](../assets/books/spossbin_answers_2/p0201.jpg)
 
 <!-- MANUAL-REFS:p0201 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-intermediate-keys-p0201" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-intermediate-keys">转调体系：类型、距离与确认 · modulation.intermediate-keys</a><br><span class="ref-text">手册提炼：相差两个调号的调可通过一个与前后两调都相邻的中间调连接；这种分段转调把远关系拆成可听的近关系步骤。</span></li><li id="ref-profile-profile-spossbin_answers_2-p0201" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-intermediate-keys-p0201" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-intermediate-keys">转调体系：类型、距离与确认 / modulation.intermediate-keys</a><br><span class="ref-text">手册提炼：相差两个调号的调可通过一个与前后两调都相邻的中间调连接；这种分段转调把远关系拆成可听的近关系步骤。</span></li><li id="ref-profile-profile-spossbin_answers_2-p0201" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
 
 <div class="ocr-text">和声习题写作指南<br>
 43第五十一章<br>
@@ -377,7 +372,7 @@ G大调转移，第二乐句的开始就不放在C大调中，而继续在G大�
 ![斯波索宾和声学下册答案 PDF p.205（整页影印）](../assets/books/spossbin_answers_2/p0205.jpg)
 
 <!-- MANUAL-REFS:p0205 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-modulating-p0205" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-modulating">模进与五度循环 · sequence.modulating</a><br><span class="ref-text">手册提炼：模进可以把同一旋律或和声模式移到不同音高或调上；连续模进既推进音乐，也可作为转调或转调模进的基础。</span></li><li id="ref-claim-voice-leading-phrase-boundary-exception-p0205" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-phrase-boundary-exception">声部进行与不协和解决 · voice-leading.phrase-boundary-exception</a><br><span class="ref-text">手册提炼：平行五、八度规则以同一连续声部进行为前提；乐句结束与下一乐句开始之间的断开可使相同音程的相邻出现成为语境例外。</span></li><li id="ref-prose-cite-spossbin_answers_2-p0205-1-p0205" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-spossbin_answers_2-p0205-1">手册正文引用</a><br><span class="ref-text">平行规则以同一连续声部进行为前提；乐句断开处的相同音程不必按连续平行处理（斯波索宾下册答案 PDF p.205）。</span></li><li id="ref-profile-profile-spossbin_answers_2-p0205" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-modulating-p0205" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-modulating">模进与五度循环 / sequence.modulating</a><br><span class="ref-text">手册提炼：模进可以把同一旋律或和声模式移到不同音高或调上；连续模进既推进音乐，也可作为转调或转调模进的基础。</span></li><li id="ref-claim-voice-leading-phrase-boundary-exception-p0205" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-phrase-boundary-exception">声部进行与不协和解决 / voice-leading.phrase-boundary-exception</a><br><span class="ref-text">手册提炼：平行五、八度规则以同一连续声部进行为前提；乐句结束与下一乐句开始之间的断开可使相同音程的相邻出现成为语境例外。</span></li><li id="ref-prose-cite-spossbin_answers_2-p0205-1-p0205" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-spossbin_answers_2-p0205-1">手册正文引用</a><br><span class="ref-text">平行规则以同一连续声部进行为前提；乐句断开处的相同音程不必按连续平行处理（斯波索宾下册答案 PDF p.205）。</span></li><li id="ref-profile-profile-spossbin_answers_2-p0205" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
 
 <div class="ocr-text">和声习题写作指南<br>
 此题前八小节为两个四小节的乐句合成一个乐段。这两个乐句的旋律是一样的，但<br>
@@ -412,7 +407,7 @@ C。每一乐句的转调都是一级关系调的转调。通过这两个一级�
 ![斯波索宾和声学下册答案 PDF p.221（整页影印）](../assets/books/spossbin_answers_2/p0221.jpg)
 
 <!-- MANUAL-REFS:p0221 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_2-p0221" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_2-p0221" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
 
 <div class="ocr-text">和声习题写作指南<br>
 47第五十七章<br>
@@ -437,7 +432,7 @@ C。每一乐句的转调都是一级关系调的转调。通过这两个一级�
 ![斯波索宾和声学下册答案 PDF p.225（整页影印）](../assets/books/spossbin_answers_2/p0225.jpg)
 
 <!-- MANUAL-REFS:p0225 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_2-p0225" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-spossbin_answers_2-p0225" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 斯波索宾答案下</a><br><span class="ref-text">手册将本页列为《斯波索宾答案下》代表页；该书定位：下册习题解答：重属与离调、半音体系、各级关系转调、和弦外音、持续音、变和弦与等音转调。</span></li></ul></div>
 
 <div class="ocr-text">和声习题写作指南<br>
 48第五十八章<br>

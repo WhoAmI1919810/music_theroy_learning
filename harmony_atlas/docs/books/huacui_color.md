@@ -1,15 +1,10 @@
 # 华萃康《色彩和声》
 
 > **PDF 文件**：`华萃康《色彩和声》.pdf`  
-> **物理页数**：565（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.953  
-> **字符数**：269464
+> **总页数**：565  
+> **引用页**：15
 
-本文件收录**理论手册实际引用的 15 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.5](#p0005) · [p.6](#p0006) · [p.18](#p0018) · [p.27](#p0027) · [p.31](#p0031) · [p.39](#p0039) · [p.42](#p0042) · [p.46](#p0046) · [p.80](#p0080) · [p.95](#p0095) · [p.175](#p0175) · [p.198](#p0198) · [p.327](#p0327) · [p.341](#p0341) · [p.390](#p0390)
+**快速跳页**：[p.5](#p0005) [p.6](#p0006) [p.18](#p0018) [p.27](#p0027) [p.31](#p0031) [p.39](#p0039) [p.42](#p0042) [p.46](#p0046) [p.80](#p0080) [p.95](#p0095) [p.175](#p0175) [p.198](#p0198) [p.327](#p0327) [p.341](#p0341) [p.390](#p0390)
 
 ---
 
@@ -20,7 +15,7 @@
 ![华萃康《色彩和声》 PDF p.5（整页影印）](../assets/books/huacui_color/p0005.jpg)
 
 <!-- MANUAL-REFS:p0005 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-function-color-history-p0005" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-function-color-history">色彩和声与调式色彩 · color-harmony.function-color-history</a><br><span class="ref-text">手册提炼：功能和色彩是同一和弦的两种作用；历史上色彩作用增强，会相对削弱功能联系，两类作用仍可并存。</span></li><li id="ref-period-commonpractice-1-p0005" class="manual-ref-item" data-kind="period"><span class="ref-kind">阶段依据</span><a href="../和声学手册.html#period-basis">历史阶段依据 · 古典与共同实践</a><br><span class="ref-text">阶段结论：调性中心、功能语法与声部规范<br>原文依据：第一阶段，从和声学诞生，到维也纳古典乐派这一时期，作曲家们为人类贡献了功能和声技法。</span></li><li id="ref-period-expandedtonality-1-p0005" class="manual-ref-item" data-kind="period"><span class="ref-kind">阶段依据</span><a href="../和声学手册.html#period-basis">历史阶段依据 · 浪漫主义与调性扩张</a><br><span class="ref-text">阶段结论：交替、变和弦、远关系与色彩功能<br>原文依据：第二阶段，自浪漫派到印象派的几乎整个19世纪，是和声的功能性逐步减弱、色彩性逐步增强的时期。</span></li><li id="ref-period-modernposttonal-1-p0005" class="manual-ref-item" data-kind="period"><span class="ref-kind">阶段依据</span><a href="../和声学手册.html#period-basis">历史阶段依据 · 现代与后调性</a><br><span class="ref-text">阶段结论：对称音阶、集合、无调性与十二音<br>原文依据：第三阶段，20世纪的作曲家们又为人类贡献了无调性、泛调性和声技法。</span></li><li id="ref-profile-profile-huacui_color-p0005" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 色彩和声</a><br><span class="ref-text">手册将本页列为《色彩和声》代表页；该书定位：以功能、张力、色彩三元框架量化和弦色彩，讨论调式色彩、和弦组与色彩性和声进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-function-color-history-p0005" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-function-color-history">色彩和声与调式色彩 / color-harmony.function-color-history</a><br><span class="ref-text">手册提炼：功能和色彩是同一和弦的两种作用；历史上色彩作用增强，会相对削弱功能联系，两类作用仍可并存。</span></li><li id="ref-period-commonpractice-1-p0005" class="manual-ref-item" data-kind="period"><span class="ref-kind">阶段依据</span><a href="../和声学手册.html#period-basis">历史阶段依据 / 古典与共同实践</a><br><span class="ref-text">阶段结论：调性中心、功能语法与声部规范<br>原文依据：第一阶段，从和声学诞生，到维也纳古典乐派这一时期，作曲家们为人类贡献了功能和声技法。</span></li><li id="ref-period-expandedtonality-1-p0005" class="manual-ref-item" data-kind="period"><span class="ref-kind">阶段依据</span><a href="../和声学手册.html#period-basis">历史阶段依据 / 浪漫主义与调性扩张</a><br><span class="ref-text">阶段结论：交替、变和弦、远关系与色彩功能<br>原文依据：第二阶段，自浪漫派到印象派的几乎整个19世纪，是和声的功能性逐步减弱、色彩性逐步增强的时期。</span></li><li id="ref-period-modernposttonal-1-p0005" class="manual-ref-item" data-kind="period"><span class="ref-kind">阶段依据</span><a href="../和声学手册.html#period-basis">历史阶段依据 / 现代与后调性</a><br><span class="ref-text">阶段结论：对称音阶、集合、无调性与十二音<br>原文依据：第三阶段，20世纪的作曲家们又为人类贡献了无调性、泛调性和声技法。</span></li><li id="ref-profile-profile-huacui_color-p0005" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 色彩和声</a><br><span class="ref-text">手册将本页列为《色彩和声》代表页；该书定位：以功能、张力、色彩三元框架量化和弦色彩，讨论调式色彩、和弦组与色彩性和声进行。</span></li></ul></div>
 
 <div class="ocr-text">客观规律是不依人的意志为转移的，也不依人们意识到它或<br>
 意识不到它为转移。所以才会发生这种事情：“他们没有意识到<br>
@@ -60,7 +55,7 @@
 ![华萃康《色彩和声》 PDF p.6（整页影印）](../assets/books/huacui_color/p0006.jpg)
 
 <!-- MANUAL-REFS:p0006 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-function-tension-color-p0006" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-function-tension-color">色彩和声与调式色彩 · color-harmony.function-tension-color</a><br><span class="ref-text">手册提炼：和声表现力可拆为功能、张力与色彩三个相互区别又相互渗透的维度，不能把色彩简单等同于“非功能”。</span></li><li id="ref-profile-profile-huacui_color-p0006" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 色彩和声</a><br><span class="ref-text">手册将本页列为《色彩和声》代表页；该书定位：以功能、张力、色彩三元框架量化和弦色彩，讨论调式色彩、和弦组与色彩性和声进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-function-tension-color-p0006" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-function-tension-color">色彩和声与调式色彩 / color-harmony.function-tension-color</a><br><span class="ref-text">手册提炼：和声表现力可拆为功能、张力与色彩三个相互区别又相互渗透的维度，不能把色彩简单等同于“非功能”。</span></li><li id="ref-profile-profile-huacui_color-p0006" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 色彩和声</a><br><span class="ref-text">手册将本页列为《色彩和声》代表页；该书定位：以功能、张力、色彩三元框架量化和弦色彩，讨论调式色彩、和弦组与色彩性和声进行。</span></li></ul></div>
 
 <div class="ocr-text">功能、张力、色彩，这三者是既相互区别，又相互渗透的。<br>
 通常人们把和声进行中的物理属性所引起的心理体验上的<br>
@@ -101,7 +96,7 @@
 ![华萃康《色彩和声》 PDF p.18（整页影印）](../assets/books/huacui_color/p0018.jpg)
 
 <!-- MANUAL-REFS:p0018 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-triad-construction-p0018" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-triad-construction">三和弦与七和弦（前置速查） · triad.construction</a><br><span class="ref-text">手册提炼：三和弦由根音、三音、五音按三度叠置；三度与五度的性质决定大、小、减、增四类结构。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-triad-construction-p0018" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-triad-construction">三和弦与七和弦（前置速查） / triad.construction</a><br><span class="ref-text">手册提炼：三和弦由根音、三音、五音按三度叠置；三度与五度的性质决定大、小、减、增四类结构。</span></li></ul></div>
 
 <div class="ocr-text">前言<br>
 19世纪下半叶以来，许多作曲家在作品中逐渐突破传统大、<br>
@@ -138,7 +133,7 @@
 ![华萃康《色彩和声》 PDF p.27（整页影印）](../assets/books/huacui_color/p0027.jpg)
 
 <!-- MANUAL-REFS:p0027 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-natural-modes-p0027" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-natural-modes">调式、音阶与音级 · scale.natural-modes</a><br><span class="ref-text">手册提炼：自然七调式可由同一音列移位并更换中心音得到；中心音与调式名称共同决定音阶身份。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-natural-modes-p0027" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-natural-modes">调式、音阶与音级 / scale.natural-modes</a><br><span class="ref-text">手册提炼：自然七调式可由同一音列移位并更换中心音得到；中心音与调式名称共同决定音阶身份。</span></li></ul></div>
 
 <div class="ocr-text">在“纯五音列”上选连续的七个音，把它们排成音阶，就成<br>
 为“自然七声音阶”。“自然七声音阶”中的任何一个音都可能被<br>
@@ -171,7 +166,7 @@
 ![华萃康《色彩和声》 PDF p.31（整页影印）](../assets/books/huacui_color/p0031.jpg)
 
 <!-- MANUAL-REFS:p0031 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-leading-tone-p0031" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-leading-tone">声部进行与不协和解决 · voice-leading.leading-tone</a><br><span class="ref-text">手册提炼：导音具有上行到主音的强烈倾向；当它位于外声部时，这一解决要求尤其严格。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-leading-tone-p0031" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-leading-tone">声部进行与不协和解决 / voice-leading.leading-tone</a><br><span class="ref-text">手册提炼：导音具有上行到主音的强烈倾向；当它位于外声部时，这一解决要求尤其严格。</span></li></ul></div>
 
 <div class="ocr-text">三和弦更不协和。<br>
 2.关于和弦的功能与色彩，传统和声理论比较重视和弦根<br>
@@ -271,7 +266,7 @@ e0989<br>
 ![华萃康《色彩和声》 PDF p.39（整页影印）](../assets/books/huacui_color/p0039.jpg)
 
 <!-- MANUAL-REFS:p0039 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-characteristic-chords-p0039" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-characteristic-chords">色彩和声与调式色彩 · color-harmony.characteristic-chords</a><br><span class="ref-text">手册提炼：含调式特性音的和弦构成特性和弦组，可用于识别调式色彩并把一般功能和弦与调式标志分开。</span></li><li id="ref-prose-cite-huacui_color-p0039-1-p0039" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-huacui_color-p0039-1">手册正文引用</a><br><span class="ref-text">再圈特性和弦：华萃康把“包含调式特性音的和弦”统称为特性和弦组（《色彩和声》PDF p.39）。它们最能标记调式身份，也最适合做同主音调式交替与色彩中介。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-characteristic-chords-p0039" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-characteristic-chords">色彩和声与调式色彩 / color-harmony.characteristic-chords</a><br><span class="ref-text">手册提炼：含调式特性音的和弦构成特性和弦组，可用于识别调式色彩并把一般功能和弦与调式标志分开。</span></li><li id="ref-prose-cite-huacui_color-p0039-1-p0039" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-huacui_color-p0039-1">手册正文引用</a><br><span class="ref-text">再圈特性和弦：华萃康把“包含调式特性音的和弦”统称为特性和弦组（《色彩和声》PDF p.39）。它们最能标记调式身份，也最适合做同主音调式交替与色彩中介。</span></li></ul></div>
 
 <div class="ocr-text">另一个IV级音却是一个属环绕音，可见它的倾向性已不如V级三和<br>
 弦“纯”；同样，ii级三和弦与下属三和弦相比也有类似的情况。<br>
@@ -309,7 +304,7 @@ nⅢ。当调式内的V级音不是纯五度音时（例如第七调式），可
 ![华萃康《色彩和声》 PDF p.42（整页影印）](../assets/books/huacui_color/p0042.jpg)
 
 <!-- MANUAL-REFS:p0042 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-seventh-general-resolution-p0042" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 · seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-seventh-general-resolution-p0042" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 / seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li></ul></div>
 
 <div class="ocr-text">性音的倾向性问题，而且还有七度音的解决问题以及不同调式之间<br>
 的差别等等。下面来讨论几个较特殊的七和弦的功能属性问题：<br>
@@ -349,7 +344,7 @@ b"ii-、b"i；后一种情况存在于第二调式的IV,、"vi、"vi7。<br>
 ![华萃康《色彩和声》 PDF p.46（整页影印）](../assets/books/huacui_color/p0046.jpg)
 
 <!-- MANUAL-REFS:p0046 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-relative-degree-p0046" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-relative-degree">色彩和声与调式色彩 · color-harmony.relative-degree</a><br><span class="ref-text">手册提炼：和弦的相对色彩度可与功能组位置对应：大调 S 组与 D 组分居主和弦两侧，功能特性与色彩度大体一致。</span></li><li id="ref-profile-profile-huacui_color-p0046" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 色彩和声</a><br><span class="ref-text">手册将本页列为《色彩和声》代表页；该书定位：以功能、张力、色彩三元框架量化和弦色彩，讨论调式色彩、和弦组与色彩性和声进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-relative-degree-p0046" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-relative-degree">色彩和声与调式色彩 / color-harmony.relative-degree</a><br><span class="ref-text">手册提炼：和弦的相对色彩度可与功能组位置对应：大调 S 组与 D 组分居主和弦两侧，功能特性与色彩度大体一致。</span></li><li id="ref-profile-profile-huacui_color-p0046" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 色彩和声</a><br><span class="ref-text">手册将本页列为《色彩和声》代表页；该书定位：以功能、张力、色彩三元框架量化和弦色彩，讨论调式色彩、和弦组与色彩性和声进行。</span></li></ul></div>
 
 <div class="ocr-text">较大的和弦，“误差”也较大。希望大家在使用时注意这一点。<br>
 关于色彩度的其它含义，以后我们将逐步作更深人的讨论。<br>
@@ -400,7 +395,7 @@ ii<br>
 ![华萃康《色彩和声》 PDF p.80（整页影印）](../assets/books/huacui_color/p0080.jpg)
 
 <!-- MANUAL-REFS:p0080 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-e07-p0080" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e07">手册案例 E07 · 平行和弦：保持音程结构</a><br><span class="ref-text">谱例1-28｜巴托克《献给孩子们》II 之40–41<br>原书要点：这是典型的 T→s→d→T 进行；大量平行和弦削弱连接感，但不改变和弦之间的色彩关系。<br>机制：平行进行保持各和弦的音程结构，以相同方向移动；连接感减弱，但 T–s–d–T 的根音与功能关系仍可由低音和句法辨认。<br>读谱：先标 T→s→d→T 的功能进行，再看各和弦是否保持同一音程结构平行移动；比较低音落点与声部间距。<br>用法：需要平行和声色彩时，保留 T–s–d–T 的功能进行，将中间和弦做成相同结构的平行进行；用低音和句法维持中心。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-e07-p0080" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-e07">手册案例 E07 / 平行和弦：保持音程结构</a><br><span class="ref-text">谱例1-28｜巴托克《献给孩子们》II 之40–41<br>原书要点：这是典型的 T→s→d→T 进行；大量平行和弦削弱连接感，但不改变和弦之间的色彩关系。<br>机制：平行进行保持各和弦的音程结构，以相同方向移动；连接感减弱，但 T–s–d–T 的根音与功能关系仍可由低音和句法辨认。<br>读谱：先标 T→s→d→T 的功能进行，再看各和弦是否保持同一音程结构平行移动；比较低音落点与声部间距。<br>用法：需要平行和声色彩时，保留 T–s–d–T 的功能进行，将中间和弦做成相同结构的平行进行；用低音和句法维持中心。</span></li></ul></div>
 
 <div class="ocr-text">谱例1-28（a)<br>
 巴托克：《献给孩子们》ⅡI之40-41<br>
@@ -427,7 +422,7 @@ dim.<br>
 ![华萃康《色彩和声》 PDF p.95（整页影印）](../assets/books/huacui_color/p0095.jpg)
 
 <!-- MANUAL-REFS:p0095 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-huacui_color-p0095" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 色彩和声</a><br><span class="ref-text">手册将本页列为《色彩和声》代表页；该书定位：以功能、张力、色彩三元框架量化和弦色彩，讨论调式色彩、和弦组与色彩性和声进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-huacui_color-p0095" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 色彩和声</a><br><span class="ref-text">手册将本页列为《色彩和声》代表页；该书定位：以功能、张力、色彩三元框架量化和弦色彩，讨论调式色彩、和弦组与色彩性和声进行。</span></li></ul></div>
 
 <div class="ocr-text">第十五节本章小结<br>
 本章除介绍了色彩和声的一些重要概念和基本原理之外，主<br>
@@ -481,7 +476,7 @@ D→T<br>
 ![华萃康《色彩和声》 PDF p.175（整页影印）](../assets/books/huacui_color/p0175.jpg)
 
 <!-- MANUAL-REFS:p0175 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-huacui_color-p0175" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 色彩和声</a><br><span class="ref-text">手册将本页列为《色彩和声》代表页；该书定位：以功能、张力、色彩三元框架量化和弦色彩，讨论调式色彩、和弦组与色彩性和声进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-huacui_color-p0175" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 色彩和声</a><br><span class="ref-text">手册将本页列为《色彩和声》代表页；该书定位：以功能、张力、色彩三元框架量化和弦色彩，讨论调式色彩、和弦组与色彩性和声进行。</span></li></ul></div>
 
 <div class="ocr-text">ivd:<br>
 nVll<br>
@@ -516,7 +511,7 @@ d组和弦，构成t→S→DD→t的进行。其中低音部第三小节第二<b
 ![华萃康《色彩和声》 PDF p.198（整页影印）](../assets/books/huacui_color/p0198.jpg)
 
 <!-- MANUAL-REFS:p0198 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-huacui_color-p0198" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 色彩和声</a><br><span class="ref-text">手册将本页列为《色彩和声》代表页；该书定位：以功能、张力、色彩三元框架量化和弦色彩，讨论调式色彩、和弦组与色彩性和声进行。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-huacui_color-p0198" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 色彩和声</a><br><span class="ref-text">手册将本页列为《色彩和声》代表页；该书定位：以功能、张力、色彩三元框架量化和弦色彩，讨论调式色彩、和弦组与色彩性和声进行。</span></li></ul></div>
 
 <div class="ocr-text">们呢？大家知道，调式内引人变化音，在和声上主要有两方面的<br>
 作用：一是不离开本调而构成变和弦；二是离开本调而构成调转<br>
@@ -556,7 +551,7 @@ d组和弦，构成t→S→DD→t的进行。其中低音部第三小节第二<b
 ![华萃康《色彩和声》 PDF p.327（整页影印）](../assets/books/huacui_color/p0327.jpg)
 
 <!-- MANUAL-REFS:p0327 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-function-transfer-p0327" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-function-transfer">色彩和声与调式色彩 · color-harmony.function-transfer</a><br><span class="ref-text">手册提炼：色彩和弦可改变主要功能特性音；判断功能时应追踪特性音的归属与解决方向，不能只看根音级数。</span></li><li id="ref-prose-cite-huacui_color-p0327-1-p0327" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-huacui_color-p0327-1">手册正文引用</a><br><span class="ref-text">检查功能转移：若根音级数提示某个功能，但特性音把重心移向另一功能，就要按特性音的倾向与解决重判。华萃康以小重属和弦说明，主要功能特性音可以从下属音转移到大六度音（PDF p.327）。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-function-transfer-p0327" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-function-transfer">色彩和声与调式色彩 / color-harmony.function-transfer</a><br><span class="ref-text">手册提炼：色彩和弦可改变主要功能特性音；判断功能时应追踪特性音的归属与解决方向，不能只看根音级数。</span></li><li id="ref-prose-cite-huacui_color-p0327-1-p0327" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-huacui_color-p0327-1">手册正文引用</a><br><span class="ref-text">检查功能转移：若根音级数提示某个功能，但特性音把重心移向另一功能，就要按特性音的倾向与解决重判。华萃康以小重属和弦说明，主要功能特性音可以从下属音转移到大六度音（PDF p.327）。</span></li></ul></div>
 
 <div class="ocr-text">于下属调的大六度音（下属的属上全音），倾向于下属调的属音，<br>
 构成下属调的S功能一SS功能。但对主调主和弦来说，重属音<br>
@@ -596,7 +591,7 @@ ddd和弦（小调"vi级三和弦），功能特性音从主音转移到大<br>
 ![华萃康《色彩和声》 PDF p.341（整页影印）](../assets/books/huacui_color/p0341.jpg)
 
 <!-- MANUAL-REFS:p0341 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-color-progression-p0341" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-color-progression">色彩和声与调式色彩 · color-harmony.color-progression</a><br><span class="ref-text">手册提炼：连续采用较强色彩对比的和声进行可组织为色彩性和弦序列，其逻辑是色彩张力与解决，而非传统 T–S–D 的简单替代。</span></li><li id="ref-prose-cite-huacui_color-p0341-1-p0341" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-huacui_color-p0341-1">手册正文引用</a><br><span class="ref-text">最后组织色彩序列：连续采用较强色彩对比的和声进行可称为色彩性和弦序列（PDF p.341）。写作时同时记录共同音、半音移动、低音方向、张力峰值与解决点；若没有新调主和弦与终止确认，仍应标为色彩进行，而不是转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-color-progression-p0341" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-color-progression">色彩和声与调式色彩 / color-harmony.color-progression</a><br><span class="ref-text">手册提炼：连续采用较强色彩对比的和声进行可组织为色彩性和弦序列，其逻辑是色彩张力与解决，可独立于传统 T–S–D。</span></li><li id="ref-prose-cite-huacui_color-p0341-1-p0341" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-huacui_color-p0341-1">手册正文引用</a><br><span class="ref-text">最后组织色彩序列：连续采用较强色彩对比的和声进行可称为色彩性和弦序列（PDF p.341）。写作时同时记录共同音、半音移动、低音方向、张力峰值与解决点；缺少新调主和弦与终止确认时，标为色彩进行。</span></li></ul></div>
 
 <div class="ocr-text">大调<br>
 小调<br>
@@ -685,7 +680,7 @@ I<br>
 ![华萃康《色彩和声》 PDF p.390（整页影印）](../assets/books/huacui_color/p0390.jpg)
 
 <!-- MANUAL-REFS:p0390 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-chord-material-p0390" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-chord-material">无调性与自由音高组织 · atonal.chord-material</a><br><span class="ref-text">手册提炼：后调性和弦不再只按三度叠置；三度/六度、四度/五度、二度/七度都可作为构建和弦的音程材料。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-chord-material-p0390" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-chord-material">无调性与自由音高组织 / atonal.chord-material</a><br><span class="ref-text">手册提炼：后调性和弦不再只按三度叠置；三度/六度、四度/五度、二度/七度都可作为构建和弦的音程材料。</span></li></ul></div>
 
 <div class="ocr-text">置和弦为主体的“混合和声”是仅次于三度和声的最有实用价值<br>
 的和声。<br>

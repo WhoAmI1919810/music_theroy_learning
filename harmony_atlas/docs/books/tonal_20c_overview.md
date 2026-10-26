@@ -1,15 +1,10 @@
 # 《调性和声及20世纪音乐概述》
 
 > **PDF 文件**：`调性和声及20世纪音乐概述.pdf`  
-> **物理页数**：702（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.956  
-> **字符数**：315609
+> **总页数**：702  
+> **引用页**：56
 
-本文件收录**理论手册实际引用的 56 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.45](#p0045) · [p.64](#p0064) · [p.68](#p0068) · [p.94](#p0094) · [p.103](#p0103) · [p.112](#p0112) · [p.118](#p0118) · [p.126](#p0126) · [p.168](#p0168) · [p.173](#p0173) · [p.174](#p0174) · [p.176](#p0176) · [p.178](#p0178) · [p.184](#p0184) · [p.218](#p0218) · [p.229](#p0229) · [p.230](#p0230) · [p.231](#p0231) · [p.273](#p0273) · [p.274](#p0274) · [p.312](#p0312) · [p.313](#p0313) · [p.316](#p0316) · [p.317](#p0317) · [p.328](#p0328) · [p.338](#p0338) · [p.353](#p0353) · [p.374](#p0374) · [p.377](#p0377) · [p.389](#p0389) · [p.390](#p0390) · [p.402](#p0402) · [p.403](#p0403) · [p.431](#p0431) · [p.433](#p0433) · [p.434](#p0434) · [p.451](#p0451) · [p.461](#p0461) · [p.469](#p0469) · [p.496](#p0496) · [p.497](#p0497) · [p.500](#p0500) · [p.501](#p0501) · [p.508](#p0508) · [p.510](#p0510) · [p.512](#p0512) · [p.513](#p0513) · [p.514](#p0514) · [p.536](#p0536) · [p.539](#p0539) · [p.542](#p0542) · [p.550](#p0550) · [p.552](#p0552) · [p.562](#p0562) · [p.566](#p0566) · [p.600](#p0600)
+**快速跳页**：[p.45](#p0045) [p.64](#p0064) [p.68](#p0068) [p.94](#p0094) [p.103](#p0103) [p.112](#p0112) [p.118](#p0118) [p.126](#p0126) [p.168](#p0168) [p.173](#p0173) [p.174](#p0174) [p.176](#p0176) [p.178](#p0178) [p.184](#p0184) [p.218](#p0218) [p.229](#p0229) [p.230](#p0230) [p.231](#p0231) [p.273](#p0273) [p.274](#p0274) [p.312](#p0312) [p.313](#p0313) [p.316](#p0316) [p.317](#p0317) [p.328](#p0328) [p.338](#p0338) [p.353](#p0353) [p.374](#p0374) [p.377](#p0377) [p.389](#p0389) [p.390](#p0390) [p.402](#p0402) [p.403](#p0403) [p.431](#p0431) [p.433](#p0433) [p.434](#p0434) [p.451](#p0451) [p.461](#p0461) [p.469](#p0469) [p.496](#p0496) [p.497](#p0497) [p.500](#p0500) [p.501](#p0501) [p.508](#p0508) [p.510](#p0510) [p.512](#p0512) [p.513](#p0513) [p.514](#p0514) [p.536](#p0536) [p.539](#p0539) [p.542](#p0542) [p.550](#p0550) [p.552](#p0552) [p.562](#p0562) [p.566](#p0566) [p.600](#p0600)
 
 ---
 
@@ -20,7 +15,7 @@
 ![《调性和声及20世纪音乐概述》 PDF p.45（整页影印）](../assets/books/tonal_20c_overview/p0045.jpg)
 
 <!-- MANUAL-REFS:p0045 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-interval-inversion-p0045" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-interval-inversion">音程、音高集合与音名拼写 · interval.inversion</a><br><span class="ref-text">手册提炼：音程转位会改变度数，但保持两音的等音音高关系，是拼写、和弦转位与集合运算的共同前提。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-interval-inversion-p0045" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-interval-inversion">音程、音高集合与音名拼写 / interval.inversion</a><br><span class="ref-text">手册提炼：音程转位会改变度数，但保持两音的等音音高关系，是拼写、和弦转位与集合运算的共同前提。</span></li></ul></div>
 
 <div class="ocr-text">22<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -65,7 +60,7 @@ M3=B3m6=B2<br>
 ![《调性和声及20世纪音乐概述》 PDF p.64（整页影印）](../assets/books/tonal_20c_overview/p0064.jpg)
 
 <!-- MANUAL-REFS:p0064 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-triad-construction-p0064" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-triad-construction">三和弦与七和弦（前置速查） · triad.construction</a><br><span class="ref-text">手册提炼：三和弦由根音、三音、五音按三度叠置；三度与五度的性质决定大、小、减、增四类结构。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-triad-construction-p0064" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-triad-construction">三和弦与七和弦（前置速查） / triad.construction</a><br><span class="ref-text">手册提炼：三和弦由根音、三音、五音按三度叠置；三度与五度的性质决定大、小、减、增四类结构。</span></li></ul></div>
 
 <div class="ocr-text">第三章<br>
 三和弦与七和弦概述<br>
@@ -102,7 +97,7 @@ m3<br>
 ![《调性和声及20世纪音乐概述》 PDF p.68（整页影印）](../assets/books/tonal_20c_overview/p0068.jpg)
 
 <!-- MANUAL-REFS:p0068 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-bass-role-p0068" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-role">转位、低音与和声节奏 · inversion.bass-role</a><br><span class="ref-text">手册提炼：低音部不仅是和弦的最低音，还决定原位/转位、功能属性、织体基础与结构位置；分析低音线是判断和声句法的入口。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-bass-role-p0068" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-role">转位、低音与和声节奏 / inversion.bass-role</a><br><span class="ref-text">手册提炼：低音部不仅是和弦的最低音，还决定原位/转位、功能属性、织体基础与结构位置；分析低音线是判断和声句法的入口。</span></li></ul></div>
 
 <div class="ocr-text">第一部分基本理论<br>
 45<br>
@@ -171,7 +166,7 @@ Mm7的三音<br>
 ![《调性和声及20世纪音乐概述》 PDF p.94（整页影印）](../assets/books/tonal_20c_overview/p0094.jpg)
 
 <!-- MANUAL-REFS:p0094 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-tonal_20c_overview-p0094" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-tonal_20c_overview-p0094" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">第五章<br>
 声部进行的基本原则<br>
@@ -204,7 +199,7 @@ Mm7的三音<br>
 ![《调性和声及20世纪音乐概述》 PDF p.103（整页影印）](../assets/books/tonal_20c_overview/p0103.jpg)
 
 <!-- MANUAL-REFS:p0103 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0103" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 · voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0103-1-p0103" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0103-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0103" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0103" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 / voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0103-1-p0103" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0103-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0103" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">80<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -253,7 +248,7 @@ C<br>
 ![《调性和声及20世纪音乐概述》 PDF p.112（整页影印）](../assets/books/tonal_20c_overview/p0112.jpg)
 
 <!-- MANUAL-REFS:p0112 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-root-motion-fourth-up-p0112" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-root-motion-fourth-up">自然音级功能：T–S–D · root-motion.fourth-up</a><br><span class="ref-text">手册提炼：根音向上四度的进行具有最强的功能推进力；新根音把前一和弦根音纳入自身结构，从听感上提升其功能等级。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-root-motion-fourth-up-p0112" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-root-motion-fourth-up">自然音级功能：T–S–D / root-motion.fourth-up</a><br><span class="ref-text">手册提炼：根音向上四度的进行具有最强的功能推进力；新根音把前一和弦根音纳入自身结构，从听感上提升其功能等级。</span></li></ul></div>
 
 <div class="ocr-text">第二部分自然三和弦<br>
 89<br>
@@ -286,7 +281,7 @@ C<br>
 ![《调性和声及20世纪音乐概述》 PDF p.118（整页影印）](../assets/books/tonal_20c_overview/p0118.jpg)
 
 <!-- MANUAL-REFS:p0118 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-leading-tone-p0118" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-leading-tone">声部进行与不协和解决 · voice-leading.leading-tone</a><br><span class="ref-text">手册提炼：导音具有上行到主音的强烈倾向；当它位于外声部时，这一解决要求尤其严格。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-leading-tone-p0118" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-leading-tone">声部进行与不协和解决 / voice-leading.leading-tone</a><br><span class="ref-text">手册提炼：导音具有上行到主音的强烈倾向；当它位于外声部时，这一解决要求尤其严格。</span></li></ul></div>
 
 <div class="ocr-text">第二部分自然三和弦<br>
 95<br>
@@ -320,7 +315,7 @@ IV</div>
 ![《调性和声及20世纪音乐概述》 PDF p.126（整页影印）](../assets/books/tonal_20c_overview/p0126.jpg)
 
 <!-- MANUAL-REFS:p0126 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-modulating-p0126" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-modulating">模进与五度循环 · sequence.modulating</a><br><span class="ref-text">手册提炼：模进可以把同一旋律或和声模式移到不同音高或调上；连续模进既推进音乐，也可作为转调或转调模进的基础。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-modulating-p0126" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-modulating">模进与五度循环 / sequence.modulating</a><br><span class="ref-text">手册提炼：模进可以把同一旋律或和声模式移到不同音高或调上；连续模进既推进音乐，也可作为转调或转调模进的基础。</span></li></ul></div>
 
 <div class="ocr-text">第二部分自然三和弦<br>
 103<br>
@@ -350,7 +345,7 @@ Largomanontanto<br>
 ![《调性和声及20世纪音乐概述》 PDF p.168（整页影印）](../assets/books/tonal_20c_overview/p0168.jpg)
 
 <!-- MANUAL-REFS:p0168 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-cadential-six-four-p0168" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-cadential-six-four">转位、低音与和声节奏 · inversion.cadential-six-four</a><br><span class="ref-text">手册提炼：终止四六和弦延迟 V 的到来，应处于比其后 V 更强的节奏位置，并以平稳声部进出。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-cadential-six-four-p0168" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-cadential-six-four">转位、低音与和声节奏 / inversion.cadential-six-four</a><br><span class="ref-text">手册提炼：终止四六和弦延迟 V 的到来，应处于比其后 V 更强的节奏位置，并以平稳声部进出。</span></li></ul></div>
 
 <div class="ocr-text">第二部分自然三和弦<br>
 145<br>
@@ -390,7 +385,7 @@ i6<br>
 ![《调性和声及20世纪音乐概述》 PDF p.173（整页影印）](../assets/books/tonal_20c_overview/p0173.jpg)
 
 <!-- MANUAL-REFS:p0173 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-cadential-six-four-p0173" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-cadential-six-four">转位、低音与和声节奏 · inversion.cadential-six-four</a><br><span class="ref-text">手册提炼：终止四六和弦延迟 V 的到来，应处于比其后 V 更强的节奏位置，并以平稳声部进出。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0173-1-p0173" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0173-1">手册正文引用</a><br><span class="ref-text">终止四六应出现在比其后 V 更强的节奏位置，并尽量平稳进出（《概述》PDF p.173）。柴可夫斯基 PDF p.36 则强调原位与转位的“和声精神”不同：转位缺少纯五度支撑，更具前进动力。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-cadential-six-four-p0173" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-cadential-six-four">转位、低音与和声节奏 / inversion.cadential-six-four</a><br><span class="ref-text">手册提炼：终止四六和弦延迟 V 的到来，应处于比其后 V 更强的节奏位置，并以平稳声部进出。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0173-1-p0173" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0173-1">手册正文引用</a><br><span class="ref-text">终止四六应出现在比其后 V 更强的节奏位置，并尽量平稳进出（《概述》PDF p.173）。柴可夫斯基 PDF p.36 则强调原位与转位的“和声精神”不同：转位缺少纯五度支撑，更具前进动力。</span></li></ul></div>
 
 <div class="ocr-text">调性和声及20世纪音乐概述（第六版）<br>
 150<br>
@@ -424,7 +419,7 @@ T<br>
 ![《调性和声及20世纪音乐概述》 PDF p.174（整页影印）](../assets/books/tonal_20c_overview/p0174.jpg)
 
 <!-- MANUAL-REFS:p0174 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-pac-iac-p0174" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-pac-iac">终止式 · cadence.pac-iac</a><br><span class="ref-text">手册提炼：完满正格终止由原位属到原位主、且主音位于最高声部构成；其余 V–I 多为不完满正格终止。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0174-1-p0174" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0174-1">手册正文引用</a><br><span class="ref-text">终止式由功能张力、低音、旋律位置、节拍强位、前文准备共同决定。相同的 V–I 在乐句内部可能只是经过，在段落结尾才成为终止；并非所有 V–I 都是终止式（《概述》PDF p.174、p.184）。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0174" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-pac-iac-p0174" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-pac-iac">终止式 / cadence.pac-iac</a><br><span class="ref-text">手册提炼：完满正格终止由原位属到原位主、且主音位于最高声部构成；其余 V–I 多为不完满正格终止。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0174-1-p0174" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0174-1">手册正文引用</a><br><span class="ref-text">终止式由功能张力、低音、旋律位置、节拍强位、前文准备共同决定。相同的 V–I 在乐句内部可能只是经过，在段落结尾才成为终止；V–I 需要上述条件共同支持才成为终止式（《概述》PDF p.174、p.184）。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0174" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">第十章<br>
 终止，乐句，乐段<br>
@@ -455,7 +450,7 @@ T<br>
 ![《调性和声及20世纪音乐概述》 PDF p.176（整页影印）](../assets/books/tonal_20c_overview/p0176.jpg)
 
 <!-- MANUAL-REFS:p0176 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-half-plagal-deceptive-p0176" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-half-plagal-deceptive">终止式 · cadence.half-plagal-deceptive</a><br><span class="ref-text">手册提炼：半终止停在属功能，变格终止为 IV–I，阻碍进行为 V–vi；三者收束强度与结构作用不同。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-half-plagal-deceptive-p0176" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-half-plagal-deceptive">终止式 / cadence.half-plagal-deceptive</a><br><span class="ref-text">手册提炼：半终止停在属功能，变格终止为 IV–I，阻碍进行为 V–vi；三者收束强度与结构作用不同。</span></li></ul></div>
 
 <div class="ocr-text">第二部分自然三和弦<br>
 153<br>
@@ -495,7 +490,7 @@ V一I称做终止。这个原则同样适用于其他类型的终止。<br>
 ![《调性和声及20世纪音乐概述》 PDF p.178（整页影印）](../assets/books/tonal_20c_overview/p0178.jpg)
 
 <!-- MANUAL-REFS:p0178 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-half-plagal-deceptive-p0178" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-half-plagal-deceptive">终止式 · cadence.half-plagal-deceptive</a><br><span class="ref-text">手册提炼：半终止停在属功能，变格终止为 IV–I，阻碍进行为 V–vi；三者收束强度与结构作用不同。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-half-plagal-deceptive-p0178" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-half-plagal-deceptive">终止式 / cadence.half-plagal-deceptive</a><br><span class="ref-text">手册提炼：半终止停在属功能，变格终止为 IV–I，阻碍进行为 V–vi；三者收束强度与结构作用不同。</span></li></ul></div>
 
 <div class="ocr-text">第二部分自然三和弦<br>
 155<br>
@@ -566,7 +561,7 @@ I<br>
 ![《调性和声及20世纪音乐概述》 PDF p.184（整页影印）](../assets/books/tonal_20c_overview/p0184.jpg)
 
 <!-- MANUAL-REFS:p0184 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-phrase-pair-p0184" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-phrase-pair">终止式 · cadence.phrase-pair</a><br><span class="ref-text">手册提炼：典型乐段由两个终止强度不同的乐句构成，常见布局为 HC→PAC/IAC 或 IAC→PAC。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0184-1-p0184" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0184-1">手册正文引用</a><br><span class="ref-text">终止式由功能张力、低音、旋律位置、节拍强位、前文准备共同决定。相同的 V–I 在乐句内部可能只是经过，在段落结尾才成为终止；并非所有 V–I 都是终止式（《概述》PDF p.174、p.184）。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0184-2-p0184" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0184-2">手册正文引用</a><br><span class="ref-text">典型乐段由两个乐句构成“前提—结论”关系：第一句常停在 HC 或 IAC，第二句以 PAC 收束（《概述》PDF p.184）。如果两句终止强度相同，结构上更像重复乐句而非真正的乐段。奏鸣曲式进一步把这种开合扩大为呈示部、展开部、再现部的调性冲突与解决（PDF p.353）。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0184" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-phrase-pair-p0184" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-phrase-pair">终止式 / cadence.phrase-pair</a><br><span class="ref-text">手册提炼：典型乐段由两个终止强度不同的乐句构成，常见布局为 HC→PAC/IAC 或 IAC→PAC。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0184-1-p0184" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0184-1">手册正文引用</a><br><span class="ref-text">终止式由功能张力、低音、旋律位置、节拍强位、前文准备共同决定。相同的 V–I 在乐句内部可能只是经过，在段落结尾才成为终止；V–I 需要上述条件共同支持才成为终止式（《概述》PDF p.174、p.184）。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0184-2-p0184" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0184-2">手册正文引用</a><br><span class="ref-text">典型乐段由两个乐句构成“前提—结论”关系：第一句常停在 HC 或 IAC，第二句以 PAC 收束（《概述》PDF p.184）。如果两句终止强度相同，结构上更接近重复乐句，尚不构成真正的乐段。奏鸣曲式进一步把这种开合扩大为呈示部、展开部、再现部的调性冲突与解决（PDF p.353）。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0184" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">第二部分自然三和弦<br>
 161<br>
@@ -607,7 +602,7 @@ PAC<br>
 ![《调性和声及20世纪音乐概述》 PDF p.218（整页影印）](../assets/books/tonal_20c_overview/p0218.jpg)
 
 <!-- MANUAL-REFS:p0218 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-sustained-dominant-p0218" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-sustained-dominant">延长、层次与曲式 · prolongation.sustained-dominant</a><br><span class="ref-text">手册提炼：属持续音把属功能保持在同一低音上，常用于再现前的属准备，延迟并强化结构回归。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-sustained-dominant-p0218" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-sustained-dominant">延长、层次与曲式 / prolongation.sustained-dominant</a><br><span class="ref-text">手册提炼：属持续音把属功能保持在同一低音上，常用于再现前的属准备，延迟并强化结构回归。</span></li></ul></div>
 
 <div class="ocr-text">第二部分自然三和弦<br>
 195<br>
@@ -640,7 +635,7 @@ ii7<br>
 ![《调性和声及20世纪音乐概述》 PDF p.229（整页影印）](../assets/books/tonal_20c_overview/p0229.jpg)
 
 <!-- MANUAL-REFS:p0229 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-v7-resolution-p0229" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-v7-resolution">属功能与属七解决 · dominant.v7-resolution</a><br><span class="ref-text">手册提炼：属七解决的基本声部规则是导音上行到主音、七音下行到三级；外声部导音尤其应上行。</span></li><li id="ref-example-c01-p0229" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c01">手册案例 C01 · 属七七音：下行级进解决</a><br><span class="ref-text">例13-2｜四声部教材模型<br>原书要点：七音几乎总下行级进解决；上行解决虽可弹，却在调性语料中极罕见。<br>机制：属七的七音与主和弦三音相差半音；七音下行解决时，半音级进把未完成的和声张力收束到主和弦。<br>读谱：只盯 V7 的七音（4）到主和弦三音（3）的级进；导音（7）若在外声部，再另看它是否上行到 1。<br>用法：写终止时先确定 4→3，再安排 7→1；若声部冲突，改排列或转位，保留七音下行。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0229-1-p0229" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0229-1">手册正文引用</a><br><span class="ref-text">这些规则分别见《调性和声及20世纪音乐概述》PDF p.229–230、p.402–403，以及柴可夫斯基 PDF p.46。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0229" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-v7-resolution-p0229" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-v7-resolution">属功能与属七解决 / dominant.v7-resolution</a><br><span class="ref-text">手册提炼：属七解决的基本声部规则是导音上行到主音、七音下行到三级；外声部导音尤其应上行。</span></li><li id="ref-example-c01-p0229" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c01">手册案例 C01 / 属七七音：下行级进解决</a><br><span class="ref-text">例13-2｜四声部教材模型<br>原书要点：七音几乎总下行级进解决；上行解决虽可弹，却在调性语料中极罕见。<br>机制：属七的七音与主和弦三音相差半音；七音下行解决时，半音级进把未完成的和声张力收束到主和弦。<br>读谱：只盯 V7 的七音（4）到主和弦三音（3）的级进；导音（7）若在外声部，再另看它是否上行到 1。<br>用法：写终止时先确定 4→3，再安排 7→1；若声部冲突，改排列或转位，保留七音下行。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0229-1-p0229" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0229-1">手册正文引用</a><br><span class="ref-text">这些规则分别见《调性和声及20世纪音乐概述》PDF p.229–230、p.402–403，以及柴可夫斯基 PDF p.46。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0229" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">206<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -682,7 +677,7 @@ VI<br>
 ![《调性和声及20世纪音乐概述》 PDF p.230（整页影印）](../assets/books/tonal_20c_overview/p0230.jpg)
 
 <!-- MANUAL-REFS:p0230 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-tritone-resolution-p0230" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-tritone-resolution">属功能与属七解决 · dominant.tritone-resolution</a><br><span class="ref-text">手册提炼：属七中的三全音按增四度向外、减五度向内收缩，分别解决到主和弦的六度或三度。</span></li><li id="ref-example-c02-p0230" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c02">手册案例 C02 · 不完全主和弦：省略五音仍完成终止</a><br><span class="ref-text">例13-5｜舒伯特《弦乐四重奏》“死神与少女”第一乐章<br>原书要点：V7 解决到省略五音的主三和弦在终止中很常见；导音仍上行解决。<br>机制：终止的完成感由 4→3、7→1 的解决建立；主和弦省略五音、重复根音，可以避免声部反向。<br>读谱：看 V7 到 i 的最后一步：导音是否上行到主音、七音是否下行到三音，主和弦是否省五音并重复根音。<br>用法：四声部终止若补全会迫使某声部反向，可省五音、重复根音；保留 4→3 与 7→1 的方向。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-tritone-resolution-p0230" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-tritone-resolution">属功能与属七解决 / dominant.tritone-resolution</a><br><span class="ref-text">手册提炼：属七中的三全音按增四度向外、减五度向内收缩，分别解决到主和弦的六度或三度。</span></li><li id="ref-example-c02-p0230" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c02">手册案例 C02 / 不完全主和弦：省略五音仍完成终止</a><br><span class="ref-text">例13-5｜舒伯特《弦乐四重奏》“死神与少女”第一乐章<br>原书要点：V7 解决到省略五音的主三和弦在终止中很常见；导音仍上行解决。<br>机制：终止的完成感由 4→3、7→1 的解决建立；主和弦省略五音、重复根音，可以避免声部反向。<br>读谱：看 V7 到 i 的最后一步：导音是否上行到主音、七音是否下行到三音，主和弦是否省五音并重复根音。<br>用法：四声部终止若补全会迫使某声部反向，可省五音、重复根音；保留 4→3 与 7→1 的方向。</span></li></ul></div>
 
 <div class="ocr-text">第三部分自然七和弦<br>
 207<br>
@@ -725,7 +720,7 @@ op.post.意为作者去世后加的作品编号。一译者注</div>
 ![《调性和声及20世纪音乐概述》 PDF p.231（整页影印）](../assets/books/tonal_20c_overview/p0231.jpg)
 
 <!-- MANUAL-REFS:p0231 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-c03-p0231" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c03">手册案例 C03 · 省五音属七：保留导音级进</a><br><span class="ref-text">例13-7｜巴赫《树林都安静了》<br>原书要点：巴赫用省略五音、重复根音的不完全 V7 进入完全主和弦。<br>机制：完全主和弦要求导音上行到主音；省略属七五音并重复根音，可减少声部挤压，保留 7→1 与 4→3。<br>读谱：看 V7 是否省五音并重复根音；再看进入 I 时七音是否到三音、导音是否到主音。<br>用法：需要完全主和弦时，可先试“省 V7 五音、重复根音”；不要重复导音或让导音跳进。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-c03-p0231" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c03">手册案例 C03 / 省五音属七：保留导音级进</a><br><span class="ref-text">例13-7｜巴赫《树林都安静了》<br>原书要点：巴赫用省略五音、重复根音的不完全 V7 进入完全主和弦。<br>机制：完全主和弦要求导音上行到主音；省略属七五音并重复根音，可减少声部挤压，保留 7→1 与 4→3。<br>读谱：看 V7 是否省五音并重复根音；再看进入 I 时七音是否到三音、导音是否到主音。<br>用法：需要完全主和弦时，可先试“省 V7 五音、重复根音”；不要重复导音或让导音跳进。</span></li></ul></div>
 
 <div class="ocr-text">208<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -759,7 +754,7 @@ i7<br>
 ![《调性和声及20世纪音乐概述》 PDF p.273（整页影印）](../assets/books/tonal_20c_overview/p0273.jpg)
 
 <!-- MANUAL-REFS:p0273 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-definition-p0273" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-definition">副属和弦与离调 · secondary-dominant.definition</a><br><span class="ref-text">手册提炼：副属和弦把调内某一大三或小三和弦临时当主，以 V/x 或 vii°/x 加强它而不改变全局主调。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0273" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-definition-p0273" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-definition">副属和弦与离调 / secondary-dominant.definition</a><br><span class="ref-text">手册提炼：副属和弦把调内某一大三或小三和弦临时当主，以 V/x 或 vii°/x 加强它而不改变全局主调。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0273" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">250<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -803,7 +798,7 @@ V”；vii7/IV读作：IV的vi，余类推。一译者注</div>
 ![《调性和声及20世纪音乐概述》 PDF p.274（整页影印）](../assets/books/tonal_20c_overview/p0274.jpg)
 
 <!-- MANUAL-REFS:p0274 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-targets-p0274" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-targets">副属和弦与离调 · secondary-dominant.targets</a><br><span class="ref-text">手册提炼：除主和弦外，调内自然大三、小三和弦都可成为副属或副属七的临时主和弦。</span></li><li id="ref-claim-secondary-dominant-usage-p0274" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-usage">副属和弦与离调 · secondary-dominant.usage</a><br><span class="ref-text">手册提炼：副属和弦可用于任何能被自然音级目标和弦接收的位置，但实际用法受根音进行与不协和音处理约束。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-targets-p0274" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-targets">副属和弦与离调 / secondary-dominant.targets</a><br><span class="ref-text">手册提炼：除主和弦外，调内自然大三、小三和弦都可成为副属或副属七的临时主和弦。</span></li><li id="ref-claim-secondary-dominant-usage-p0274" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-usage">副属和弦与离调 / secondary-dominant.usage</a><br><span class="ref-text">手册提炼：副属和弦可用于任何能被自然音级目标和弦接收的位置，但实际用法受根音进行与不协和音处理约束。</span></li></ul></div>
 
 <div class="ocr-text">第四部分半音体系（1）<br>
 251<br>
@@ -873,7 +868,7 @@ v7/vIl<br>
 ![《调性和声及20世纪音乐概述》 PDF p.312（整页影印）](../assets/books/tonal_20c_overview/p0312.jpg)
 
 <!-- MANUAL-REFS:p0312 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0312" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 · modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0312" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 / modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li></ul></div>
 
 <div class="ocr-text">第十八章<br>
 自然和弦作为共同和弦的转调<br>
@@ -912,7 +907,7 @@ V/IV：:<br>
 ![《调性和声及20世纪音乐概述》 PDF p.313（整页影印）](../assets/books/tonal_20c_overview/p0313.jpg)
 
 <!-- MANUAL-REFS:p0313 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-time-structure-p0313" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-time-structure">临时主音化（离调） · tonicization.time-structure</a><br><span class="ref-text">手册提炼：离调与转调的界限主要取决于持续时间、结构位置与终止确认；单靠一个变化和弦不能判定转调。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0313-1-p0313" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0313-1">手册正文引用</a><br><span class="ref-text">时间是最重要的因素之一（《概述》PDF p.313）；桑桐 PDF p.178 则把结构位置与终止确认作为区分离调、交替、转调的关键。实际作品中存在连续过渡，分析应说明证据强弱，而不是强行二选一。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0313" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-time-structure-p0313" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-time-structure">临时主音化（离调） / tonicization.time-structure</a><br><span class="ref-text">手册提炼：离调与转调的界限主要取决于持续时间、结构位置与终止确认；单靠一个变化和弦不能判定转调。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0313-1-p0313" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0313-1">手册正文引用</a><br><span class="ref-text">时间是最重要的因素之一（《概述》PDF p.313）；桑桐 PDF p.178 则把结构位置与终止确认作为区分离调、交替、转调的关键。实际作品中存在连续过渡，分析应说明证据强弱；连续过渡可以同时保留两种解释。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0313" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">290<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -963,7 +958,7 @@ p</div>
 ![《调性和声及20世纪音乐概述》 PDF p.316（整页影印）](../assets/books/tonal_20c_overview/p0316.jpg)
 
 <!-- MANUAL-REFS:p0316 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-common-chord-p0316" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-common-chord">中介和弦与转调 · pivot.common-chord</a><br><span class="ref-text">手册提炼：中介和弦转调以两调共有的和弦为连接点；同一音集从旧调功能重释为新调功能，再由新调的属—主或终止式确认。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0316-1-p0316" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0316-1">手册正文引用</a><br><span class="ref-text">《概述》PDF p.316–317 用共同和弦连接两个调，并指出任何两个近关系调至少有一个共同自然三和弦，远关系调则不一定。中介转调要求同一和弦在旧调与新调中承担不同功能；仅找到同音和弦还不够。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0316" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-common-chord-p0316" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-common-chord">中介和弦与转调 / pivot.common-chord</a><br><span class="ref-text">手册提炼：中介和弦转调以两调共有的和弦为连接点；同一音集从旧调功能重释为新调功能，再由新调的属—主或终止式确认。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0316-1-p0316" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0316-1">手册正文引用</a><br><span class="ref-text">《概述》PDF p.316–317 用共同和弦连接两个调，并指出任何两个近关系调至少有一个共同自然三和弦，远关系调则不一定。中介转调要求同一和弦在旧调与新调中承担不同功能；仅找到同音和弦还不够。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0316" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">第四部分半音体系(1)<br>
 293<br>
@@ -1018,7 +1013,7 @@ F大调</div>
 ![《调性和声及20世纪音乐概述》 PDF p.317（整页影印）](../assets/books/tonal_20c_overview/p0317.jpg)
 
 <!-- MANUAL-REFS:p0317 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-common-chord-p0317" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-common-chord">中介和弦与转调 · pivot.common-chord</a><br><span class="ref-text">手册提炼：中介和弦转调以两调共有的和弦为连接点；同一音集从旧调功能重释为新调功能，再由新调的属—主或终止式确认。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-common-chord-p0317" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-common-chord">中介和弦与转调 / pivot.common-chord</a><br><span class="ref-text">手册提炼：中介和弦转调以两调共有的和弦为连接点；同一音集从旧调功能重释为新调功能，再由新调的属—主或终止式确认。</span></li></ul></div>
 
 <div class="ocr-text">294<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -1119,7 +1114,7 @@ c: j6<br>
 ![《调性和声及20世纪音乐概述》 PDF p.328（整页影印）](../assets/books/tonal_20c_overview/p0328.jpg)
 
 <!-- MANUAL-REFS:p0328 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-transposition-p0328" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-transposition">模进与五度循环 · sequence.transposition</a><br><span class="ref-text">手册提炼：模进把同一和声单元整体移位，可保持局部连接语法，同时累积离开原调的压力。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-transposition-p0328" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-transposition">模进与五度循环 / sequence.transposition</a><br><span class="ref-text">手册提炼：模进把同一和声单元整体移位，可保持局部连接语法，同时累积离开原调的压力。</span></li></ul></div>
 
 <div class="ocr-text">第四部分半音体系（1）<br>
 305<br>
@@ -1156,7 +1151,7 @@ D: vg<br>
 ![《调性和声及20世纪音乐概述》 PDF p.338（整页影印）](../assets/books/tonal_20c_overview/p0338.jpg)
 
 <!-- MANUAL-REFS:p0338 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-time-structure-p0338" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-time-structure">临时主音化（离调） · tonicization.time-structure</a><br><span class="ref-text">手册提炼：离调与转调的界限主要取决于持续时间、结构位置与终止确认；单靠一个变化和弦不能判定转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-time-structure-p0338" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-time-structure">临时主音化（离调） / tonicization.time-structure</a><br><span class="ref-text">手册提炼：离调与转调的界限主要取决于持续时间、结构位置与终止确认；单靠一个变化和弦不能判定转调。</span></li></ul></div>
 
 <div class="ocr-text">第四部分半音体系（1）<br>
 315<br>
@@ -1185,7 +1180,7 @@ A.分析。<br>
 ![《调性和声及20世纪音乐概述》 PDF p.353（整页影印）](../assets/books/tonal_20c_overview/p0353.jpg)
 
 <!-- MANUAL-REFS:p0353 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-sonata-conflict-p0353" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-sonata-conflict">曲式中的和声策略 · form.sonata-conflict</a><br><span class="ref-text">手册提炼：奏鸣曲呈示部建立主调与副调的主题/调性冲突，展开部扩大不稳定，再现部把副调主题带回主调解决冲突。</span></li><li id="ref-claim-form-development-tonal-plan-p0353" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-development-tonal-plan">曲式中的和声策略 · form.development-tonal-plan</a><br><span class="ref-text">手册提炼：奏鸣曲式展开部的调性布局同时影响主题发展与结构分段；调性变化参与大型结构的成立。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0353-1-p0353" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0353-1">手册正文引用</a><br><span class="ref-text">典型乐段由两个乐句构成“前提—结论”关系：第一句常停在 HC 或 IAC，第二句以 PAC 收束（《概述》PDF p.184）。如果两句终止强度相同，结构上更像重复乐句而非真正的乐段。奏鸣曲式进一步把这种开合扩大为呈示部、展开部、再现部的调性冲突与解决（PDF p.353）。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-sonata-conflict-p0353" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-sonata-conflict">曲式中的和声策略 / form.sonata-conflict</a><br><span class="ref-text">手册提炼：奏鸣曲呈示部建立主调与副调的主题/调性冲突，展开部扩大不稳定，再现部把副调主题带回主调解决冲突。</span></li><li id="ref-claim-form-development-tonal-plan-p0353" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-development-tonal-plan">曲式中的和声策略 / form.development-tonal-plan</a><br><span class="ref-text">手册提炼：奏鸣曲式展开部的调性布局同时影响主题发展与结构分段；调性变化参与大型结构的成立。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0353-1-p0353" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0353-1">手册正文引用</a><br><span class="ref-text">典型乐段由两个乐句构成“前提—结论”关系：第一句常停在 HC 或 IAC，第二句以 PAC 收束（《概述》PDF p.184）。如果两句终止强度相同，结构上更接近重复乐句，尚不构成真正的乐段。奏鸣曲式进一步把这种开合扩大为呈示部、展开部、再现部的调性冲突与解决（PDF p.353）。</span></li></ul></div>
 
 <div class="ocr-text">330<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -1230,7 +1225,7 @@ c.副部主题在呈示部中通过副调的PAC建立副调以形成调性冲突
 ![《调性和声及20世纪音乐概述》 PDF p.374（整页影印）](../assets/books/tonal_20c_overview/p0374.jpg)
 
 <!-- MANUAL-REFS:p0374 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-borrowed-p0374" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-borrowed">同主音调式交替（借用和弦） · modal-interchange.borrowed</a><br><span class="ref-text">手册提炼：同主音交替以主音不变为前提，把另一调式的特性音级与和弦借入当前调式，是变化和弦的重要来源。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0374-1-p0374" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0374-1">手册正文引用</a><br><span class="ref-text">大调借用同主音小调资源，最常见的是含 ♭6 的 iv、♭VI、iiø7、vii°7；♭3 与 ♭7 进一步扩展为 ♭III、♭VII（《概述》PDF p.374–377）。小调借用大调常表现为升高三音、六音、七音，形成“交替小—大调”（桑桐 PDF p.234）。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0374" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-borrowed-p0374" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-borrowed">同主音调式交替（借用和弦） / modal-interchange.borrowed</a><br><span class="ref-text">手册提炼：同主音交替以主音不变为前提，把另一调式的特性音级与和弦借入当前调式，是变化和弦的重要来源。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0374-1-p0374" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0374-1">手册正文引用</a><br><span class="ref-text">大调借用同主音小调资源，最常见的是含 ♭6 的 iv、♭VI、iiø7、vii°7；♭3 与 ♭7 进一步扩展为 ♭III、♭VII（《概述》PDF p.374–377）。小调借用大调常表现为升高三音、六音、七音，形成“交替小—大调”（桑桐 PDF p.234）。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0374" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">第二十一章<br>
 调式交替<br>
@@ -1260,7 +1255,7 @@ c.副部主题在呈示部中通过副调的PAC建立副调以形成调性冲突
 ![《调性和声及20世纪音乐概述》 PDF p.377（整页影印）](../assets/books/tonal_20c_overview/p0377.jpg)
 
 <!-- MANUAL-REFS:p0377 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-flat-degrees-p0377" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-flat-degrees">同主音调式交替（借用和弦） · modal-interchange.flat-degrees</a><br><span class="ref-text">手册提炼：大调借用中最常见的是含 ♭6 的 iv、♭VI、iiø7、vii°7；♭3 与 ♭7 进一步扩展色彩。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-flat-degrees-p0377" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-flat-degrees">同主音调式交替（借用和弦） / modal-interchange.flat-degrees</a><br><span class="ref-text">手册提炼：大调借用中最常见的是含 ♭6 的 iv、♭VI、iiø7、vii°7；♭3 与 ♭7 进一步扩展色彩。</span></li></ul></div>
 
 <div class="ocr-text">354<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -1295,7 +1290,7 @@ vijo6<br>
 ![《调性和声及20世纪音乐概述》 PDF p.389（整页影印）](../assets/books/tonal_20c_overview/p0389.jpg)
 
 <!-- MANUAL-REFS:p0389 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-neapolitan-definition-p0389" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-definition">拿波里和弦（♭II） · neapolitan.definition</a><br><span class="ref-text">手册提炼：拿波里和弦是降低二级音上建立的大三和弦，常以第一转位出现并承担属前功能。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0389-1-p0389" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0389-1">手册正文引用</a><br><span class="ref-text">拿波里是降低二级音上的大三和弦，通常第一转位，承担属前功能（《概述》PDF p.389–390）。操作要点：</span></li><li id="ref-profile-profile-tonal_20c_overview-p0389" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-neapolitan-definition-p0389" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-definition">拿波里和弦（♭II） / neapolitan.definition</a><br><span class="ref-text">手册提炼：拿波里和弦是降低二级音上建立的大三和弦，常以第一转位出现并承担属前功能。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0389-1-p0389" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0389-1">手册正文引用</a><br><span class="ref-text">拿波里是降低二级音上的大三和弦，通常第一转位，承担属前功能（《概述》PDF p.389–390）。操作要点：</span></li><li id="ref-profile-profile-tonal_20c_overview-p0389" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">第二十二章<br>
 那波里和弦<br>
@@ -1326,7 +1321,7 @@ D:<br>
 ![《调性和声及20世纪音乐概述》 PDF p.390（整页影印）](../assets/books/tonal_20c_overview/p0390.jpg)
 
 <!-- MANUAL-REFS:p0390 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-neapolitan-resolution-p0390" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-resolution">拿波里和弦（♭II） · neapolitan.resolution</a><br><span class="ref-text">手册提炼：拿波里的 ♭2 通常下行到导音，再进入属；应避免在它后面接 iv 或 ii。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-neapolitan-resolution-p0390" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-resolution">拿波里和弦（♭II） / neapolitan.resolution</a><br><span class="ref-text">手册提炼：拿波里的 ♭2 通常下行到导音，再进入属；应避免在它后面接 iv 或 ii。</span></li></ul></div>
 
 <div class="ocr-text">第五部分半音体系(2)<br>
 367<br>
@@ -1365,7 +1360,7 @@ Moderato</div>
 ![《调性和声及20世纪音乐概述》 PDF p.402（整页影印）](../assets/books/tonal_20c_overview/p0402.jpg)
 
 <!-- MANUAL-REFS:p0402 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-definition-p0402" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-definition">增六和弦 · augmented-sixth.definition</a><br><span class="ref-text">手册提炼：增六和弦以增六度音程半音向外解决到属音，是强属前和弦，包含意大利、法国、德国三类常见形态。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0402-1-p0402" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0402-1">手册正文引用</a><br><span class="ref-text">这些规则分别见《调性和声及20世纪音乐概述》PDF p.229–230、p.402–403，以及柴可夫斯基 PDF p.46。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0402-2-p0402" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0402-2">手册正文引用</a><br><span class="ref-text">增六和弦是属前和弦，基本音响是 ♭6 与 ♯4 构成增六度，向外半音解决到八度属音（《概述》PDF p.402–403）。三类常见形态：</span></li><li id="ref-profile-profile-tonal_20c_overview-p0402" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-definition-p0402" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-definition">增六和弦 / augmented-sixth.definition</a><br><span class="ref-text">手册提炼：增六和弦以增六度音程半音向外解决到属音，是强属前和弦，包含意大利、法国、德国三类常见形态。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0402-1-p0402" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0402-1">手册正文引用</a><br><span class="ref-text">这些规则分别见《调性和声及20世纪音乐概述》PDF p.229–230、p.402–403，以及柴可夫斯基 PDF p.46。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0402-2-p0402" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0402-2">手册正文引用</a><br><span class="ref-text">增六和弦是属前和弦，基本音响是 ♭6 与 ♯4 构成增六度，向外半音解决到八度属音（《概述》PDF p.402–403）。三类常见形态：</span></li><li id="ref-profile-profile-tonal_20c_overview-p0402" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">第二十三章<br>
 增六和弦（1）<br>
@@ -1394,7 +1389,7 @@ Moderato</div>
 ![《调性和声及20世纪音乐概述》 PDF p.403（整页影印）](../assets/books/tonal_20c_overview/p0403.jpg)
 
 <!-- MANUAL-REFS:p0403 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-resolution-p0403" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-resolution">增六和弦 · augmented-sixth.resolution</a><br><span class="ref-text">手册提炼：增六度的两个外音半音向外扩张到八度属音；上方音偶尔可下行成为 V7 的七音。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-resolution-p0403" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-resolution">增六和弦 / augmented-sixth.resolution</a><br><span class="ref-text">手册提炼：增六度的两个外音半音向外扩张到八度属音；上方音偶尔可下行成为 V7 的七音。</span></li></ul></div>
 
 <div class="ocr-text">380<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -1431,7 +1426,7 @@ I+6<br>
 ![《调性和声及20世纪音乐概述》 PDF p.431（整页影印）](../assets/books/tonal_20c_overview/p0431.jpg)
 
 <!-- MANUAL-REFS:p0431 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-enharmonic-same-sound-p0431" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-same-sound">等音转调 · enharmonic.same-sound</a><br><span class="ref-text">手册提炼：同一音响可用不同方式记谱；当同一和弦被等音重释为新调中的属、导或增六功能时，记谱改变对应功能归属。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-enharmonic-same-sound-p0431" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-same-sound">等音转调 / enharmonic.same-sound</a><br><span class="ref-text">手册提炼：同一音响可用不同方式记谱；当同一和弦被等音重释为新调中的属、导或增六功能时，记谱改变对应功能归属。</span></li></ul></div>
 
 <div class="ocr-text">408<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -1484,7 +1479,7 @@ ffz<br>
 ![《调性和声及20世纪音乐概述》 PDF p.433（整页影印）](../assets/books/tonal_20c_overview/p0433.jpg)
 
 <!-- MANUAL-REFS:p0433 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-enharmonic-modulation-definition-p0433" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-modulation-definition">等音转调 · enharmonic-modulation.definition</a><br><span class="ref-text">手册提炼：等和弦转调把两调共同的大小七或减七和弦作等音功能重释，再按新调倾向解决。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0433-1-p0433" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0433-1">手册正文引用</a><br><span class="ref-text">减七和弦可等音重写为四个不同根音的减七，分别解决到四个方向；同一减七音响因此可通向 24 个调（柴可夫斯基 PDF p.109；桑桐 PDF p.354）。大小七和弦可等音为德国增六或另一调属七，形成两个主要解决方向（《概述》PDF p.433–434）。等音转调的关键不只是“音响相同”，而是：</span></li><li id="ref-profile-profile-tonal_20c_overview-p0433" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-enharmonic-modulation-definition-p0433" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-modulation-definition">等音转调 / enharmonic-modulation.definition</a><br><span class="ref-text">手册提炼：等和弦转调把两调共同的大小七或减七和弦作等音功能重释，再按新调倾向解决。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0433-1-p0433" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0433-1">手册正文引用</a><br><span class="ref-text">减七和弦可等音重写为四个不同根音的减七，分别解决到四个方向；同一减七音响因此可通向 24 个调（柴可夫斯基 PDF p.109；桑桐 PDF p.354）。大小七和弦可等音为德国增六或另一调属七，形成两个主要解决方向（《概述》PDF p.433–434）。等音转调要同时满足音响等值与功能重解释：</span></li><li id="ref-profile-profile-tonal_20c_overview-p0433" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">410<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -1526,7 +1521,7 @@ Ger*，因此意味着转调是在这里发生的。务必记住，共同和弦�
 ![《调性和声及20世纪音乐概述》 PDF p.434（整页影印）](../assets/books/tonal_20c_overview/p0434.jpg)
 
 <!-- MANUAL-REFS:p0434 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-enharmonic-modulation-four-directions-p0434" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-modulation-four-directions">等音转调 · enharmonic-modulation.four-directions</a><br><span class="ref-text">手册提炼：减七和弦可向四个方向解决；大小七和弦因等音关系有两个解决方向，但实际路线受记谱与声部进行约束。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-enharmonic-modulation-four-directions-p0434" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-modulation-four-directions">等音转调 / enharmonic-modulation.four-directions</a><br><span class="ref-text">手册提炼：减七和弦可向四个方向解决；大小七和弦因等音关系有两个解决方向，但实际路线受记谱与声部进行约束。</span></li></ul></div>
 
 <div class="ocr-text">第五部分半音体系（2）<br>
 411<br>
@@ -1575,7 +1570,7 @@ viio4</div>
 ![《调性和声及20世纪音乐概述》 PDF p.451（整页影印）](../assets/books/tonal_20c_overview/p0451.jpg)
 
 <!-- MANUAL-REFS:p0451 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-seventh-ninth-composite-p0451" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-ninth-composite">七和弦、九和弦与不协和等级 · seventh.ninth-composite</a><br><span class="ref-text">手册提炼：属九和弦在属功能上叠入下属功能因素，形成复合功能；九音通常不可省略并下行解决。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-seventh-ninth-composite-p0451" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-ninth-composite">七和弦、九和弦与不协和等级 / seventh.ninth-composite</a><br><span class="ref-text">手册提炼：属九和弦在属功能上叠入下属功能因素，形成复合功能；九音通常不可省略并下行解决。</span></li></ul></div>
 
 <div class="ocr-text">428<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -1605,7 +1600,7 @@ Langsam<br>
 ![《调性和声及20世纪音乐概述》 PDF p.461（整页影印）](../assets/books/tonal_20c_overview/p0461.jpg)
 
 <!-- MANUAL-REFS:p0461 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-chromatic-mediants-p0461" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-chromatic-mediants">色彩和声与调式色彩 · color-harmony.chromatic-mediants</a><br><span class="ref-text">手册提炼：色彩性和弦连续常通过变化中音关系连接非本调和弦，以意外根音进行制造色彩而不必立即转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-chromatic-mediants-p0461" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-chromatic-mediants">色彩和声与调式色彩 / color-harmony.chromatic-mediants</a><br><span class="ref-text">手册提炼：色彩性和弦连续常通过变化中音关系连接非本调和弦，以意外根音进行制造色彩而不必立即转调。</span></li></ul></div>
 
 <div class="ocr-text">调性和声及20世纪音乐概述（第六版）<br>
 438<br>
@@ -1655,7 +1650,7 @@ A和E到F的进行。或者我们也可以看例26-30第3一4小节的一个更�
 ![《调性和声及20世纪音乐概述》 PDF p.469（整页影印）](../assets/books/tonal_20c_overview/p0469.jpg)
 
 <!-- MANUAL-REFS:p0469 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-late-tonal-p0469" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-late-tonal">色彩和声与调式色彩 · color-harmony.late-tonal</a><br><span class="ref-text">手册提炼：晚期调性和声通过六度替代属和弦、变化中音、功能九和弦、三度扩张与色彩性连续不断削弱传统功能边界。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-color-harmony-late-tonal-p0469" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-color-harmony-late-tonal">色彩和声与调式色彩 / color-harmony.late-tonal</a><br><span class="ref-text">手册提炼：晚期调性和声通过六度替代属和弦、变化中音、功能九和弦、三度扩张与色彩性连续不断削弱传统功能边界。</span></li></ul></div>
 
 <div class="ocr-text">第二十七章<br>
 19世纪晚期的调性和声<br>
@@ -1689,7 +1684,7 @@ A和E到F的进行。或者我们也可以看例26-30第3一4小节的一个更�
 ![《调性和声及20世纪音乐概述》 PDF p.496（整页影印）](../assets/books/tonal_20c_overview/p0496.jpg)
 
 <!-- MANUAL-REFS:p0496 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-natural-modes-p0496" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-natural-modes">调式、音阶与音级 · scale.natural-modes</a><br><span class="ref-text">手册提炼：自然七调式可由同一音列移位并更换中心音得到；中心音与调式名称共同决定音阶身份。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0496-1-p0496" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0496-1">手册正文引用</a><br><span class="ref-text">调式身份由 中心音 + 音程结构 共同确定。把 C 大调音阶的每个音轮流当中心，就得到七种自然调式；移调到 12 个主音可获得全部调式音阶（《概述》PDF p.496）。调式色彩可按主音上方大音程、增音程数量排列为“明亮度”序列（PDF p.497），但实际听感还受旋律、配器、持续音与和声节奏影响。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0496-2-p0496" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0496-2">手册正文引用</a><br><span class="ref-text">十九世纪晚期对半音化的反拨之一是重新发现自然调式。自然调式既可以借用大调调号，也可以用临时记号；每个调式的半音位置不同，因此“同一主音上的不同调式”会产生不同色彩（《概述》PDF p.496–499）。印象主义、民谣、摇滚与电影配乐都大量使用这种“同主音调式交换”。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0496" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-natural-modes-p0496" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-natural-modes">调式、音阶与音级 / scale.natural-modes</a><br><span class="ref-text">手册提炼：自然七调式可由同一音列移位并更换中心音得到；中心音与调式名称共同决定音阶身份。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0496-1-p0496" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0496-1">手册正文引用</a><br><span class="ref-text">调式身份由 中心音 + 音程结构 共同确定。把 C 大调音阶的每个音轮流当中心，就得到七种自然调式；移调到 12 个主音可获得全部调式音阶（《概述》PDF p.496）。调式色彩可按主音上方大音程、增音程数量排列为“明亮度”序列（PDF p.497），但实际听感还受旋律、配器、持续音与和声节奏影响。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0496-2-p0496" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0496-2">手册正文引用</a><br><span class="ref-text">十九世纪晚期对半音化的反拨之一是重新发现自然调式。自然调式既可以借用大调调号，也可以用临时记号；每个调式的半音位置不同，因此“同一主音上的不同调式”会产生不同色彩（《概述》PDF p.496–499）。印象主义、民谣、摇滚与电影配乐都大量使用这种“同主音调式交换”。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0496" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">第六部分20世纪音乐概述<br>
 473<br>
@@ -1728,7 +1723,7 @@ A和E到F的进行。或者我们也可以看例26-30第3一4小节的一个更�
 ![《调性和声及20世纪音乐概述》 PDF p.497（整页影印）](../assets/books/tonal_20c_overview/p0497.jpg)
 
 <!-- MANUAL-REFS:p0497 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-brightness-order-p0497" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-brightness-order">调式、音阶与音级 · scale.brightness-order</a><br><span class="ref-text">手册提炼：调式色彩可按主音上方大音程、增音程的数量排序，形成从利底亚到洛克里亚的明亮度序列。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0497-1-p0497" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0497-1">手册正文引用</a><br><span class="ref-text">调式身份由 中心音 + 音程结构 共同确定。把 C 大调音阶的每个音轮流当中心，就得到七种自然调式；移调到 12 个主音可获得全部调式音阶（《概述》PDF p.496）。调式色彩可按主音上方大音程、增音程数量排列为“明亮度”序列（PDF p.497），但实际听感还受旋律、配器、持续音与和声节奏影响。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-brightness-order-p0497" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-brightness-order">调式、音阶与音级 / scale.brightness-order</a><br><span class="ref-text">手册提炼：调式色彩可按主音上方大音程、增音程的数量排序，形成从利底亚到洛克里亚的明亮度序列。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0497-1-p0497" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0497-1">手册正文引用</a><br><span class="ref-text">调式身份由 中心音 + 音程结构 共同确定。把 C 大调音阶的每个音轮流当中心，就得到七种自然调式；移调到 12 个主音可获得全部调式音阶（《概述》PDF p.496）。调式色彩可按主音上方大音程、增音程数量排列为“明亮度”序列（PDF p.497），但实际听感还受旋律、配器、持续音与和声节奏影响。</span></li></ul></div>
 
 <div class="ocr-text">调性和声及20世纪音乐概述（第六版）<br>
 调式在全音和半音的安排上也都有各自的特点。在例28-2中，半音的位置都被<br>
@@ -1765,7 +1760,7 @@ A-弗里吉亚（自然小调2）<br>
 ![《调性和声及20世纪音乐概述》 PDF p.500（整页影印）](../assets/books/tonal_20c_overview/p0500.jpg)
 
 <!-- MANUAL-REFS:p0500 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-twentieth-century-materials-p0500" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-twentieth-century-materials">调式、音阶与音级 · scale.twentieth-century-materials</a><br><span class="ref-text">手册提炼：二十世纪音阶材料扩展到多种人工音阶、五声/六声、全音与半音音阶；七种自然调式仍可使用，但中心与用法不再受共同实践语法约束。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-twentieth-century-materials-p0500" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-twentieth-century-materials">调式、音阶与音级 / scale.twentieth-century-materials</a><br><span class="ref-text">手册提炼：二十世纪音阶材料扩展到多种人工音阶、五声/六声、全音与半音音阶；七种自然调式仍可使用，但中心与用法不再受共同实践语法约束。</span></li></ul></div>
 
 <div class="ocr-text">第六部分20世纪音乐概述<br>
 477<br>
@@ -1798,7 +1793,7 @@ pil</div>
 ![《调性和声及20世纪音乐概述》 PDF p.501（整页影印）](../assets/books/tonal_20c_overview/p0501.jpg)
 
 <!-- MANUAL-REFS:p0501 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-symmetry-whole-tone-p0501" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-symmetry-whole-tone">对称音阶与有限移位 · symmetry.whole-tone</a><br><span class="ref-text">手册提炼：全音阶把八度等分为六个全音，只有两种不同组成音的移位，缺乏导音与纯五度，因而削弱功能调性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-symmetry-whole-tone-p0501" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-symmetry-whole-tone">对称音阶与有限移位 / symmetry.whole-tone</a><br><span class="ref-text">手册提炼：全音阶把八度等分为六个全音，只有两种不同组成音的移位，缺乏导音与纯五度，因而削弱功能调性。</span></li></ul></div>
 
 <div class="ocr-text">478<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -1835,7 +1830,7 @@ Adim、Am和A。这种音阶经常被俄罗斯“五人团”的作曲家（曾�
 ![《调性和声及20世纪音乐概述》 PDF p.508（整页影印）](../assets/books/tonal_20c_overview/p0508.jpg)
 
 <!-- MANUAL-REFS:p0508 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-compound-chord-precursor-p0508" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-compound-chord-precursor">无调性与自由音高组织 · atonal.compound-chord-precursor</a><br><span class="ref-text">手册提炼：复合和弦把不同根音/结构的和弦同时叠合，可产生复合调性与高密度音响；贝多芬的复调化写法已显示其先声。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0508-1-p0508" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0508-1">手册正文引用</a><br><span class="ref-text">复合和弦：两个或更多和弦单元同时发声，根音可呈半音、三全音或三度关系（《概述》PDF p.508–509）。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0508" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-compound-chord-precursor-p0508" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-compound-chord-precursor">无调性与自由音高组织 / atonal.compound-chord-precursor</a><br><span class="ref-text">手册提炼：复合和弦把不同根音/结构的和弦同时叠合，可产生复合调性与高密度音响；贝多芬的复调化写法已显示其先声。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0508-1-p0508" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0508-1">手册正文引用</a><br><span class="ref-text">复合和弦：两个或更多和弦单元同时发声，根音可呈半音、三全音或三度关系（《概述》PDF p.508–509）。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0508" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">第六部分20世纪音乐概述<br>
 485<br>
@@ -2016,7 +2011,7 @@ Basso8va<br>
 ![《调性和声及20世纪音乐概述》 PDF p.536（整页影印）](../assets/books/tonal_20c_overview/p0536.jpg)
 
 <!-- MANUAL-REFS:p0536 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-definition-p0536" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-definition">无调性与自由音高组织 · atonal.definition</a><br><span class="ref-text">手册提炼：无调性避免形成任何调中心；音高、音程、和弦与节奏关系仍需组织，只是功能进行不再承担调性结构。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0536-1-p0536" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0536-1">手册正文引用</a><br><span class="ref-text">无调性避免形成可辨认的调中心。桑桐 PDF p.563 列出其主要特征：无主和弦、半音阶自由运用、纵向不协和、避免功能进行、织体多层次等。《概述》PDF p.536 把无调性定义为“避免形成任何调中心或中心的作曲方法”。分析时应关注：</span></li><li id="ref-profile-profile-tonal_20c_overview-p0536" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-definition-p0536" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-definition">无调性与自由音高组织 / atonal.definition</a><br><span class="ref-text">手册提炼：无调性避免形成任何调中心；音高、音程、和弦与节奏关系仍需组织，只是功能进行不再承担调性结构。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0536-1-p0536" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0536-1">手册正文引用</a><br><span class="ref-text">无调性避免形成可辨认的调中心。桑桐 PDF p.563 列出其主要特征：无主和弦、半音阶自由运用、纵向不协和、避免功能进行、织体多层次等。《概述》PDF p.536 把无调性定义为“避免形成任何调中心或中心的作曲方法”。分析时应关注：</span></li><li id="ref-profile-profile-tonal_20c_overview-p0536" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">第二十九章<br>
 后调性理论<br>
@@ -2044,7 +2039,7 @@ Basso8va<br>
 ![《调性和声及20世纪音乐概述》 PDF p.539（整页影印）](../assets/books/tonal_20c_overview/p0539.jpg)
 
 <!-- MANUAL-REFS:p0539 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-set-theory-normal-form-p0539" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-set-theory-normal-form">音级集合与集合类 · set-theory.normal-form</a><br><span class="ref-text">手册提炼：音级集合的标准型是集合在一个八度内最紧凑的升序排列，是计算基本形与集合类的起点。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0539-1-p0539" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0539-1">手册正文引用</a><br><span class="ref-text">《概述》PDF p.539–542 对标准型与模 12 运算给出直接说明。程序的集合实验室会自动计算标准型、基本形、音程向量、补集、包含音阶与当前调性和弦；输入 C E G B♭ 时显示为 C · E · G · B♭，说明集合运算仍保留用户输入中的降号拼写。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-set-theory-normal-form-p0539" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-set-theory-normal-form">音级集合与集合类 / set-theory.normal-form</a><br><span class="ref-text">手册提炼：音级集合的标准型是集合在一个八度内最紧凑的升序排列，是计算基本形与集合类的起点。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0539-1-p0539" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0539-1">手册正文引用</a><br><span class="ref-text">《概述》PDF p.539–542 对标准型与模 12 运算给出直接说明。程序的集合实验室会自动计算标准型、基本形、音程向量、补集、包含音阶与当前调性和弦；输入 C E G B♭ 时显示为 C / E / G / B♭，说明集合运算仍保留用户输入中的降号拼写。</span></li></ul></div>
 
 <div class="ocr-text">516<br>
 调性和声及20世纪音乐概述（第六版）<br>
@@ -2084,7 +2079,7 @@ B]、[G，G#，C]、[G，A，C]等等。<br>
 ![《调性和声及20世纪音乐概述》 PDF p.542（整页影印）](../assets/books/tonal_20c_overview/p0542.jpg)
 
 <!-- MANUAL-REFS:p0542 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-set-theory-mod-12-p0542" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-set-theory-mod-12">音级集合与集合类 · set-theory.mod-12</a><br><span class="ref-text">手册提炼：后调性音高运算以 12 为模；移位、倒影、补集与音程向量都建立在这一等价关系上。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-set-theory-mod-12-p0542" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-set-theory-mod-12">音级集合与集合类 / set-theory.mod-12</a><br><span class="ref-text">手册提炼：后调性音高运算以 12 为模；移位、倒影、补集与音程向量都建立在这一等价关系上。</span></li></ul></div>
 
 <div class="ocr-text">第六部分20世纪音乐概述<br>
 519<br>
@@ -2118,7 +2113,7 @@ B]、[G，G#，C]、[G，A，C]等等。<br>
 ![《调性和声及20世纪音乐概述》 PDF p.550（整页影印）](../assets/books/tonal_20c_overview/p0550.jpg)
 
 <!-- MANUAL-REFS:p0550 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-serialism-row-p0550" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-row">十二音序列与序列和声 · serialism.row</a><br><span class="ref-text">手册提炼：十二音技法以预先设计的十二音级排序为全曲音高材料，并通过移位、逆行、倒影、逆行倒影组织 48 种形式。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0550-1-p0550" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0550-1">手册正文引用</a><br><span class="ref-text">十二音技法把 12 个音级排成序列，通过原型 P、逆行 R、倒影 I、逆行倒影 RI 及其 12 个移位组织全曲，共 48 种形式（《概述》PDF p.550）。12×12 矩阵把 48 种形式集中呈现：横向为 P/R，纵向为 I/RI（PDF p.552）。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0550" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-serialism-row-p0550" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-row">十二音序列与序列和声 / serialism.row</a><br><span class="ref-text">手册提炼：十二音技法以预先设计的十二音级排序为全曲音高材料，并通过移位、逆行、倒影、逆行倒影组织 48 种形式。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0550-1-p0550" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0550-1">手册正文引用</a><br><span class="ref-text">十二音技法把 12 个音级排成序列，通过原型 P、逆行 R、倒影 I、逆行倒影 RI 及其 12 个移位组织全曲，共 48 种形式（《概述》PDF p.550）。12×12 矩阵把 48 种形式集中呈现：横向为 P/R，纵向为 I/RI（PDF p.552）。</span></li><li id="ref-profile-profile-tonal_20c_overview-p0550" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 调性和声概述</a><br><span class="ref-text">手册将本页列为《调性和声概述》代表页；该书定位：从四部和声基础到 20 世纪后调性技法的完整课程，是本项目最系统的结构参照。</span></li></ul></div>
 
 <div class="ocr-text">527<br>
 第六部分20世纪音乐概述<br>
@@ -2163,7 +2158,7 @@ Rx（R到R）来表示逆行结构，用Ix（I到I）来表示倒影结构，用
 ![《调性和声及20世纪音乐概述》 PDF p.552（整页影印）](../assets/books/tonal_20c_overview/p0552.jpg)
 
 <!-- MANUAL-REFS:p0552 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-serialism-matrix-p0552" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-matrix">十二音序列与序列和声 · serialism.matrix</a><br><span class="ref-text">手册提炼：12×12 矩阵把 48 种序列形式集中呈现，横向为原型/逆行，纵向为倒影/逆行倒影。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0552-1-p0552" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0552-1">手册正文引用</a><br><span class="ref-text">十二音技法把 12 个音级排成序列，通过原型 P、逆行 R、倒影 I、逆行倒影 RI 及其 12 个移位组织全曲，共 48 种形式（《概述》PDF p.550）。12×12 矩阵把 48 种形式集中呈现：横向为 P/R，纵向为 I/RI（PDF p.552）。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-serialism-matrix-p0552" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-matrix">十二音序列与序列和声 / serialism.matrix</a><br><span class="ref-text">手册提炼：12×12 矩阵把 48 种序列形式集中呈现，横向为原型/逆行，纵向为倒影/逆行倒影。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0552-1-p0552" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0552-1">手册正文引用</a><br><span class="ref-text">十二音技法把 12 个音级排成序列，通过原型 P、逆行 R、倒影 I、逆行倒影 RI 及其 12 个移位组织全曲，共 48 种形式（《概述》PDF p.550）。12×12 矩阵把 48 种形式集中呈现：横向为 P/R，纵向为 I/RI（PDF p.552）。</span></li></ul></div>
 
 <div class="ocr-text">第六部分20世纪音乐概述<br>
 529<br>
@@ -2247,7 +2242,7 @@ pp</div>
 ![《调性和声及20世纪音乐概述》 PDF p.566（整页影印）](../assets/books/tonal_20c_overview/p0566.jpg)
 
 <!-- MANUAL-REFS:p0566 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-serialism-pitch-order-first-p0566" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-pitch-order-first">十二音序列与序列和声 · serialism.pitch-order-first</a><br><span class="ref-text">手册提炼：早期十二音序列主要组织音高次序，节奏、音色与和声仍保留作曲家的自由；整体序列则把序列原则扩展到更多参数。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-serialism-pitch-order-first-p0566" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-pitch-order-first">十二音序列与序列和声 / serialism.pitch-order-first</a><br><span class="ref-text">手册提炼：早期十二音序列主要组织音高次序，节奏、音色与和声仍保留作曲家的自由；整体序列则把序列原则扩展到更多参数。</span></li></ul></div>
 
 <div class="ocr-text">第六部分20世纪音乐概述<br>
 543<br>
@@ -2280,7 +2275,7 @@ A.<br>
 ![《调性和声及20世纪音乐概述》 PDF p.600（整页影印）](../assets/books/tonal_20c_overview/p0600.jpg)
 
 <!-- MANUAL-REFS:p0600 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-multiple-solutions-p0600" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-multiple-solutions">声部进行与不协和解决 · voice-leading.multiple-solutions</a><br><span class="ref-text">手册提炼：同一旋律与低音可有多条合格的四部写法；语法约束限定可行域，并不产生唯一正确答案。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0600-1-p0600" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0600-1">手册正文引用</a><br><span class="ref-text">同一旋律与低音通常存在多条合格四部写法；语法约束限定可行域，而不是产生唯一答案（桑桐《和声学专题六讲》PDF p.123、斯波索宾上册答案 PDF p.2、《概述》PDF p.600）。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-multiple-solutions-p0600" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-multiple-solutions">声部进行与不协和解决 / voice-leading.multiple-solutions</a><br><span class="ref-text">手册提炼：同一旋律与低音可有多条合格的四部写法；语法约束限定可行域，并不产生唯一正确答案。</span></li><li id="ref-prose-cite-tonal_20c_overview-p0600-1-p0600" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tonal_20c_overview-p0600-1">手册正文引用</a><br><span class="ref-text">同一旋律与低音通常存在多条合格四部写法；语法约束限定可行域；同一输入通常有多条合格写法（桑桐《和声学专题六讲》PDF p.123、斯波索宾上册答案 PDF p.2、《概述》PDF p.600）。</span></li></ul></div>
 
 <div class="ocr-text">附录D<br>
 自测答案<br>

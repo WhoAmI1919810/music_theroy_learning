@@ -45,7 +45,7 @@
   if (!document.querySelector('link[rel~="icon"]')) {
     var icon = document.createElement("link");
     icon.rel = "icon";
-    icon.href = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23efb45b'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-size='20' font-family='serif' fill='%2317120b'%3EM%3C/text%3E%3C/svg%3E";
+    icon.href = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23ffc53d'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-size='20' font-family='serif' fill='%2321201c'%3EM%3C/text%3E%3C/svg%3E";
     document.head.appendChild(icon);
   }
   var groups = [
@@ -98,19 +98,20 @@
   var css = [
     ":root{--music-site-nav-height:46px}",
     "html{scroll-padding-top:calc(var(--music-site-nav-height) + 10px)}:target{scroll-margin-top:calc(var(--music-site-nav-height) + 10px)}",
-    ".site-nav{position:sticky;top:0;z-index:120;background:var(--theme-nav-bg,rgba(11,17,24,.96));border-bottom:1px solid var(--theme-nav-border,rgba(180,200,224,.22));box-shadow:var(--theme-nav-shadow,0 8px 24px rgba(0,0,0,.28));color:var(--theme-nav-text,#edf3fa);font:12px/1.4 'Segoe UI','Microsoft YaHei',sans-serif;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}",
-    ".site-nav-inner{width:min(calc(100% - 24px),1180px);margin:0 auto;display:flex;align-items:center;gap:7px;min-height:var(--music-site-nav-height)}",
-    ".site-nav button,.site-nav summary{appearance:none;border:1px solid var(--theme-nav-border,rgba(180,200,224,.22));border-radius:8px;background:color-mix(in srgb,var(--theme-nav-panel,#101a26) 82%,transparent);color:var(--theme-nav-muted,#c8d4e1);font:inherit;padding:7px 10px;cursor:pointer}",
-    ".site-nav button:hover,.site-nav summary:hover,.site-nav a:hover{color:var(--theme-nav-text,#fff);border-color:color-mix(in srgb,var(--theme-gold,#eeb15b) 62%,var(--theme-nav-border,rgba(180,200,224,.22)));background:var(--theme-nav-hover,rgba(255,255,255,.04))}",
-    ".site-nav .site-back{white-space:nowrap}",
-    ".site-home{display:inline-flex;align-items:center;padding:7px 4px;color:var(--theme-gold,#eeb15b);text-decoration:none;white-space:nowrap}",
-    ".site-jump{position:relative}",
-    ".site-jump summary{list-style:none;white-space:nowrap}.site-jump summary::-webkit-details-marker{display:none}.site-jump summary:after{content:' ▾';color:var(--theme-gold,#eeb15b)}",
-    ".site-jump-panel{position:fixed;top:calc(var(--music-site-nav-height) + 8px);left:12px;right:12px;z-index:130;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;width:min(880px,calc(100vw - 24px));margin:0 auto;padding:15px;border:1px solid var(--theme-nav-border,rgba(180,200,224,.28));border-radius:12px;background:var(--theme-nav-panel,#101a26);box-shadow:var(--theme-nav-shadow,0 22px 55px rgba(0,0,0,.5))}",
-    ".site-jump-group b{display:block;margin:0 0 7px;color:var(--theme-gold,#eeb15b);font-size:10px;letter-spacing:.08em}.site-jump-group a{display:block;padding:6px 7px;border-radius:6px;color:var(--theme-nav-muted,#c8d4e1);text-decoration:none}.site-jump-group a[aria-current='page']{background:var(--theme-nav-active,rgba(238,177,91,.16));color:var(--theme-nav-text,#fff)}",
-    ".site-context{margin-left:auto;color:var(--theme-nav-muted,#8494a9);font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
-    ".site-theme-toggle{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.site-theme-icon{color:var(--theme-gold,#eeb15b);font-size:14px;line-height:1}.site-theme-label{line-height:1}.site-theme-toggle[aria-pressed='true']{border-color:color-mix(in srgb,var(--theme-teal,#69d7c1) 46%,var(--theme-nav-border,rgba(180,200,224,.22)));background:color-mix(in srgb,var(--theme-teal,#69d7c1) 10%,var(--theme-nav-panel,#101a26))}",
-    "@media(max-width:620px){:root{--music-site-nav-height:44px}.site-nav-inner{width:calc(100% - 16px);gap:4px}.site-nav button,.site-nav summary{padding:6px 8px;font-size:11px}.site-home{font-size:11px;padding:6px 2px}.site-context{display:none}.site-theme-toggle{margin-left:auto;padding:6px 7px!important}.site-theme-icon{font-size:13px}.site-jump-panel{left:8px;right:8px;width:auto;grid-template-columns:1fr 1fr;max-height:calc(100vh - var(--music-site-nav-height) - 16px);max-height:calc(100dvh - var(--music-site-nav-height) - 16px);overflow:auto}}",
+    ".site-nav{position:sticky;top:0;z-index:120;background:var(--theme-nav-bg);border-bottom:.5px solid var(--theme-nav-border);box-shadow:none;color:var(--theme-nav-text);font:12px/1.4 var(--font-ui);-webkit-backdrop-filter:none;backdrop-filter:none}",
+    ".site-nav-inner{width:min(calc(100% - 40px),var(--theme-page-max,1180px));margin:0 auto;display:flex;align-items:center;gap:2px;min-width:0;min-height:var(--music-site-nav-height)}",
+    ".site-nav button,.site-nav summary{appearance:none;flex:0 0 auto;border:.5px solid transparent;border-radius:4px;background:transparent;color:var(--theme-nav-muted);font:inherit;padding:6px 9px;cursor:pointer}",
+    ".site-nav button:hover,.site-nav summary:hover,.site-nav a:hover{background:var(--theme-nav-hover);color:var(--theme-nav-text);border-color:transparent}",
+    ".site-nav .site-back{white-space:nowrap;margin-left:-9px}",
+    ".site-home{display:inline-flex;align-items:center;padding:6px 8px;border-radius:4px;color:var(--theme-nav-text);text-decoration:none;white-space:nowrap}",
+    ".site-jump{position:relative;flex:0 0 auto}",
+    ".site-jump summary{list-style:none;white-space:nowrap}.site-jump summary::-webkit-details-marker{display:none}.site-jump summary:after{content:' ▾';color:var(--theme-gold)}",
+    ".site-jump-panel{position:fixed;top:calc(var(--music-site-nav-height) + 6px);left:max(20px,calc((100vw - 920px)/2));z-index:130;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:18px;width:min(920px,calc(100vw - 40px));padding:16px;border:.5px solid var(--theme-nav-border);border-radius:0;background:var(--theme-nav-panel);box-shadow:none}",
+    ".site-jump-group b{display:block;margin:0 0 6px;color:var(--theme-gold);font-size:12px;font-weight:700;letter-spacing:0}.site-jump-group a{display:block;padding:5px 6px;border-radius:2px;color:var(--theme-nav-muted);font-size:12px;text-decoration:none}.site-jump-group a[aria-current='page']{background:var(--theme-nav-active);color:var(--theme-nav-text)}",
+    ".site-context{margin-left:auto;min-width:0;color:var(--theme-nav-muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}",
+    ".site-theme-toggle{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}.site-theme-icon{color:var(--theme-gold);font-size:12px;line-height:1}.site-theme-label{line-height:1}.site-theme-toggle[aria-pressed='true']{border-color:var(--theme-line-strong);background:var(--theme-surface-2)}",
+    "@media(max-width:620px){.site-nav-inner{width:calc(100% - 20px);gap:1px}.site-context{display:none}.site-theme-toggle{margin-left:auto}.site-jump-panel{left:10px;width:calc(100vw - 20px);grid-template-columns:1fr 1fr;gap:12px;max-height:calc(100dvh - var(--music-site-nav-height) - 16px);overflow:auto}}",
+    "@media(max-width:460px){.site-theme-label{display:none}.site-nav button,.site-nav summary,.site-home{padding-inline:7px}}",
     "@media(max-width:380px){.site-home{display:none}.site-jump-panel{grid-template-columns:1fr}}",
     "@media print{.site-nav{display:none!important}}"
   ].join("");
@@ -154,7 +155,8 @@
   var back = document.createElement("button");
   back.type = "button";
   back.className = "site-back";
-  back.textContent = "← 返回上一页";
+  back.textContent = "← 返回";
+  back.title = "返回上一页";
   back.addEventListener("click", function () {
     var referrer = document.referrer;
     var sameOrigin = false;
@@ -220,7 +222,7 @@
     themeButton.setAttribute("aria-label", nextTitle);
     themeButton.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", theme === "dark" ? "#0b1119" : "#f5efe4");
+    if (meta) meta.setAttribute("content", theme === "dark" ? "#111110" : "#f9f9f8");
     if (persist) {
       try { window.localStorage.setItem(THEME_KEY, theme); } catch (error) {}
     }

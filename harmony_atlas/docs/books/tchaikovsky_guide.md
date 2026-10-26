@@ -1,15 +1,10 @@
 # 柴可夫斯基《和声学指南》
 
 > **PDF 文件**：`柴可夫斯基《和声学指南》.pdf`  
-> **物理页数**：202（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.956  
-> **字符数**：53243
+> **总页数**：202  
+> **引用页**：26
 
-本文件收录**理论手册实际引用的 26 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.8](#p0008) · [p.12](#p0012) · [p.14](#p0014) · [p.15](#p0015) · [p.21](#p0021) · [p.25](#p0025) · [p.26](#p0026) · [p.36](#p0036) · [p.46](#p0046) · [p.47](#p0047) · [p.48](#p0048) · [p.68](#p0068) · [p.81](#p0081) · [p.93](#p0093) · [p.94](#p0094) · [p.98](#p0098) · [p.100](#p0100) · [p.102](#p0102) · [p.109](#p0109) · [p.113](#p0113) · [p.120](#p0120) · [p.154](#p0154) · [p.157](#p0157) · [p.183](#p0183) · [p.196](#p0196) · [p.197](#p0197)
+**快速跳页**：[p.8](#p0008) [p.12](#p0012) [p.14](#p0014) [p.15](#p0015) [p.21](#p0021) [p.25](#p0025) [p.26](#p0026) [p.36](#p0036) [p.46](#p0046) [p.47](#p0047) [p.48](#p0048) [p.68](#p0068) [p.81](#p0081) [p.93](#p0093) [p.94](#p0094) [p.98](#p0098) [p.100](#p0100) [p.102](#p0102) [p.109](#p0109) [p.113](#p0113) [p.120](#p0120) [p.154](#p0154) [p.157](#p0157) [p.183](#p0183) [p.196](#p0196) [p.197](#p0197)
 
 ---
 
@@ -20,7 +15,7 @@
 ![柴可夫斯基《和声学指南》 PDF p.8（整页影印）](../assets/books/tchaikovsky_guide/p0008.jpg)
 
 <!-- MANUAL-REFS:p0008 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-interval-inversion-p0008" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-interval-inversion">音程、音高集合与音名拼写 · interval.inversion</a><br><span class="ref-text">手册提炼：音程转位会改变度数，但保持两音的等音音高关系，是拼写、和弦转位与集合运算的共同前提。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0008-1-p0008" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0008-1">手册正文引用</a><br><span class="ref-text">因此程序同时保存 pitch class 与 拼写音名。同一个音响可以有多个分析，但具体作品中的记谱与声部进行通常只支持其中一个。音程转位的定义见柴可夫斯基《和声学指南》PDF p.8。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0008" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-interval-inversion-p0008" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-interval-inversion">音程、音高集合与音名拼写 / interval.inversion</a><br><span class="ref-text">手册提炼：音程转位会改变度数，但保持两音的等音音高关系，是拼写、和弦转位与集合运算的共同前提。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0008-1-p0008" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0008-1">手册正文引用</a><br><span class="ref-text">因此程序同时保存 pitch class 与 拼写音名。同一个音响可以有多个分析，但具体作品中的记谱与声部进行通常只支持其中一个。音程转位的定义见柴可夫斯基《和声学指南》PDF p.8。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0008" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
 
 <div class="ocr-text">前言音程<br>
 六度<br>
@@ -65,7 +60,7 @@ IⅢ</div>
 ![柴可夫斯基《和声学指南》 PDF p.12（整页影印）](../assets/books/tchaikovsky_guide/p0012.jpg)
 
 <!-- MANUAL-REFS:p0012 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-dissonance-preparation-p0012" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-dissonance-preparation">声部进行与不协和解决 · voice-leading.dissonance-preparation</a><br><span class="ref-text">手册提炼：不协和音应在前一和弦中作为协和音出现，并在同一人声部进入下一和弦的不协和位置，随后按倾向解决；这使不协和成为可追踪的声部事件。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-dissonance-preparation-p0012" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-dissonance-preparation">声部进行与不协和解决 / voice-leading.dissonance-preparation</a><br><span class="ref-text">手册提炼：不协和音应在前一和弦中作为协和音出现，并在同一人声部进入下一和弦的不协和位置，随后按倾向解决；这使不协和成为可追踪的声部事件。</span></li></ul></div>
 
 <div class="ocr-text">实用和声·学·指·南<br>
 第一部分<br>
@@ -90,7 +85,7 @@ S1.音乐中的音有两种组合方式：一种是先后发声，另一种<br>
 ![柴可夫斯基《和声学指南》 PDF p.14（整页影印）](../assets/books/tchaikovsky_guide/p0014.jpg)
 
 <!-- MANUAL-REFS:p0014 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-triad-construction-p0014" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-triad-construction">三和弦与七和弦（前置速查） · triad.construction</a><br><span class="ref-text">手册提炼：三和弦由根音、三音、五音按三度叠置；三度与五度的性质决定大、小、减、增四类结构。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0014" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-triad-construction-p0014" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-triad-construction">三和弦与七和弦（前置速查） / triad.construction</a><br><span class="ref-text">手册提炼：三和弦由根音、三音、五音按三度叠置；三度与五度的性质决定大、小、减、增四类结构。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0014" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
 
 <div class="ocr-text">第一篇协和和弦<br>
 一三和弦<br>
@@ -133,7 +128,7 @@ S4.在自然大调音阶各级上建立三和弦，会获得下列和弦：<br>
 ![柴可夫斯基《和声学指南》 PDF p.15（整页影印）](../assets/books/tchaikovsky_guide/p0015.jpg)
 
 <!-- MANUAL-REFS:p0015 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-tonic-subdominant-dominant-p0015" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-tonic-subdominant-dominant">自然音级功能：T–S–D · diatonic.tonic-subdominant-dominant</a><br><span class="ref-text">手册提炼：大调 I、IV、V 分别承担主、下属、属的核心功能，其他自然三和弦按共同音与倾向归入功能组。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-tonic-subdominant-dominant-p0015" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-tonic-subdominant-dominant">自然音级功能：T–S–D / diatonic.tonic-subdominant-dominant</a><br><span class="ref-text">手册提炼：大调 I、IV、V 分别承担主、下属、属的核心功能，其他自然三和弦按共同音与倾向归入功能组。</span></li></ul></div>
 
 <div class="ocr-text">实用和声学指南<br>
 Guide to the Practical Study of Harmony<br>
@@ -176,7 +171,7 @@ S6.大调音阶上也有小三和弦，即Ⅱ级、Ⅲ级和VI级。这些<br>
 ![柴可夫斯基《和声学指南》 PDF p.21（整页影印）](../assets/books/tchaikovsky_guide/p0021.jpg)
 
 <!-- MANUAL-REFS:p0021 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0021" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 · voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0021-1-p0021" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0021-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0021" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0021" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 / voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0021-1-p0021" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0021-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0021" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
 
 <div class="ocr-text">实用和声学指南<br>
 Guide to thePractical Study of Harmony<br>
@@ -213,7 +208,7 @@ Guide to thePractical Study of Harmony<br>
 ![柴可夫斯基《和声学指南》 PDF p.25（整页影印）](../assets/books/tchaikovsky_guide/p0025.jpg)
 
 <!-- MANUAL-REFS:p0025 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-leading-tone-p0025" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-leading-tone">声部进行与不协和解决 · voice-leading.leading-tone</a><br><span class="ref-text">手册提炼：导音具有上行到主音的强烈倾向；当它位于外声部时，这一解决要求尤其严格。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0025" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-leading-tone-p0025" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-leading-tone">声部进行与不协和解决 / voice-leading.leading-tone</a><br><span class="ref-text">手册提炼：导音具有上行到主音的强烈倾向；当它位于外声部时，这一解决要求尤其严格。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0025" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
 
 <div class="ocr-text">实用和声学指南<br>
 Guide to the Practical Study of Harmony<br>
@@ -262,7 +257,7 @@ Guide to the Practical Study of Harmony<br>
 ![柴可夫斯基《和声学指南》 PDF p.26（整页影印）](../assets/books/tchaikovsky_guide/p0026.jpg)
 
 <!-- MANUAL-REFS:p0026 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-modulating-p0026" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-modulating">模进与五度循环 · sequence.modulating</a><br><span class="ref-text">手册提炼：模进可以把同一旋律或和声模式移到不同音高或调上；连续模进既推进音乐，也可作为转调或转调模进的基础。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-modulating-p0026" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-modulating">模进与五度循环 / sequence.modulating</a><br><span class="ref-text">手册提炼：模进可以把同一旋律或和声模式移到不同音高或调上；连续模进既推进音乐，也可作为转调或转调模进的基础。</span></li></ul></div>
 
 <div class="ocr-text">第一篇办和和弦——三和弦<br>
 习<br>
@@ -286,7 +281,7 @@ S15.和声模进是指将一组和声进行（包括两个或两个以上<br>
 ![柴可夫斯基《和声学指南》 PDF p.36（整页影印）](../assets/books/tchaikovsky_guide/p0036.jpg)
 
 <!-- MANUAL-REFS:p0036 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-bass-function-p0036" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-function">转位、低音与和声节奏 · inversion.bass-function</a><br><span class="ref-text">手册提炼：转位由低音是否为根音决定；低音改变会削弱根音支持，并改变和弦的连接与结构功能。</span></li><li id="ref-claim-inversion-bass-role-p0036" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-role">转位、低音与和声节奏 · inversion.bass-role</a><br><span class="ref-text">手册提炼：低音部不仅是和弦的最低音，还决定原位/转位、功能属性、织体基础与结构位置；分析低音线是判断和声句法的入口。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0036-1-p0036" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0036-1">手册正文引用</a><br><span class="ref-text">终止四六应出现在比其后 V 更强的节奏位置，并尽量平稳进出（《概述》PDF p.173）。柴可夫斯基 PDF p.36 则强调原位与转位的“和声精神”不同：转位缺少纯五度支撑，更具前进动力。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0036" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-bass-function-p0036" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-function">转位、低音与和声节奏 / inversion.bass-function</a><br><span class="ref-text">手册提炼：转位由低音是否为根音决定；低音改变会削弱根音支持，并改变和弦的连接与结构功能。</span></li><li id="ref-claim-inversion-bass-role-p0036" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-role">转位、低音与和声节奏 / inversion.bass-role</a><br><span class="ref-text">手册提炼：低音部不仅是和弦的最低音，还决定原位/转位、功能属性、织体基础与结构位置；分析低音线是判断和声句法的入口。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0036-1-p0036" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0036-1">手册正文引用</a><br><span class="ref-text">终止四六应出现在比其后 V 更强的节奏位置，并尽量平稳进出（《概述》PDF p.173）。柴可夫斯基 PDF p.36 则强调原位与转位的“和声精神”不同：转位缺少纯五度支撑，更具前进动力。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0036" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
 
 <div class="ocr-text">第一篇协和和弦—三和弦<br>
 能被三和弦的三音或五音所替代。<br>
@@ -329,7 +324,7 @@ S24.到目前为止，我们所讲的三和弦只重复根音。要记<br>
 ![柴可夫斯基《和声学指南》 PDF p.46（整页影印）](../assets/books/tchaikovsky_guide/p0046.jpg)
 
 <!-- MANUAL-REFS:p0046 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-v7-resolution-p0046" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-v7-resolution">属功能与属七解决 · dominant.v7-resolution</a><br><span class="ref-text">手册提炼：属七解决的基本声部规则是导音上行到主音、七音下行到三级；外声部导音尤其应上行。</span></li><li id="ref-claim-seventh-general-resolution-p0046" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 · seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0046-1-p0046" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0046-1">手册正文引用</a><br><span class="ref-text">这些规则分别见《调性和声及20世纪音乐概述》PDF p.229–230、p.402–403，以及柴可夫斯基 PDF p.46。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0046-2-p0046" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0046-2">手册正文引用</a><br><span class="ref-text">桑桐 PDF p.60、p.72 与柴可夫斯基 PDF p.46 对七/九和弦的省略、重复、解决给出了可操作规则；程序的 tendencyWarnings() 会对未解决到目标音的导音、七音、增六音给出警告。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0046" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-v7-resolution-p0046" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-v7-resolution">属功能与属七解决 / dominant.v7-resolution</a><br><span class="ref-text">手册提炼：属七解决的基本声部规则是导音上行到主音、七音下行到三级；外声部导音尤其应上行。</span></li><li id="ref-claim-seventh-general-resolution-p0046" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 / seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0046-1-p0046" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0046-1">手册正文引用</a><br><span class="ref-text">这些规则分别见《调性和声及20世纪音乐概述》PDF p.229–230、p.402–403，以及柴可夫斯基 PDF p.46。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0046-2-p0046" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0046-2">手册正文引用</a><br><span class="ref-text">桑桐 PDF p.60、p.72 与柴可夫斯基 PDF p.46 对七/九和弦的省略、重复、解决给出了可操作规则；程序的 tendencyWarnings() 会对未解决到目标音的导音、七音、增六音给出警告。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0046" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
 
 <div class="ocr-text">第二篇不协和和弦<br>
 七和弦和九和弦<br>
@@ -361,7 +356,7 @@ S29.在自然音阶内，每个三和弦的上方再叠加一个三度，<br>
 ![柴可夫斯基《和声学指南》 PDF p.47（整页影印）](../assets/books/tchaikovsky_guide/p0047.jpg)
 
 <!-- MANUAL-REFS:p0047 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-root-motion-fourth-up-p0047" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-root-motion-fourth-up">自然音级功能：T–S–D · root-motion.fourth-up</a><br><span class="ref-text">手册提炼：根音向上四度的进行具有最强的功能推进力；新根音把前一和弦根音纳入自身结构，从听感上提升其功能等级。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-root-motion-fourth-up-p0047" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-root-motion-fourth-up">自然音级功能：T–S–D / root-motion.fourth-up</a><br><span class="ref-text">手册提炼：根音向上四度的进行具有最强的功能推进力；新根音把前一和弦根音纳入自身结构，从听感上提升其功能等级。</span></li></ul></div>
 
 <div class="ocr-text">实用和声学指南<br>
 Guide to thePractical Study of Harmony<br>
@@ -405,7 +400,7 @@ Guide to thePractical Study of Harmony<br>
 ![柴可夫斯基《和声学指南》 PDF p.48（整页影印）](../assets/books/tchaikovsky_guide/p0048.jpg)
 
 <!-- MANUAL-REFS:p0048 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-bass-function-p0048" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-function">转位、低音与和声节奏 · inversion.bass-function</a><br><span class="ref-text">手册提炼：转位由低音是否为根音决定；低音改变会削弱根音支持，并改变和弦的连接与结构功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-bass-function-p0048" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-function">转位、低音与和声节奏 / inversion.bass-function</a><br><span class="ref-text">手册提炼：转位由低音是否为根音决定；低音改变会削弱根音支持，并改变和弦的连接与结构功能。</span></li></ul></div>
 
 <div class="ocr-text">第二篇不协和和弦—七和弦和九和弦<br>
 样一来，属七和弦与主和弦的连接更平顺。同样，属七和弦旋律<br>
@@ -445,7 +440,7 @@ I<br>
 ![柴可夫斯基《和声学指南》 PDF p.68（整页影印）](../assets/books/tchaikovsky_guide/p0068.jpg)
 
 <!-- MANUAL-REFS:p0068 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-transposition-p0068" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-transposition">模进与五度循环 · sequence.transposition</a><br><span class="ref-text">手册提炼：模进把同一和声单元整体移位，可保持局部连接语法，同时累积离开原调的压力。</span></li><li id="ref-claim-secondary-dominant-targets-p0068" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-targets">副属和弦与离调 · secondary-dominant.targets</a><br><span class="ref-text">手册提炼：除主和弦外，调内自然大三、小三和弦都可成为副属或副属七的临时主和弦。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0068" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-transposition-p0068" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-transposition">模进与五度循环 / sequence.transposition</a><br><span class="ref-text">手册提炼：模进把同一和声单元整体移位，可保持局部连接语法，同时累积离开原调的压力。</span></li><li id="ref-claim-secondary-dominant-targets-p0068" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-targets">副属和弦与离调 / secondary-dominant.targets</a><br><span class="ref-text">手册提炼：除主和弦外，调内自然大三、小三和弦都可成为副属或副属七的临时主和弦。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0068" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
 
 <div class="ocr-text">第二篇不协和和弦—七和弦和九和弦<br>
 第十五章和声模进<br>
@@ -507,7 +502,7 @@ leo<br>
 ![柴可夫斯基《和声学指南》 PDF p.81（整页影印）](../assets/books/tchaikovsky_guide/p0081.jpg)
 
 <!-- MANUAL-REFS:p0081 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-cadential-six-four-p0081" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-cadential-six-four">转位、低音与和声节奏 · inversion.cadential-six-four</a><br><span class="ref-text">手册提炼：终止四六和弦延迟 V 的到来，应处于比其后 V 更强的节奏位置，并以平稳声部进出。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-cadential-six-four-p0081" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-cadential-six-four">转位、低音与和声节奏 / inversion.cadential-six-four</a><br><span class="ref-text">手册提炼：终止四六和弦延迟 V 的到来，应处于比其后 V 更强的节奏位置，并以平稳声部进出。</span></li></ul></div>
 
 <div class="ocr-text">实用和声学指南<br>
 Guide to the Practical Study of Harmony<br>
@@ -557,7 +552,7 @@ B<br>
 ![柴可夫斯基《和声学指南》 PDF p.93（整页影印）](../assets/books/tchaikovsky_guide/p0093.jpg)
 
 <!-- MANUAL-REFS:p0093 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-common-chord-p0093" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-common-chord">中介和弦与转调 · pivot.common-chord</a><br><span class="ref-text">手册提炼：中介和弦转调以两调共有的和弦为连接点；同一音集从旧调功能重释为新调功能，再由新调的属—主或终止式确认。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-common-chord-p0093" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-common-chord">中介和弦与转调 / pivot.common-chord</a><br><span class="ref-text">手册提炼：中介和弦转调以两调共有的和弦为连接点；同一音集从旧调功能重释为新调功能，再由新调的属—主或终止式确认。</span></li></ul></div>
 
 <div class="ocr-text">实用和声学指南<br>
 Guide to the Practical Study of Harmony<br>
@@ -616,7 +611,7 @@ O<br>
 ![柴可夫斯基《和声学指南》 PDF p.94（整页影印）](../assets/books/tchaikovsky_guide/p0094.jpg)
 
 <!-- MANUAL-REFS:p0094 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-c05-p0094" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c05">手册案例 C05 · 对斜：变化音保持同一声部</a><br><span class="ref-text">转调示例｜教材转调示例<br>原书要点：同一音级的变化音应保留在同一声部，否则形成对斜；低声部跳进优于上方声部跳进。<br>机制：对斜来自同一音级的变化音在相邻和弦间换了声部。把变化音保留在同一声部，可让音级身份与进行方向连续。<br>读谱：找变化音前后两次出现，确认是否沿同一声部横向移动；若跨声部跳走，即形成对斜。<br>用法：转调或变和弦前先标出变化音轨迹；可由低音跳进承担换位，但不要让变化音跨声部。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-c05-p0094" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c05">手册案例 C05 / 对斜：变化音保持同一声部</a><br><span class="ref-text">转调示例｜教材转调示例<br>原书要点：同一音级的变化音应保留在同一声部，否则形成对斜；低声部跳进优于上方声部跳进。<br>机制：对斜来自同一音级的变化音在相邻和弦间换了声部。把变化音保留在同一声部，可让音级身份与进行方向连续。<br>读谱：找变化音前后两次出现，确认是否沿同一声部横向移动；若跨声部跳走，即形成对斜。<br>用法：转调或变和弦前先标出变化音轨迹；可由低音跳进承担换位，但不要让变化音跨声部。</span></li></ul></div>
 
 <div class="ocr-text">第三篇转调<br>
 Ⅱ．同一音级上的不同音，也就是说一个音与它的变化音，<br>
@@ -655,7 +650,7 @@ be<br>
 ![柴可夫斯基《和声学指南》 PDF p.98（整页影印）](../assets/books/tchaikovsky_guide/p0098.jpg)
 
 <!-- MANUAL-REFS:p0098 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0098" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 · modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0098" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 / modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li></ul></div>
 
 <div class="ocr-text">第三篇转调<br>
 为真正确立新调性并完成转调，常使用终止式。<br>
@@ -688,7 +683,7 @@ b4<br>
 ![柴可夫斯基《和声学指南》 PDF p.100（整页影印）](../assets/books/tchaikovsky_guide/p0100.jpg)
 
 <!-- MANUAL-REFS:p0100 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0100" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 · modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0100" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0100" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 / modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0100" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
 
 <div class="ocr-text">第三篇转·调<br>
 第十九章间接转调<br>
@@ -714,7 +709,7 @@ S57.除直接转调外，还有间接转调。所谓间接转调是指<br>
 ![柴可夫斯基《和声学指南》 PDF p.102（整页影印）](../assets/books/tchaikovsky_guide/p0102.jpg)
 
 <!-- MANUAL-REFS:p0102 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-c06-p0102" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c06">手册案例 C06 · 转调模进：局部属—主链</a><br><span class="ref-text">转调模进示例｜教材转调模进示例<br>原书要点：前四小节各调的 II7→V 造成调性模糊，直到第 5 小节才明确感到转调。<br>机制：模进以同一音型连续移位，每次 ii7–V 指向不同临时主音；目标主和弦出现并稳定后，转调才被确认。<br>读谱：标出每小节 II7→V 的局部目标和低音落点；数真正的新主和弦到第几小节才出现。<br>用法：写转调模进时连续使用 ii7–V 保留多个出口，最后用一个目标主和弦和终止式确认新调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-c06-p0102" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c06">手册案例 C06 / 转调模进：局部属—主链</a><br><span class="ref-text">转调模进示例｜教材转调模进示例<br>原书要点：前四小节各调的 II7→V 造成调性模糊，直到第 5 小节才明确感到转调。<br>机制：模进以同一音型连续移位，每次 ii7–V 指向不同临时主音；目标主和弦出现并稳定后，转调才被确认。<br>读谱：标出每小节 II7→V 的局部目标和低音落点；数真正的新主和弦到第几小节才出现。<br>用法：写转调模进时连续使用 ii7–V 保留多个出口，最后用一个目标主和弦和终止式确认新调。</span></li></ul></div>
 
 <div class="ocr-text">第三篇转调<br>
 8<br>
@@ -739,7 +734,7 @@ S59.还有一种模进，每个和弦都构成一个新调。如属七<br>
 ![柴可夫斯基《和声学指南》 PDF p.109（整页影印）](../assets/books/tchaikovsky_guide/p0109.jpg)
 
 <!-- MANUAL-REFS:p0109 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diminished-seventh-enharmonic-p0109" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-enharmonic">减七和弦与等音网络 · diminished-seventh.enharmonic</a><br><span class="ref-text">手册提炼：减七和弦由等分小三度构成，只有三种不同音响；每个音响可等音重写为四个不同根音的减七。</span></li><li id="ref-claim-diminished-seventh-four-resolutions-p0109" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-four-resolutions">减七和弦与等音网络 · diminished-seventh.four-resolutions</a><br><span class="ref-text">手册提炼：同一减七音响可向四个方向解决，因而能通向二十四个调，是远关系转调的常用连接和弦。</span></li><li id="ref-claim-enharmonic-modulation-four-directions-p0109" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-modulation-four-directions">等音转调 · enharmonic-modulation.four-directions</a><br><span class="ref-text">手册提炼：减七和弦可向四个方向解决；大小七和弦因等音关系有两个解决方向，但实际路线受记谱与声部进行约束。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0109-1-p0109" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0109-1">手册正文引用</a><br><span class="ref-text">减七和弦可等音重写为四个不同根音的减七，分别解决到四个方向；同一减七音响因此可通向 24 个调（柴可夫斯基 PDF p.109；桑桐 PDF p.354）。大小七和弦可等音为德国增六或另一调属七，形成两个主要解决方向（《概述》PDF p.433–434）。等音转调的关键不只是“音响相同”，而是：</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0109-2-p0109" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0109-2">手册正文引用</a><br><span class="ref-text">减七由三个小三度叠置，完全对称；转位后小三度可写为增二度，用等音小三度替换即产生新减七。每个减七有三种等音写法（同一音响）和四个解决方向，可作为属功能、副属功能或导音和弦进入不同调（柴可夫斯基 PDF p.109；桑桐 PDF p.352–354）。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0109" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diminished-seventh-enharmonic-p0109" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-enharmonic">减七和弦与等音网络 / diminished-seventh.enharmonic</a><br><span class="ref-text">手册提炼：减七和弦由等分小三度构成，只有三种不同音响；每个音响可等音重写为四个不同根音的减七。</span></li><li id="ref-claim-diminished-seventh-four-resolutions-p0109" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-four-resolutions">减七和弦与等音网络 / diminished-seventh.four-resolutions</a><br><span class="ref-text">手册提炼：同一减七音响可向四个方向解决，因而能通向二十四个调，是远关系转调的常用连接和弦。</span></li><li id="ref-claim-enharmonic-modulation-four-directions-p0109" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-modulation-four-directions">等音转调 / enharmonic-modulation.four-directions</a><br><span class="ref-text">手册提炼：减七和弦可向四个方向解决；大小七和弦因等音关系有两个解决方向，但实际路线受记谱与声部进行约束。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0109-1-p0109" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0109-1">手册正文引用</a><br><span class="ref-text">减七和弦可等音重写为四个不同根音的减七，分别解决到四个方向；同一减七音响因此可通向 24 个调（柴可夫斯基 PDF p.109；桑桐 PDF p.354）。大小七和弦可等音为德国增六或另一调属七，形成两个主要解决方向（《概述》PDF p.433–434）。等音转调要同时满足音响等值与功能重解释：</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0109-2-p0109" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0109-2">手册正文引用</a><br><span class="ref-text">减七由三个小三度叠置，完全对称；转位后小三度可写为增二度，用等音小三度替换即产生新减七。每个减七有三种等音写法（同一音响）和四个解决方向，可作为属功能、副属功能或导音和弦进入不同调（柴可夫斯基 PDF p.109；桑桐 PDF p.352–354）。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0109" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
 
 <div class="ocr-text">实用和声学指南<br>
 Guide to thePractical Study of Harmony<br>
@@ -789,7 +784,7 @@ b6<br>
 ![柴可夫斯基《和声学指南》 PDF p.113（整页影印）](../assets/books/tchaikovsky_guide/p0113.jpg)
 
 <!-- MANUAL-REFS:p0113 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-sustained-dominant-p0113" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-sustained-dominant">延长、层次与曲式 · prolongation.sustained-dominant</a><br><span class="ref-text">手册提炼：属持续音把属功能保持在同一低音上，常用于再现前的属准备，延迟并强化结构回归。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-sustained-dominant-p0113" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-sustained-dominant">延长、层次与曲式 / prolongation.sustained-dominant</a><br><span class="ref-text">手册提炼：属持续音把属功能保持在同一低音上，常用于再现前的属准备，延迟并强化结构回归。</span></li></ul></div>
 
 <div class="ocr-text">实用和声学指南<br>
 Guide to thePractical Study of Harmony<br>
@@ -815,7 +810,7 @@ S64.在主持续音保持的时间内，可转到属调（大多为小调）、<
 ![柴可夫斯基《和声学指南》 PDF p.120（整页影印）](../assets/books/tchaikovsky_guide/p0120.jpg)
 
 <!-- MANUAL-REFS:p0120 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-dissonance-preparation-p0120" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-dissonance-preparation">声部进行与不协和解决 · voice-leading.dissonance-preparation</a><br><span class="ref-text">手册提炼：不协和音应在前一和弦中作为协和音出现，并在同一人声部进入下一和弦的不协和位置，随后按倾向解决；这使不协和成为可追踪的声部事件。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-dissonance-preparation-p0120" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-dissonance-preparation">声部进行与不协和解决 / voice-leading.dissonance-preparation</a><br><span class="ref-text">手册提炼：不协和音应在前一和弦中作为协和音出现，并在同一人声部进入下一和弦的不协和位置，随后按倾向解决；这使不协和成为可追踪的声部事件。</span></li></ul></div>
 
 <div class="ocr-text">第一篇和弦外音<br>
 第二十三章延留音<br>
@@ -846,7 +841,7 @@ $70.下行延留音出现在级进下行的声部中。级进下行可<br>
 ![柴可夫斯基《和声学指南》 PDF p.154（整页影印）](../assets/books/tchaikovsky_guide/p0154.jpg)
 
 <!-- MANUAL-REFS:p0154 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-definition-p0154" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-definition">增六和弦 · augmented-sixth.definition</a><br><span class="ref-text">手册提炼：增六和弦以增六度音程半音向外解决到属音，是强属前和弦，包含意大利、法国、德国三类常见形态。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0154-1-p0154" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0154-1">手册正文引用</a><br><span class="ref-text">增六的“强”来自双半音向外解决；若声部方向被破坏，它只剩怪异音响。柴可夫斯基 PDF p.154–157 还提醒：增六解决到小三和弦较少见，转调时若没有较长终止，听感可能只是离调。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0154" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-definition-p0154" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-definition">增六和弦 / augmented-sixth.definition</a><br><span class="ref-text">手册提炼：增六和弦以增六度音程半音向外解决到属音，是强属前和弦，包含意大利、法国、德国三类常见形态。</span></li><li id="ref-prose-cite-tchaikovsky_guide-p0154-1-p0154" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-tchaikovsky_guide-p0154-1">手册正文引用</a><br><span class="ref-text">增六的“强”来自双半音向外解决；若声部方向被破坏，它只剩怪异音响。柴可夫斯基 PDF p.154–157 还提醒：增六解决到小三和弦较少见，转调时若没有较长终止，听感可能只是离调。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0154" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
 
 <div class="ocr-text">第一篇和弦外音<br>
 第二十七章包含增六度的和弦<br>
@@ -884,7 +879,7 @@ S99.a）包含增六度的和弦要解决到主和弦。它通常用相<br>
 ![柴可夫斯基《和声学指南》 PDF p.157（整页影印）](../assets/books/tchaikovsky_guide/p0157.jpg)
 
 <!-- MANUAL-REFS:p0157 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-time-structure-p0157" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-time-structure">临时主音化（离调） · tonicization.time-structure</a><br><span class="ref-text">手册提炼：离调与转调的界限主要取决于持续时间、结构位置与终止确认；单靠一个变化和弦不能判定转调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-time-structure-p0157" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-time-structure">临时主音化（离调） / tonicization.time-structure</a><br><span class="ref-text">手册提炼：离调与转调的界限主要取决于持续时间、结构位置与终止确认；单靠一个变化和弦不能判定转调。</span></li></ul></div>
 
 <div class="ocr-text">实用和声学指南<br>
 Guide to the Practical Study of Harmony<br>
@@ -921,7 +916,7 @@ $104.还有一个包含增六度的和弦，常运用在结尾中。这<br>
 ![柴可夫斯基《和声学指南》 PDF p.183（整页影印）](../assets/books/tchaikovsky_guide/p0183.jpg)
 
 <!-- MANUAL-REFS:p0183 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-tritone-resolution-p0183" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-tritone-resolution">属功能与属七解决 · dominant.tritone-resolution</a><br><span class="ref-text">手册提炼：属七中的三全音按增四度向外、减五度向内收缩，分别解决到主和弦的六度或三度。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-dominant-tritone-resolution-p0183" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-dominant-tritone-resolution">属功能与属七解决 / dominant.tritone-resolution</a><br><span class="ref-text">手册提炼：属七中的三全音按增四度向外、减五度向内收缩，分别解决到主和弦的六度或三度。</span></li></ul></div>
 
 <div class="ocr-text">实用和声学指南<br>
 Guide to the Practical Study of Harmon<br>
@@ -965,7 +960,7 @@ Guide to the Practical Study of Harmon<br>
 ![柴可夫斯基《和声学指南》 PDF p.196（整页影印）](../assets/books/tchaikovsky_guide/p0196.jpg)
 
 <!-- MANUAL-REFS:p0196 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-pac-iac-p0196" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-pac-iac">终止式 · cadence.pac-iac</a><br><span class="ref-text">手册提炼：完满正格终止由原位属到原位主、且主音位于最高声部构成；其余 V–I 多为不完满正格终止。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0196" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-pac-iac-p0196" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-pac-iac">终止式 / cadence.pac-iac</a><br><span class="ref-text">手册提炼：完满正格终止由原位属到原位主、且主音位于最高声部构成；其余 V–I 多为不完满正格终止。</span></li><li id="ref-profile-profile-tchaikovsky_guide-p0196" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 柴可夫斯基指南</a><br><span class="ref-text">手册将本页列为《柴可夫斯基指南》代表页；该书定位：以实践写作为中心的简明教程：连接法、平行五八、属七解决、模进、转调、和弦外音与增六。</span></li></ul></div>
 
 <div class="ocr-text">第二篇声部的旋律性发展<br>
 有着良好的声部进行的前提下，属七和弦甚至可以解决到<br>
@@ -1007,7 +1002,7 @@ S136.结束本书前，让我们一起来总结和归纳一下各种终<br>
 ![柴可夫斯基《和声学指南》 PDF p.197（整页影印）](../assets/books/tchaikovsky_guide/p0197.jpg)
 
 <!-- MANUAL-REFS:p0197 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-half-plagal-deceptive-p0197" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-half-plagal-deceptive">终止式 · cadence.half-plagal-deceptive</a><br><span class="ref-text">手册提炼：半终止停在属功能，变格终止为 IV–I，阻碍进行为 V–vi；三者收束强度与结构作用不同。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-half-plagal-deceptive-p0197" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-half-plagal-deceptive">终止式 / cadence.half-plagal-deceptive</a><br><span class="ref-text">手册提炼：半终止停在属功能，变格终止为 IV–I，阻碍进行为 V–vi；三者收束强度与结构作用不同。</span></li></ul></div>
 
 <div class="ocr-text">实用和声学指南<br>
 Guide to the Practical Study of Harmony<br>

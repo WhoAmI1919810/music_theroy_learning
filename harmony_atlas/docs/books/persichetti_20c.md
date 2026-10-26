@@ -1,15 +1,10 @@
 # 佩尔西采蒂《二十世纪和声学》
 
 > **PDF 文件**：`佩尔西采蒂《二十世纪和声学》.pdf`  
-> **物理页数**：287（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.977  
-> **字符数**：128459
+> **总页数**：287  
+> **引用页**：15
 
-本文件收录**理论手册实际引用的 15 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.15](#p0015) · [p.30](#p0030) · [p.37](#p0037) · [p.41](#p0041) · [p.42](#p0042) · [p.68](#p0068) · [p.81](#p0081) · [p.83](#p0083) · [p.89](#p0089) · [p.112](#p0112) · [p.126](#p0126) · [p.226](#p0226) · [p.227](#p0227) · [p.235](#p0235) · [p.236](#p0236)
+**快速跳页**：[p.15](#p0015) [p.30](#p0030) [p.37](#p0037) [p.41](#p0041) [p.42](#p0042) [p.68](#p0068) [p.81](#p0081) [p.83](#p0083) [p.89](#p0089) [p.112](#p0112) [p.126](#p0126) [p.226](#p0226) [p.227](#p0227) [p.235](#p0235) [p.236](#p0236)
 
 ---
 
@@ -20,7 +15,7 @@
 ![佩尔西采蒂《二十世纪和声学》 PDF p.15（整页影印）](../assets/books/persichetti_20c/p0015.jpg)
 
 <!-- MANUAL-REFS:p0015 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-interval-inversion-p0015" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-interval-inversion">音程、音高集合与音名拼写 · interval.inversion</a><br><span class="ref-text">手册提炼：音程转位会改变度数，但保持两音的等音音高关系，是拼写、和弦转位与集合运算的共同前提。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-interval-inversion-p0015" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-interval-inversion">音程、音高集合与音名拼写 / interval.inversion</a><br><span class="ref-text">手册提炼：音程转位会改变度数，但保持两音的等音音高关系，是拼写、和弦转位与集合运算的共同前提。</span></li></ul></div>
 
 <div class="ocr-text">6)<br>
 1·音程<br>
@@ -66,7 +61,7 @@ p<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.30（整页影印）](../assets/books/persichetti_20c/p0030.jpg)
 
 <!-- MANUAL-REFS:p0030 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-twentieth-century-materials-p0030" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-twentieth-century-materials">调式、音阶与音级 · scale.twentieth-century-materials</a><br><span class="ref-text">手册提炼：二十世纪音阶材料扩展到多种人工音阶、五声/六声、全音与半音音阶；七种自然调式仍可使用，但中心与用法不再受共同实践语法约束。</span></li><li id="ref-profile-profile-persichetti_20c-p0030" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-twentieth-century-materials-p0030" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-twentieth-century-materials">调式、音阶与音级 / scale.twentieth-century-materials</a><br><span class="ref-text">手册提炼：二十世纪音阶材料扩展到多种人工音阶、五声/六声、全音与半音音阶；七种自然调式仍可使用，但中心与用法不再受共同实践语法约束。</span></li><li id="ref-profile-profile-persichetti_20c-p0030" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
 
 <div class="ocr-text">第二章<br>
 音阶素材<br>
@@ -95,7 +90,7 @@ p<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.37（整页影印）](../assets/books/persichetti_20c/p0037.jpg)
 
 <!-- MANUAL-REFS:p0037 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-persichetti_20c-p0037" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-persichetti_20c-p0037" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
 
 <div class="ocr-text">28)<br>
 2·音阶素材<br>
@@ -125,7 +120,7 @@ p<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.41（整页影印）](../assets/books/persichetti_20c/p0041.jpg)
 
 <!-- MANUAL-REFS:p0041 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-twentieth-century-materials-p0041" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-twentieth-century-materials">调式、音阶与音级 · scale.twentieth-century-materials</a><br><span class="ref-text">手册提炼：二十世纪音阶材料扩展到多种人工音阶、五声/六声、全音与半音音阶；七种自然调式仍可使用，但中心与用法不再受共同实践语法约束。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-twentieth-century-materials-p0041" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-twentieth-century-materials">调式、音阶与音级 / scale.twentieth-century-materials</a><br><span class="ref-text">手册提炼：二十世纪音阶材料扩展到多种人工音阶、五声/六声、全音与半音音阶；七种自然调式仍可使用，但中心与用法不再受共同实践语法约束。</span></li></ul></div>
 
 <div class="ocr-text">32)<br>
 2·音阶素材<br>
@@ -168,7 +163,7 @@ rand)。<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.42（整页影印）](../assets/books/persichetti_20c/p0042.jpg)
 
 <!-- MANUAL-REFS:p0042 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-natural-modes-p0042" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-natural-modes">调式、音阶与音级 · scale.natural-modes</a><br><span class="ref-text">手册提炼：自然七调式可由同一音列移位并更换中心音得到；中心音与调式名称共同决定音阶身份。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-natural-modes-p0042" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-natural-modes">调式、音阶与音级 / scale.natural-modes</a><br><span class="ref-text">手册提炼：自然七调式可由同一音列移位并更换中心音得到；中心音与调式名称共同决定音阶身份。</span></li></ul></div>
 
 <div class="ocr-text">人工音阶的构成<br>
 (33<br>
@@ -211,7 +206,7 @@ rand)。<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.68（整页影印）](../assets/books/persichetti_20c/p0068.jpg)
 
 <!-- MANUAL-REFS:p0068 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0068" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 · voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-claim-inversion-cadential-six-four-p0068" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-cadential-six-four">转位、低音与和声节奏 · inversion.cadential-six-four</a><br><span class="ref-text">手册提炼：终止四六和弦延迟 V 的到来，应处于比其后 V 更强的节奏位置，并以平稳声部进出。</span></li><li id="ref-prose-cite-persichetti_20c-p0068-1-p0068" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-persichetti_20c-p0068-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0068" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 / voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-claim-inversion-cadential-six-four-p0068" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-cadential-six-four">转位、低音与和声节奏 / inversion.cadential-six-four</a><br><span class="ref-text">手册提炼：终止四六和弦延迟 V 的到来，应处于比其后 V 更强的节奏位置，并以平稳声部进出。</span></li><li id="ref-prose-cite-persichetti_20c-p0068-1-p0068" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-persichetti_20c-p0068-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li></ul></div>
 
 <div class="ocr-text">三和弦<br>
 (59<br>
@@ -249,7 +244,7 @@ F主和弦<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.81（整页影印）](../assets/books/persichetti_20c/p0081.jpg)
 
 <!-- MANUAL-REFS:p0081 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m07-p0081" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m07">手册案例 M07 · 十二音和弦：音区与音色分层</a><br><span class="ref-text">谱例3-44｜十二音和弦配器模型<br>原书要点：十二音和弦极密，必须特别关注音域与乐器；位于高音区或协和音程由分开的管弦乐器演奏时，密集结构才被弱化。<br>机制：十二个音同时发声时，听觉分辨受音区密度限制；把音高分配到不同音区与音色，能让协和音程和内部层次重新可辨。<br>读谱：按乐器或音区把和弦拆成三到四组，找每组内部的协和音程；再看密集音簇是否被移到高音区或被音色隔开。<br>用法：写十二音和弦时先做音区与音色分层：低音保留根音或五度，中部承担冲突，高音分开音色；避免全部挤在同一八度。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m07-p0081" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m07">手册案例 M07 / 十二音和弦：音区与音色分层</a><br><span class="ref-text">谱例3-44｜十二音和弦配器模型<br>原书要点：十二音和弦极密，必须特别关注音域与乐器；位于高音区或协和音程由分开的管弦乐器演奏时，密集结构才被弱化。<br>机制：十二个音同时发声时，听觉分辨受音区密度限制；把音高分配到不同音区与音色，能让协和音程和内部层次重新可辨。<br>读谱：按乐器或音区把和弦拆成三到四组，找每组内部的协和音程；再看密集音簇是否被移到高音区或被音色隔开。<br>用法：写十二音和弦时先做音区与音色分层：低音保留根音或五度，中部承担冲突，高音分开音色；避免全部挤在同一八度。</span></li></ul></div>
 
 <div class="ocr-text">72)<br>
 3·三度叠置和弦<br>
@@ -288,7 +283,7 @@ Music)。<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.83（整页影印）](../assets/books/persichetti_20c/p0083.jpg)
 
 <!-- MANUAL-REFS:p0083 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-persichetti_20c-p0083" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-persichetti_20c-p0083" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
 
 <div class="ocr-text">74)<br>
 3·三度叠置和弦<br>
@@ -320,7 +315,7 @@ versal)。<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.89（整页影印）](../assets/books/persichetti_20c/p0089.jpg)
 
 <!-- MANUAL-REFS:p0089 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diminished-seventh-enharmonic-p0089" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-enharmonic">减七和弦与等音网络 · diminished-seventh.enharmonic</a><br><span class="ref-text">手册提炼：减七和弦由等分小三度构成，只有三种不同音响；每个音响可等音重写为四个不同根音的减七。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diminished-seventh-enharmonic-p0089" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-enharmonic">减七和弦与等音网络 / diminished-seventh.enharmonic</a><br><span class="ref-text">手册提炼：减七和弦由等分小三度构成，只有三种不同音响；每个音响可等音重写为四个不同根音的减七。</span></li></ul></div>
 
 <div class="ocr-text">80)<br>
 4·四度叠置和弦<br>
@@ -364,7 +359,7 @@ D:根音<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.112（整页影印）](../assets/books/persichetti_20c/p0112.jpg)
 
 <!-- MANUAL-REFS:p0112 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-chord-material-p0112" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-chord-material">无调性与自由音高组织 · atonal.chord-material</a><br><span class="ref-text">手册提炼：后调性和弦不再只按三度叠置；三度/六度、四度/五度、二度/七度都可作为构建和弦的音程材料。</span></li><li id="ref-profile-profile-persichetti_20c-p0112" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-chord-material-p0112" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-chord-material">无调性与自由音高组织 / atonal.chord-material</a><br><span class="ref-text">手册提炼：后调性和弦不再只按三度叠置；三度/六度、四度/五度、二度/七度都可作为构建和弦的音程材料。</span></li><li id="ref-profile-profile-persichetti_20c-p0112" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
 
 <div class="ocr-text">第六章<br>
 二度叠置和弦<br>
@@ -395,7 +390,7 @@ D:根音<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.126（整页影印）](../assets/books/persichetti_20c/p0126.jpg)
 
 <!-- MANUAL-REFS:p0126 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-persichetti_20c-p0126" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-persichetti_20c-p0126" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
 
 <div class="ocr-text">两个三和弦单位<br>
 (117<br>
@@ -428,7 +423,7 @@ D:根音<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.226（整页影印）](../assets/books/persichetti_20c/p0226.jpg)
 
 <!-- MANUAL-REFS:p0226 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-tonal-continuum-p0226" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-tonal-continuum">无调性与自由音高组织 · atonal.tonal-continuum</a><br><span class="ref-text">手册提炼：调性与无调性可按调中心引力的强弱排成连续范围；局部无调性可在模糊、过渡或属准备中发挥作用。</span></li><li id="ref-profile-profile-persichetti_20c-p0226" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-tonal-continuum-p0226" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-tonal-continuum">无调性与自由音高组织 / atonal.tonal-continuum</a><br><span class="ref-text">手册提炼：调性与无调性可按调中心引力的强弱排成连续范围；局部无调性可在模糊、过渡或属准备中发挥作用。</span></li><li id="ref-profile-profile-persichetti_20c-p0226" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
 
 <div class="ocr-text">转调<br>
 (217<br>
@@ -463,7 +458,7 @@ sfz<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.227（整页影印）](../assets/books/persichetti_20c/p0227.jpg)
 
 <!-- MANUAL-REFS:p0227 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-common-chord-p0227" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-common-chord">中介和弦与转调 · pivot.common-chord</a><br><span class="ref-text">手册提炼：中介和弦转调以两调共有的和弦为连接点；同一音集从旧调功能重释为新调功能，再由新调的属—主或终止式确认。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-common-chord-p0227" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-common-chord">中介和弦与转调 / pivot.common-chord</a><br><span class="ref-text">手册提炼：中介和弦转调以两调共有的和弦为连接点；同一音集从旧调功能重释为新调功能，再由新调的属—主或终止式确认。</span></li></ul></div>
 
 <div class="ocr-text">218)<br>
 12·调中心<br>
@@ -505,7 +500,7 @@ E调性中心<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.235（整页影印）](../assets/books/persichetti_20c/p0235.jpg)
 
 <!-- MANUAL-REFS:p0235 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-definition-persichetti-p0235" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-definition-persichetti">无调性与自由音高组织 · atonal.definition-persichetti</a><br><span class="ref-text">手册提炼：无调性指明确调性感觉的削弱或消失，以及音乐中不存在调引力；无调性写作仍通过音程、音区、旋律与排列组织音响。</span></li><li id="ref-profile-profile-persichetti_20c-p0235" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-definition-persichetti-p0235" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-definition-persichetti">无调性与自由音高组织 / atonal.definition-persichetti</a><br><span class="ref-text">手册提炼：无调性指明确调性感觉的削弱或消失，以及音乐中不存在调引力；无调性写作仍通过音程、音区、旋律与排列组织音响。</span></li><li id="ref-profile-profile-persichetti_20c-p0235" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 佩尔西采蒂</a><br><span class="ref-text">手册将本页列为《佩尔西采蒂》代表页；该书定位：按材料组织二十世纪和声：音阶素材、三度/四度/二度叠置、复和弦、平行和声、调中心与无调性。</span></li></ul></div>
 
 <div class="ocr-text">226)<br>
 12·调中心<br>
@@ -547,7 +542,7 @@ E调性中心<br>
 ![佩尔西采蒂《二十世纪和声学》 PDF p.236（整页影印）](../assets/books/persichetti_20c/p0236.jpg)
 
 <!-- MANUAL-REFS:p0236 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m08-p0236" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m08">手册案例 M08 · 序列和声：连续截段的纵向叠置</a><br><span class="ref-text">谱例12-23｜序列和声模型<br>原书要点：序列可横向进行，也可在两个或多个声部间分开形成纵向叠缩的和声；旋律音集可以控制和声织体。<br>机制：把序列的连续音级截段同时奏响，就得到纵向和声；横向顺序决定截段内容，移位、倒影与音区决定它们之间的关系。<br>读谱：把原形、倒影、移位1按序号对齐；看哪些相邻序号被同时奏响，哪些被分到不同声部。<br>用法：需要序列和声时，从音列取连续截段纵向叠置；用移位、倒影保持关系，用音区与节奏区分不同截段。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m08-p0236" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m08">手册案例 M08 / 序列和声：连续截段的纵向叠置</a><br><span class="ref-text">谱例12-23｜序列和声模型<br>原书要点：序列可横向进行，也可在两个或多个声部间分开形成纵向叠缩的和声；旋律音集可以控制和声织体。<br>机制：把序列的连续音级截段同时奏响，就得到纵向和声；横向顺序决定截段内容，移位、倒影与音区决定它们之间的关系。<br>读谱：把原形、倒影、移位1按序号对齐；看哪些相邻序号被同时奏响，哪些被分到不同声部。<br>用法：需要序列和声时，从音列取连续截段纵向叠置；用移位、倒影保持关系，用音区与节奏区分不同截段。</span></li></ul></div>
 
 <div class="ocr-text">序列和声<br>
 (227<br>

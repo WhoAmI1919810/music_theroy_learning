@@ -1,15 +1,10 @@
 # 基泽勒《二十世纪音乐的和声技法》
 
 > **PDF 文件**：`基泽勒《二十世纪音乐的和声技法》.pdf`  
-> **物理页数**：280（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.966  
-> **字符数**：164344
+> **总页数**：280  
+> **引用页**：9
 
-本文件收录**理论手册实际引用的 9 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.2](#p0002) · [p.10](#p0010) · [p.12](#p0012) · [p.16](#p0016) · [p.56](#p0056) · [p.113](#p0113) · [p.118](#p0118) · [p.151](#p0151) · [p.202](#p0202)
+**快速跳页**：[p.2](#p0002) [p.10](#p0010) [p.12](#p0012) [p.16](#p0016) [p.56](#p0056) [p.113](#p0113) [p.118](#p0118) [p.151](#p0151) [p.202](#p0202)
 
 ---
 
@@ -20,7 +15,7 @@
 ![基泽勒《二十世纪音乐的和声技法》 PDF p.2（整页影印）](../assets/books/kizler_20c/p0002.jpg)
 
 <!-- MANUAL-REFS:p0002 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-kizler_20c-p0002" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-kizler_20c-p0002" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
 
 <div class="ocr-text">上音译丛<br>
 第一辑<br>
@@ -61,7 +56,7 @@ ISBN978-7-80692-220-0<br>
 ![基泽勒《二十世纪音乐的和声技法》 PDF p.10（整页影印）](../assets/books/kizler_20c/p0010.jpg)
 
 <!-- MANUAL-REFS:p0010 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-features-p0010" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-features">无调性与自由音高组织 · atonal.features</a><br><span class="ref-text">手册提炼：自由无调性常避免主和弦与大三、小三和弦，自由运用半音阶与不协和音，并让每首作品自定进行规则。</span></li><li id="ref-claim-serialism-row-p0010" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-row">十二音序列与序列和声 · serialism.row</a><br><span class="ref-text">手册提炼：十二音技法以预先设计的十二音级排序为全曲音高材料，并通过移位、逆行、倒影、逆行倒影组织 48 种形式。</span></li><li id="ref-claim-atonal-expanded-tonality-overlap-p0010" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-expanded-tonality-overlap">无调性与自由音高组织 · atonal.expanded-tonality-overlap</a><br><span class="ref-text">手册提炼：扩展调性、自由无调性与十二音在同一时期并存；各流派都以不同方式控制纵向和声事件，年代上并无截然断裂。</span></li><li id="ref-claim-serialism-pitch-order-first-p0010" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-pitch-order-first">十二音序列与序列和声 · serialism.pitch-order-first</a><br><span class="ref-text">手册提炼：早期十二音序列主要组织音高次序，节奏、音色与和声仍保留作曲家的自由；整体序列则把序列原则扩展到更多参数。</span></li><li id="ref-profile-profile-kizler_20c-p0010" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-features-p0010" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-features">无调性与自由音高组织 / atonal.features</a><br><span class="ref-text">手册提炼：自由无调性常避免主和弦与大三、小三和弦，自由运用半音阶与不协和音，并让每首作品自定进行规则。</span></li><li id="ref-claim-serialism-row-p0010" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-row">十二音序列与序列和声 / serialism.row</a><br><span class="ref-text">手册提炼：十二音技法以预先设计的十二音级排序为全曲音高材料，并通过移位、逆行、倒影、逆行倒影组织 48 种形式。</span></li><li id="ref-claim-atonal-expanded-tonality-overlap-p0010" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-expanded-tonality-overlap">无调性与自由音高组织 / atonal.expanded-tonality-overlap</a><br><span class="ref-text">手册提炼：扩展调性、自由无调性与十二音在同一时期并存；各流派都以不同方式控制纵向和声事件，年代上并无截然断裂。</span></li><li id="ref-claim-serialism-pitch-order-first-p0010" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-pitch-order-first">十二音序列与序列和声 / serialism.pitch-order-first</a><br><span class="ref-text">手册提炼：早期十二音序列主要组织音高次序，节奏、音色与和声仍保留作曲家的自由；整体序列则把序列原则扩展到更多参数。</span></li><li id="ref-profile-profile-kizler_20c-p0010" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
 
 <div class="ocr-text">2二十世纪音乐的和声技法<br>
 想要将它们在音响上置于作曲家的控制之下。<br>
@@ -96,7 +91,7 @@ Bewegte<br>
 ![基泽勒《二十世纪音乐的和声技法》 PDF p.12（整页影印）](../assets/books/kizler_20c/p0012.jpg)
 
 <!-- MANUAL-REFS:p0012 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-kizler_20c-p0012" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-kizler_20c-p0012" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
 
 <div class="ocr-text">4二十世纪音乐的和声技法<br>
 265<br>
@@ -133,7 +128,7 @@ Thomas）谈话时说：一个艺术家所能采取的最值得赞赏的定位�
 ![基泽勒《二十世纪音乐的和声技法》 PDF p.16（整页影印）](../assets/books/kizler_20c/p0016.jpg)
 
 <!-- MANUAL-REFS:p0016 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-harmony-not-tonality-p0016" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-harmony-not-tonality">无调性与自由音高组织 · atonal.harmony-not-tonality</a><br><span class="ref-text">手册提炼：和声技法不等于调性功能；剥除调性功能后，和弦仍可作为具有自身结构的音响单位被组织。</span></li><li id="ref-profile-profile-kizler_20c-p0016" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-harmony-not-tonality-p0016" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-harmony-not-tonality">无调性与自由音高组织 / atonal.harmony-not-tonality</a><br><span class="ref-text">手册提炼：和声技法可与调性功能分离；剥除调性功能后，和弦仍可作为具有自身结构的音响单位被组织。</span></li><li id="ref-profile-profile-kizler_20c-p0016" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
 
 <div class="ocr-text">8二十世纪音乐的和声技法<br>
 认识，和声技法与调性并非同义词，因为，在剥除它们的调性功能之后，和弦<br>
@@ -176,7 +171,7 @@ Thomas）谈话时说：一个艺术家所能采取的最值得赞赏的定位�
 ![基泽勒《二十世纪音乐的和声技法》 PDF p.56（整页影印）](../assets/books/kizler_20c/p0056.jpg)
 
 <!-- MANUAL-REFS:p0056 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0056" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 · voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-kizler_20c-p0056-1-p0056" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-kizler_20c-p0056-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0056" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 / voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-kizler_20c-p0056-1-p0056" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-kizler_20c-p0056-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li></ul></div>
 
 <div class="ocr-text">48二十世纪音乐的和声技法<br>
 克劳德·德彪西：《前奏曲》第一册（1910)，《雪地足迹》，第24页<br>
@@ -201,7 +196,7 @@ expressifettendre<br>
 ![基泽勒《二十世纪音乐的和声技法》 PDF p.113（整页影印）](../assets/books/kizler_20c/p0113.jpg)
 
 <!-- MANUAL-REFS:p0113 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m04-p0113" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m04">手册案例 M04 · 多层材料：独立音集与声部连接</a><br><span class="ref-text">例D5｜梅西安《时间终结四重奏》第一乐章<br>原书要点：钢琴仪式性和弦具12音倾向，单簧管12音鸟鸣，大提琴奏C全音阶泛音，小提琴混合半音与全音；声部进行使非常规序进可接受。<br>机制：多层并置时，每层可拥有独立音集、节奏与音色；层间共同音或级进负责连接，统一性来自声部进行而非共同调性。<br>读谱：按乐器分层：钢琴看和弦对置、单簧管数12音、大提琴认全音阶、小提琴看半音加全音；再找层间共同音或级进。<br>用法：写多层音乐时，先给每层独立音集与节奏，再用共同音或级进连接；不必强迫各层共用一个调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m04-p0113" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m04">手册案例 M04 / 多层材料：独立音集与声部连接</a><br><span class="ref-text">例D5｜梅西安《时间终结四重奏》第一乐章<br>原书要点：钢琴仪式性和弦具12音倾向，单簧管12音鸟鸣，大提琴奏C全音阶泛音，小提琴混合半音与全音；声部进行使非常规序进可接受。<br>机制：多层并置时，每层可拥有独立音集、节奏与音色；层间共同音或级进负责连接，统一性由声部进行建立。<br>读谱：按乐器分层：钢琴看和弦对置、单簧管数12音、大提琴认全音阶、小提琴看半音加全音；再找层间共同音或级进。<br>用法：写多层音乐时，先给每层独立音集与节奏，再用共同音或级进连接；不必强迫各层共用一个调。</span></li></ul></div>
 
 <div class="ocr-text">D和弦序进105<br>
 单簧管（同样是如鸟鸣般）由全部12个音构成；大提琴用泛音演奏c<br>
@@ -231,7 +226,7 @@ Velle</div>
 ![基泽勒《二十世纪音乐的和声技法》 PDF p.118（整页影印）](../assets/books/kizler_20c/p0118.jpg)
 
 <!-- MANUAL-REFS:p0118 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-kizler_20c-p0118" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-kizler_20c-p0118" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
 
 <div class="ocr-text">110二十世纪音乐的和声技法<br>
 D.b各类模式<br>
@@ -274,7 +269,7 @@ prinzipien)划分出来的多种多样（事物的集合*）；它寻求普遍�
 ![基泽勒《二十世纪音乐的和声技法》 PDF p.151（整页影印）](../assets/books/kizler_20c/p0151.jpg)
 
 <!-- MANUAL-REFS:p0151 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-kizler_20c-p0151" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-kizler_20c-p0151" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
 
 <div class="ocr-text">E和弦的相互关联143<br>
 弦构成，而且也可由（在音高上相对应的)音型(Figurationen)组成。<br>
@@ -310,7 +305,7 @@ K.B.<br>
 ![基泽勒《二十世纪音乐的和声技法》 PDF p.202（整页影印）](../assets/books/kizler_20c/p0202.jpg)
 
 <!-- MANUAL-REFS:p0202 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-harmony-technique-survives-p0202" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-harmony-technique-survives">无调性与自由音高组织 · atonal.harmony-technique-survives</a><br><span class="ref-text">手册提炼：功能性和声的退场不等于和声技法死亡；二十世纪音乐继续以音高、音色、密度、音区与织体组织纵向关系。</span></li><li id="ref-profile-profile-kizler_20c-p0202" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-harmony-technique-survives-p0202" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-harmony-technique-survives">无调性与自由音高组织 / atonal.harmony-technique-survives</a><br><span class="ref-text">手册提炼：功能性和声退场后，和声技法继续以音高、音色、密度、音区与织体组织纵向关系。</span></li><li id="ref-profile-profile-kizler_20c-p0202" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 基泽勒</a><br><span class="ref-text">手册将本页列为《基泽勒》代表页；该书定位：从功能/非功能、和弦构造、和弦序进、音响场、中心音与微分音等角度梳理二十世纪和声技法。</span></li></ul></div>
 
 <div class="ocr-text">194二十世纪音乐的和声技法<br>
 G新和声技法与传统<br>

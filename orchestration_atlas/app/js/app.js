@@ -13,7 +13,7 @@
   const { BOOKS, BOOK_MAP, CLAIMS, CLAIM_MAP } = sourceData;
 
   const FAMILY_COLORS = {
-    string: "#2c6c68", woodwind: "#b36b32", brass: "#9b5a24", percussion: "#8b7d49", key: "#6f6292"
+    string: "var(--cyan-11)", woodwind: "var(--amber-11)", brass: "var(--tomato-11)", percussion: "var(--grass-11)", key: "var(--iris-11)"
   };
   const FAMILY_ORDER = ["string", "woodwind", "brass", "percussion", "key"];
   const FAMILY_LABELS = {
@@ -98,7 +98,7 @@
     document.querySelectorAll(".tab").forEach((button) => button.classList.toggle("active", button.dataset.tab === tabId));
     document.querySelectorAll(".tab-panel").forEach((panel) => panel.classList.toggle("active", panel.id === "panel-" + tabId));
     if (updateHash !== false) history.replaceState(null, "", "#" + tabId);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: "auto" });
     if (tabId === "map") {
       requestAnimationFrame(() => {
         drawMapEdges(NODES);
@@ -172,7 +172,7 @@
       if (!claim || !claim.citations.length) return "";
       const citation = claim.citations[0];
       return '<a href="' + citationHref(Object.assign({ claimId: claim.id }, citation)) + '" target="_blank" rel="noopener">' + escapeHTML(BOOK_MAP[citation.book].short) + " " + pageLabel(citation.pdfPage) + "</a>";
-    }).filter(Boolean).join(" · ");
+    }).filter(Boolean).join(" / ");
     document.getElementById("periodDetail").innerHTML =
       "<p>" + escapeHTML(period.summary) + "</p><p>" + period.changes.map((change) => escapeHTML(change)).join("；") + "。</p>" +
       '<p class="footnote">教材依据：' + sourceLinks + "</p>";
@@ -393,14 +393,14 @@
   function renderResult() {
     if (!analysis) return;
     document.getElementById("planTabs").innerHTML = analysis.plans.map((plan) =>
-      '<button class="plan-tab' + (plan.id === state.selectedPlan ? " active" : "") + '" type="button" data-plan="' + plan.id + '"><b>' + escapeHTML(plan.label) + "</b><small>" + plan.metrics.assignedInstruments + " 件乐器 · " + plan.metrics.warningCount + " 项警告</small></button>"
+      '<button class="plan-tab' + (plan.id === state.selectedPlan ? " active" : "") + '" type="button" data-plan="' + plan.id + '"><b>' + escapeHTML(plan.label) + "</b><small>" + plan.metrics.assignedInstruments + " 件乐器 / " + plan.metrics.warningCount + " 项警告</small></button>"
     ).join("");
     const plan = analysis.plans.find((item) => item.id === state.selectedPlan) || analysis.plans[0];
     renderMetrics(plan);
     renderRegisterMap(plan);
     renderDiagnostics(plan);
     renderAssignments(plan);
-    document.getElementById("planDescription").textContent = plan.description + (plan.manualLayerCount ? " · 手选层固定 " + plan.manualLayerCount + " 层" : "");
+    document.getElementById("planDescription").textContent = plan.description + (plan.manualLayerCount ? " / 手选层固定 " + plan.manualLayerCount + " 层" : "");
   }
 
   function renderMetrics(plan) {
@@ -421,27 +421,27 @@
     const xForMidi = (midi) => left + (midi - pitchLow) / (pitchHigh - pitchLow) * plotWidth;
     const parts = [];
     parts.push('<svg viewBox="0 0 ' + width + ' ' + height + '" role="img" aria-label="配器音区分布图">');
-    parts.push('<rect x="0" y="0" width="' + width + '" height="' + height + '" rx="10" fill="#fbf8f1"/>');
+    parts.push('<rect x="0" y="0" width="' + width + '" height="' + height + '" fill="var(--sand-1)"/>');
     for (let midi = 24; midi <= 108; midi += 12) {
       const x = xForMidi(midi);
-      parts.push('<line x1="' + x + '" y1="' + (top - 18) + '" x2="' + x + '" y2="' + (height - bottom + 8) + '" stroke="#e2dacd" stroke-width="1"/>');
-      parts.push('<text x="' + x + '" y="' + (top - 24) + '" text-anchor="middle" font-size="9" fill="#7d837f">' + engine.midiToName(midi) + "</text>");
+      parts.push('<line x1="' + x + '" y1="' + (top - 18) + '" x2="' + x + '" y2="' + (height - bottom + 8) + '" stroke="var(--sand-6)" stroke-width="0.5"/>');
+      parts.push('<text x="' + x + '" y="' + (top - 24) + '" text-anchor="middle" font-size="9" fill="var(--sand-11)">' + engine.midiToName(midi) + "</text>");
     }
-    parts.push('<line x1="' + left + '" y1="' + (height - bottom + 4) + '" x2="' + (width - right) + '" y2="' + (height - bottom + 4) + '" stroke="#cfc4b3"/>');
+    parts.push('<line x1="' + left + '" y1="' + (height - bottom + 4) + '" x2="' + (width - right) + '" y2="' + (height - bottom + 4) + '" stroke="var(--sand-7)" stroke-width="0.5"/>');
     plan.layers.forEach((layer, index) => {
       const y = top + index * rowHeight;
       const center = y + rowHeight * 0.42;
       const lowX = xForMidi(layer.range[0]);
       const highX = xForMidi(layer.range[1]);
-      parts.push('<text x="14" y="' + (center + 3) + '" font-size="10" font-weight="700" fill="#3f4d4a">' + escapeHTML(layer.roleLabel) + "</text>");
-      parts.push('<text x="14" y="' + (center + 16) + '" font-size="8" fill="#858b87">' + escapeHTML(layer.rangeLabel) + "</text>");
-      parts.push('<rect x="' + lowX + '" y="' + (center - 8) + '" width="' + Math.max(5, highX - lowX) + '" height="17" rx="7" fill="#e8dfd1" opacity=".9"/>');
+      parts.push('<text x="14" y="' + (center + 3) + '" font-size="10" font-weight="700" fill="var(--sand-12)">' + escapeHTML(layer.roleLabel) + "</text>");
+      parts.push('<text x="14" y="' + (center + 16) + '" font-size="8" fill="var(--sand-11)">' + escapeHTML(layer.rangeLabel) + "</text>");
+      parts.push('<rect x="' + lowX + '" y="' + (center - 8) + '" width="' + Math.max(5, highX - lowX) + '" height="17" fill="var(--sand-3)"/>');
       layer.instruments.forEach((assignment, assignmentIndex) => {
         if (assignment.soundingLow == null) return;
         const middle = Math.max(pitchLow, Math.min(pitchHigh, (assignment.soundingLow + assignment.soundingHigh) / 2));
         const x = xForMidi(middle);
-        const color = FAMILY_COLORS[assignment.family] || "#777";
-        parts.push('<circle cx="' + x + '" cy="' + center + '" r="5.5" fill="' + color + '" stroke="#fffdf7" stroke-width="1.6"><title>' + escapeHTML(assignment.instrument + " · " + assignment.familyLabel) + "</title></circle>");
+        const color = FAMILY_COLORS[assignment.family] || "var(--sand-9)";
+        parts.push('<circle cx="' + x + '" cy="' + center + '" r="5.5" fill="' + color + '" stroke="var(--sand-1)" stroke-width="0.5"><title>' + escapeHTML(assignment.instrument + " / " + assignment.familyLabel) + "</title></circle>");
         if (layer.instruments.length <= 3) {
           parts.push('<text x="' + (x + 8) + '" y="' + (center - 8 + assignmentIndex * 2) + '" font-size="8" fill="' + color + '">' + escapeHTML(INSTRUMENT_MAP[assignment.instrumentId]?.short || "") + "</text>");
         }
@@ -451,7 +451,7 @@
     let legendX = left;
     Object.entries({ string: "弦乐", woodwind: "木管", brass: "铜管", percussion: "打击乐", key: "竖琴/键盘" }).forEach(([family, label]) => {
       parts.push('<circle cx="' + legendX + '" cy="' + legendY + '" r="4" fill="' + FAMILY_COLORS[family] + '"/>');
-      parts.push('<text x="' + (legendX + 8) + '" y="' + (legendY + 3) + '" font-size="9" fill="#707975">' + label + "</text>");
+      parts.push('<text x="' + (legendX + 8) + '" y="' + (legendY + 3) + '" font-size="9" fill="var(--sand-11)">' + label + "</text>");
       legendX += 68;
     });
     parts.push("</svg>");
@@ -475,16 +475,16 @@
     return '<details class="candidate-details"><summary>评分与备选</summary>' +
       '<div class="feature-grid"><span>舒适音区<b>' + pct(features.comfort) + '</b></span><span>角色适配<b>' + pct(features.roleFit) + '</b></span><span>力度余量<b>' + pct(features.dynamicFit) + '</b></span><span>敏捷度<b>' + pct(features.agilityFit) + '</b></span><span>持续力<b>' + pct(features.sustainFit) + '</b></span><span>掩蔽惩罚<b>' + pct(features.maskingPenalty) + '</b></span></div>' +
       (alternatives ? '<div class="candidate-list"><b>同层备选</b><ol>' + alternatives + '</ol></div>' : '') +
-      '<p class="score-note">' + (assignment.manual ? "手选乐器不参与自动排名；这些指标只用于核对音区、角色与持续能力。" : "相对分只比较同一结构层内的候选，表示相对适配度。") + '</p></details>';
+      '</details>';
   }
 
   function renderAssignments(plan) {
     document.getElementById("assignments").innerHTML = plan.layers.map((layer) => {
       const chips = layer.instruments.map((assignment) => {
-        const shift = assignment.octaveShift ? " · " + (assignment.octaveShift > 0 ? "+" : "") + assignment.octaveShift + " 半音" : "";
+        const shift = assignment.octaveShift ? " / " + (assignment.octaveShift > 0 ? "+" : "") + assignment.octaveShift + " 半音" : "";
         return '<div class="instrument-chip ' + layer.role + (assignment.manual ? " manual" : "") + '"><b>' + escapeHTML(assignment.instrument) + "</b><span>" + escapeHTML(assignment.familyLabel + shift) + "</span><span>" + escapeHTML(assignment.reason) + "</span>" + assignmentDetails(assignment) + "</div>";
       }).join("") || '<span class="muted">没有可用乐器</span>';
-      return '<div class="assignment-row"><div class="assignment-label"><b>' + escapeHTML(layer.roleLabel) + "</b><span>" + escapeHTML(layer.rangeLabel + " · " + layer.dynamic + " · P" + layer.priority) + "</span><span>" + escapeHTML(layer.doubling) + "</span></div><div class=\"assignment-instruments\">" + chips + "</div></div>";
+      return '<div class="assignment-row"><div class="assignment-label"><b>' + escapeHTML(layer.roleLabel) + "</b><span>" + escapeHTML(layer.rangeLabel + " / " + layer.dynamic + " / P" + layer.priority) + "</span><span>" + escapeHTML(layer.doubling) + "</span></div><div class=\"assignment-instruments\">" + chips + "</div></div>";
     }).join("");
   }
 
@@ -664,8 +664,8 @@
     renderTechniques();
     const card = document.querySelector('[data-technique-card="' + mechanismId + '"]');
     if (card) {
-      card.scrollIntoView({ behavior: "smooth", block: "center" });
-      card.style.outline = "2px solid #bb5d2b";
+      card.scrollIntoView({ block: "center" });
+      card.style.outline = "0.5px solid var(--amber-8)";
       setTimeout(() => { card.style.outline = ""; }, 1800);
     }
   }
@@ -739,7 +739,7 @@
     list.innerHTML = '<button class="book-button' + (state.selectedBook === "all" ? " active" : "") + '" type="button" data-book="all"><b>全部教材</b><span>按论点浏览</span></button>' +
       BOOKS.map((book) => {
         const count = CLAIMS.filter((claim) => claim.citations.some((citation) => citation.book === book.id)).length;
-        return '<button class="book-button' + (state.selectedBook === book.id ? " active" : "") + '" type="button" data-book="' + book.id + '"><b>' + escapeHTML(book.short) + "</b><span>" + escapeHTML(book.role) + " · " + count + " 条依据</span></button>";
+        return '<button class="book-button' + (state.selectedBook === book.id ? " active" : "") + '" type="button" data-book="' + book.id + '"><b>' + escapeHTML(book.short) + "</b><span>" + escapeHTML(book.role) + " / " + count + " 条依据</span></button>";
       }).join("");
     list.querySelectorAll("[data-book]").forEach((button) => {
       button.addEventListener("click", () => {
@@ -760,7 +760,7 @@
         claim.citations.map((citation) => {
           const book = BOOK_MAP[citation.book];
           const linkedCitation = Object.assign({ claimId: claim.id }, citation);
-          return '<div class="citation"><blockquote>“' + escapeHTML(citation.quote) + '”</blockquote><div class="citation-links"><a href="' + citationHref(linkedCitation) + '" target="_blank" rel="noopener">' + escapeHTML(book.short) + " · " + pageLabel(citation.pdfPage) + (citation.printedPage ? "（印刷 p." + citation.printedPage + "）" : "") + '</a><a href="' + pdfHref(citation.book, citation.pdfPage) + '" target="_blank" rel="noopener">打开原 PDF</a><span class="muted">' + escapeHTML(citation.chapter) + '</span></div><details class="citation-preview"><summary>查看局部影印</summary><a href="' + citationHref(linkedCitation) + '" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="' + snippetHref(linkedCitation) + '" alt="' + escapeHTML(book.short + " PDF p." + citation.pdfPage + " 局部影印") + '"></a></details></div>';
+          return '<div class="citation"><blockquote>“' + escapeHTML(citation.quote) + '”</blockquote><div class="citation-links"><a href="' + citationHref(linkedCitation) + '" target="_blank" rel="noopener">' + escapeHTML(book.short) + " / " + pageLabel(citation.pdfPage) + (citation.printedPage ? "（印刷 p." + citation.printedPage + "）" : "") + '</a><a href="' + pdfHref(citation.book, citation.pdfPage) + '" target="_blank" rel="noopener">打开原 PDF</a><span class="muted">' + escapeHTML(citation.chapter) + '</span></div><details class="citation-preview"><summary>查看局部影印</summary><a href="' + citationHref(linkedCitation) + '" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="' + snippetHref(linkedCitation) + '" alt="' + escapeHTML(book.short + " PDF p." + citation.pdfPage + " 局部影印") + '"></a></details></div>';
         }).join("") + "</article>";
     }).join("");
   }
@@ -777,7 +777,7 @@
 
   function initFooter() {
     const complete = CLAIMS.filter((claim) => claim.category !== "pending").length;
-    document.getElementById("footerMeta").textContent = CLAIMS.length + " 条论点 · " + complete + " 条已有教材原文 · 7 册 / 4 部教材";
+    document.getElementById("footerMeta").textContent = CLAIMS.length + " 条论点 / " + complete + " 条已有教材原文 / 7 册 / 4 部教材";
   }
 
   function init() {

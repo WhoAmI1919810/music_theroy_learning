@@ -1,12 +1,10 @@
-# 对位法（第一册）·分类对位法 · 教材原页
+# 对位法（第一册）：分类对位法 / 教材原页
 
-杨勇 · 5 个已引用页 · PDF 物理页码
-
-> OCR 仅用于检索；谱例与临时记号以扫描图为准。
+杨勇 / 5 个引用页 / PDF 物理页码
 
 ## PDF 第 12 页
 
-![对位法（第一册）·分类对位法 p.12](../assets/books/yang_species/p0012.jpg)
+![对位法（第一册）：分类对位法 p.12](../assets/books/yang_species/p0012.jpg)
 
 ### OCR
 
@@ -40,7 +38,7 @@
 <a id="claim-hist.style-system"></a>
 ### 对位规则依附于当时的调式与和声语言
 
-分类对位不是超历史的自然法。文艺复兴调式、巴洛克大小调与二十世纪音高组织，会改变什么算协和、什么算必须解决的 dissonance。
+分类对位受历史语法约束。文艺复兴调式、巴洛克大小调与二十世纪音高组织，会改变什么算协和、什么算必须解决的 dissonance。
 
 > “任何一个时期的对位风格都基于该时期的调式与和声语言。”
 
@@ -48,7 +46,7 @@
 
 ## PDF 第 20 页
 
-![对位法（第一册）·分类对位法 p.20](../assets/books/yang_species/p0020.jpg)
+![对位法（第一册）：分类对位法 p.20](../assets/books/yang_species/p0020.jpg)
 
 ### OCR
 
@@ -97,7 +95,7 @@ C.F.
 
 ## PDF 第 25 页
 
-![对位法（第一册）·分类对位法 p.25](../assets/books/yang_species/p0025.jpg)
+![对位法（第一册）：分类对位法 p.25](../assets/books/yang_species/p0025.jpg)
 
 ### OCR
 
@@ -138,7 +136,7 @@ C.F.
 
 ## PDF 第 30 页
 
-![对位法（第一册）·分类对位法 p.30](../assets/books/yang_species/p0030.jpg)
+![对位法（第一册）：分类对位法 p.30](../assets/books/yang_species/p0030.jpg)
 
 ### OCR
 
@@ -181,7 +179,7 @@ C.F
 
 ## PDF 第 39 页
 
-![对位法（第一册）·分类对位法 p.39](../assets/books/yang_species/p0039.jpg)
+![对位法（第一册）：分类对位法 p.39](../assets/books/yang_species/p0039.jpg)
 
 ### OCR
 

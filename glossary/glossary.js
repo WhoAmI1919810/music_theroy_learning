@@ -31,7 +31,7 @@
     sections.forEach(function (section) {
       section.hidden = !section.querySelector(".term-entry:not([hidden])");
     });
-    count.textContent = "显示 " + visible + " / " + entries.length + " 个词条";
+    count.textContent = visible === entries.length ? visible + " 条术语" : "匹配 " + visible + " 条术语";
   }
 
   filters.forEach(function (button) {

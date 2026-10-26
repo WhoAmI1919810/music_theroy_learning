@@ -237,7 +237,7 @@
     var scroll = element('div', 'mv-dag-scroll');
     var canvas = element('div', 'mv-dag-canvas');
     var prefix = 'mv-dag-' + (++arrowId);
-    var markerSet = arrowMarkers(prefix, { base: '#708ea9', active: '#efb45b', upstream: '#61c7bd', downstream: '#df8c7b' });
+    var markerSet = arrowMarkers(prefix, { base: 'var(--sand-8)', active: 'var(--amber-11)', upstream: 'var(--cyan-11)', downstream: 'var(--tomato-11)' });
     var svg = svgElement('svg', { class: 'mv-dag-svg', 'aria-hidden': 'true' });
     svg.appendChild(markerSet.defs);
     canvas.appendChild(svg);
@@ -353,7 +353,7 @@
       nodes.forEach(function (item) {
         (item.prerequisites || []).forEach(function (preId) {
           var path = pathBetween(svg, canvas, nodeEls[preId], nodeEls[item.id], {
-            className: 'mv-dag-edge', stroke: 'rgba(112,142,169,.42)', width: 1.25,
+            className: 'mv-dag-edge', stroke: 'var(--sand-7)', width: 1.25,
             marker: markerSet.ids.base
           });
           if (path) {
@@ -474,8 +474,8 @@
       var labels = scaleLabels(mode);
       var selected = new Set((mode.intervals || []).map(function (value) { return ((value % 12) + 12) % 12; }));
       var characteristics = new Set((mode.characteristic || []).map(function (value) { return ((value % 12) + 12) % 12; }));
-      svg.appendChild(svgElement('circle', { cx: center, cy: center, r: 146, fill: 'none', stroke: 'rgba(152,171,192,.15)', 'stroke-width': 1 }));
-      svg.appendChild(svgElement('circle', { cx: center, cy: center, r: 99, fill: 'none', stroke: 'rgba(152,171,192,.11)', 'stroke-width': 1 }));
+      svg.appendChild(svgElement('circle', { cx: center, cy: center, r: 146, fill: 'none', stroke: 'var(--sand-6)', 'stroke-width': 1 }));
+      svg.appendChild(svgElement('circle', { cx: center, cy: center, r: 99, fill: 'none', stroke: 'var(--sand-6)', 'stroke-width': 1 }));
       var points = [];
       for (var index = 0; index < 12; index += 1) {
         var angle = (-90 + index * 30) * Math.PI / 180;
@@ -492,7 +492,7 @@
         label.textContent = labels[index] || chromatic[index];
         var text = svgElement('text', {
           x: lx.toFixed(1), y: (ly + 4).toFixed(1), 'text-anchor': 'middle',
-          fill: isScale ? '#f4d8a8' : '#6f8399', 'font-size': isCharacteristic ? 14 : 12,
+          fill: isScale ? 'var(--amber-12)' : 'var(--sand-11)', 'font-size': isCharacteristic ? 14 : 12,
           'font-weight': isCharacteristic ? 700 : 500, 'font-family': 'Segoe UI, Microsoft YaHei, sans-serif'
         });
         text.textContent = labels[index] || chromatic[index];
@@ -501,26 +501,26 @@
         title.textContent = (labels[index] || chromatic[index]) + (isCharacteristic ? '（特征音）' : (isScale ? '（调式音级）' : '（调外音）'));
         var dot = svgElement('circle', {
           cx: x.toFixed(1), cy: y.toFixed(1), r: isCharacteristic ? 9 : (isScale ? 6.5 : 3.2),
-          fill: isCharacteristic ? '#df8c7b' : (isScale ? '#efb45b' : '#384b60'),
-          stroke: isCharacteristic ? 'rgba(255,255,255,.35)' : 'none', 'stroke-width': 1
+          fill: isCharacteristic ? 'var(--tomato-9)' : (isScale ? 'var(--amber-9)' : 'var(--sand-7)'),
+          stroke: isCharacteristic ? 'var(--sand-1)' : 'none', 'stroke-width': 1
         });
         dot.appendChild(title);
         svg.appendChild(dot);
       }
       if (points.length > 1) {
         svg.appendChild(svgElement('polygon', {
-          points: points.join(' '), fill: 'rgba(239,180,91,.075)', stroke: 'rgba(239,180,91,.5)',
+          points: points.join(' '), fill: 'var(--amber-3)', stroke: 'var(--amber-8)',
           'stroke-width': 1.8, 'stroke-linejoin': 'round'
         }));
       }
-      svg.appendChild(svgElement('circle', { cx: center, cy: center, r: 47, fill: 'rgba(13,23,35,.9)', stroke: 'rgba(239,180,91,.3)', 'stroke-width': 1 }));
+      svg.appendChild(svgElement('circle', { cx: center, cy: center, r: 47, fill: 'var(--theme-surface)', stroke: 'var(--amber-8)', 'stroke-width': 1 }));
       var centerText = svgElement('text', {
-        x: center, y: center - 4, 'text-anchor': 'middle', fill: '#fff',
+        x: center, y: center - 4, 'text-anchor': 'middle', fill: 'var(--theme-text)',
         'font-size': 20, 'font-weight': 700, 'font-family': 'Segoe UI, Microsoft YaHei, sans-serif'
       });
       centerText.textContent = 'C';
       var centerMode = svgElement('text', {
-        x: center, y: center + 17, 'text-anchor': 'middle', fill: '#efb45b',
+        x: center, y: center + 17, 'text-anchor': 'middle', fill: 'var(--amber-11)',
         'font-size': 10, 'font-family': 'Segoe UI, Microsoft YaHei, sans-serif'
       });
       centerMode.textContent = mode.short;
@@ -552,7 +552,7 @@
         var list = element('div', 'mv-triad-list');
         mode.triads.forEach(function (triad) {
           var row = element('div', 'mv-triad');
-          append(row, element('b', '', triad.roman + ' ' + triad.notes.join('·')), element('span', '', triad.functionLabel));
+          append(row, element('b', '', triad.roman + ' ' + triad.notes.join('–')), element('span', '', triad.functionLabel));
           list.appendChild(row);
         });
         info.appendChild(list);
@@ -627,7 +627,7 @@
     var select = element('select', 'mv-select');
     select.setAttribute('aria-label', '选择和弦图调式');
     modeActions.forEach(function (mode) {
-      var option = element('option', '', 'C · ' + mode.name);
+      var option = element('option', '', 'C / ' + mode.name);
       option.value = mode.id;
       select.appendChild(option);
     });
@@ -671,7 +671,7 @@
       if (String(target.category || '').indexOf('borrow') >= 0) title.appendChild(badge('借用/交替', 'warm'));
       var meta = element('p');
       meta.appendChild(element('strong', '', '当前：'));
-      meta.appendChild(document.createTextNode('C ' + mode.name + ' 的 ' + chord.roman + '（' + chord.notes.join('·') + '）'));
+      meta.appendChild(document.createTextNode('C ' + mode.name + ' 的 ' + chord.roman + '（' + chord.notes.join('–') + '）'));
       var targetLine = element('p');
       targetLine.appendChild(element('strong', '', '目标：'));
       targetLine.appendChild(document.createTextNode(target.tonic + ' ' + modeName(target.modeId) + ' 的 ' + target.roman +
@@ -688,7 +688,7 @@
       pivotLink.href = '#claim-pivot-common-chord';
       var confirmLink = element('a', '', '转调确认依据');
       confirmLink.href = '#claim-modulation-confirmation';
-      append(links, pivotLink, document.createTextNode(' · '), confirmLink);
+      append(links, pivotLink, document.createTextNode(' / '), confirmLink);
       detail.appendChild(links);
       var targetMode = modeActions.find(function (candidate) { return candidate.id === target.modeId; });
       if (targetMode) {
@@ -701,20 +701,20 @@
 
     function drawGraph(stageNode, currentNode, nextButtons, targetButtons) {
       var prefix = 'mv-chord-' + (++arrowId);
-      var markers = arrowMarkers(prefix, { next: '#efb45b', target: '#61c7bd' });
+      var markers = arrowMarkers(prefix, { next: 'var(--amber-11)', target: 'var(--cyan-11)' });
       var svg = svgElement('svg', { class: 'mv-graph-svg', 'aria-hidden': 'true' });
       svg.appendChild(markers.defs);
       stageNode.insertBefore(svg, stageNode.firstChild);
       sizeSvg(svg, stageNode);
       nextButtons.forEach(function (button) {
         pathBetween(svg, stageNode, currentNode, button, {
-          className: 'mv-graph-edge is-next', stroke: '#efb45b', width: 1.8, opacity: 0.82,
+          className: 'mv-graph-edge is-next', stroke: 'var(--amber-11)', width: 1.8, opacity: 0.82,
           marker: markers.ids.next
         });
       });
       targetButtons.forEach(function (button) {
         pathBetween(svg, stageNode, currentNode, button, {
-          className: 'mv-graph-edge is-target', stroke: '#61c7bd', width: 1.45,
+          className: 'mv-graph-edge is-target', stroke: 'var(--cyan-11)', width: 1.45,
           dash: '5 5', opacity: 0.82, marker: markers.ids.target
         });
       });
@@ -735,8 +735,8 @@
       var currentNode = element('div', 'mv-graph-node is-current');
       append(currentNode,
         element('span', 'mv-node-roman', chord.roman),
-        element('span', 'mv-node-notes', chord.notes.join(' · ')),
-        element('span', 'mv-node-meta', 'C ' + mode.name + ' · ' + chord.functionLabel));
+        element('span', 'mv-node-notes', chord.notes.join(' / ')),
+        element('span', 'mv-node-meta', 'C ' + mode.name + ' / ' + chord.functionLabel));
       currentRow.appendChild(currentNode);
       stage.appendChild(currentRow);
       var nextButtons = [];
@@ -749,8 +749,8 @@
         button.type = 'button';
         append(button,
           element('span', 'mv-node-roman', next.roman),
-          element('span', 'mv-node-notes', (next.notes || []).join(' · ')),
-          element('span', 'mv-node-meta', (next.reason || '程序候选') + (next.score != null ? ' · 得分 ' + Number(next.score).toFixed(2) : '')));
+          element('span', 'mv-node-notes', (next.notes || []).join(' / ')),
+          element('span', 'mv-node-meta', (next.reason || '程序候选') + (next.score != null ? ' / 得分 ' + Number(next.score).toFixed(2) : '')));
         button.addEventListener('click', function () { renderGraph(mode.id, next.roman); });
         nextButtons.push(button);
         nextGrid.appendChild(button);
@@ -768,7 +768,7 @@
         append(button,
           element('span', 'mv-node-roman', target.roman),
           element('span', 'mv-node-notes', target.tonic + ' ' + modeName(target.modeId)),
-          element('span', 'mv-node-meta', (target.isPivot ? '中介 · ' : '') + target.function));
+          element('span', 'mv-node-meta', (target.isPivot ? '中介 / ' : '') + target.function));
         button.addEventListener('click', function () {
           targetButtons.forEach(function (candidate) { candidate.classList.remove('is-selected'); });
           button.classList.add('is-selected');
@@ -805,7 +805,7 @@
         button.setAttribute('aria-pressed', 'false');
         append(button,
           element('b', '', chord.roman),
-          element('span', '', chord.notes.join(' · ')),
+          element('span', '', chord.notes.join(' / ')),
           element('span', '', chord.functionLabel));
         button.addEventListener('click', function () { renderGraph(mode.id, chord.roman); });
         railButtons[chord.roman] = button;
@@ -844,17 +844,17 @@
   }
 
   var RELATION_META = {
-    near: { short: '近关系', color: '#61c7bd', note: '调号与功能都接近' },
-    relative: { short: '关系调', color: '#8399d4', note: '共享同一音阶集合' },
-    parallel: { short: '同主音', color: '#efb45b', note: '主音不变，改变调式' },
-    medium: { short: '中关系', color: '#df8c7b', note: '调号较远，但仍有共同和弦' },
-    common: { short: '共同音多', color: '#9fc47a', note: '音阶重叠多，但功能关系较松' },
-    chromatic: { short: '色彩关系', color: '#b8a6ff', note: '三度或半音色彩，中介较少' },
-    distant: { short: '远关系', color: '#9aa8b8', note: '共同音和共同和弦都很少' }
+    near: { short: '近关系', color: 'var(--cyan-11)', note: '调号与功能都接近' },
+    relative: { short: '关系调', color: 'var(--blue-11)', note: '共享同一音阶集合' },
+    parallel: { short: '同主音', color: 'var(--amber-11)', note: '主音不变，改变调式' },
+    medium: { short: '中关系', color: 'var(--tomato-11)', note: '调号较远，但仍有共同和弦' },
+    common: { short: '共同音多', color: 'var(--grass-11)', note: '音阶重叠多，但功能关系较松' },
+    chromatic: { short: '色彩关系', color: 'var(--iris-11)', note: '三度或半音色彩，中介较少' },
+    distant: { short: '远关系', color: 'var(--sand-11)', note: '共同音和共同和弦都很少' }
   };
 
   function relationMeta(type) {
-    return RELATION_META[type] || { short: type || '关系待定', color: '#9aa8b8', note: '按音集与调号计算' };
+    return RELATION_META[type] || { short: type || '关系待定', color: 'var(--sand-11)', note: '按音集与调号计算' };
   }
 
   function renderRoutes() {
@@ -934,7 +934,7 @@
       button.type = 'button';
       button.setAttribute('aria-pressed', type === 'all' ? 'true' : 'false');
       append(button, element('span', '', label), element('b', '', count));
-      button.style.setProperty('--mv-relation-color', type === 'all' ? '#efb45b' : relationMeta(type).color);
+      button.style.setProperty('--mv-relation-color', type === 'all' ? 'var(--amber-11)' : relationMeta(type).color);
       button.addEventListener('click', function () { applyFilter(type); });
       filterButtons.push({ type: type, node: button });
       filterBar.appendChild(button);
@@ -1068,7 +1068,7 @@
         node.setAttribute('role', 'listitem');
         append(node,
           element('b', '', step.roman || '—'),
-          element('span', 'mv-route-step-notes', (step.notes || []).join(' · ')),
+          element('span', 'mv-route-step-notes', (step.notes || []).join(' / ')),
           element('small', '', step.key || step.function || ''));
         if (isPivot && step.sourceRoman && step.targetRoman) {
           node.appendChild(element('small', 'mv-route-pivot-label', step.sourceRoman + ' → ' + step.targetRoman));

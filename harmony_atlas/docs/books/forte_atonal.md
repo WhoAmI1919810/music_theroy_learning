@@ -1,15 +1,10 @@
 # 福特《无调性音乐的结构》
 
 > **PDF 文件**：`福特《无调性音乐的结构》.pdf`  
-> **物理页数**：275（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.972  
-> **字符数**：156610
+> **总页数**：275  
+> **引用页**：10
 
-本文件收录**理论手册实际引用的 10 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.10](#p0010) · [p.15](#p0015) · [p.25](#p0025) · [p.28](#p0028) · [p.35](#p0035) · [p.36](#p0036) · [p.47](#p0047) · [p.95](#p0095) · [p.108](#p0108) · [p.109](#p0109)
+**快速跳页**：[p.10](#p0010) [p.15](#p0015) [p.25](#p0025) [p.28](#p0028) [p.35](#p0035) [p.36](#p0036) [p.47](#p0047) [p.95](#p0095) [p.108](#p0108) [p.109](#p0109)
 
 ---
 
@@ -20,7 +15,7 @@
 ![福特《无调性音乐的结构》 PDF p.10（整页影印）](../assets/books/forte_atonal/p0010.jpg)
 
 <!-- MANUAL-REFS:p0010 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-definition-p0010" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-definition">无调性与自由音高组织 · atonal.definition</a><br><span class="ref-text">手册提炼：无调性避免形成任何调中心；音高、音程、和弦与节奏关系仍需组织，只是功能进行不再承担调性结构。</span></li><li id="ref-profile-profile-forte_atonal-p0010" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-definition-p0010" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-definition">无调性与自由音高组织 / atonal.definition</a><br><span class="ref-text">手册提炼：无调性避免形成任何调中心；音高、音程、和弦与节奏关系仍需组织，只是功能进行不再承担调性结构。</span></li><li id="ref-profile-profile-forte_atonal-p0010" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
 
 <div class="ocr-text">上篇音级集合及其关系<br>
 1.0音高结合<br>
@@ -38,7 +33,7 @@ Schoenberg,“GeorgeLieder”Op.15/1</div>
 ![福特《无调性音乐的结构》 PDF p.15（整页影印）](../assets/books/forte_atonal/p0015.jpg)
 
 <!-- MANUAL-REFS:p0015 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m05-p0015" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m05">手册案例 M05 · 移位相等：集合的音程不变量</a><br><span class="ref-text">例5｜韦伯恩《弦乐四重奏五章》Op.5/5<br>原书要点：集合 A [2,3,7,8,9] 与 B [0,1,5,6,7] 用来演示移位相等；书内脚注称反行，但按整数直接核对，B=T10(A)。<br>机制：移位只改变集合的绝对音高，不改变内部音程与音程向量；A 与 B 若相差固定整数，就属于同一集合类的不同移位。<br>读谱：把两集合都写成整数，逐项核对 B 的每个数是否等于 A 加 10；不要被音名、八度或书中“反行”字样带偏。<br>用法：分析无调性片段时，先算移位 Tn 与原型，再谈音区、配器造成的听感差异；同一集合不等于同一效果。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m05-p0015" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m05">手册案例 M05 / 移位相等：集合的音程不变量</a><br><span class="ref-text">例5｜韦伯恩《弦乐四重奏五章》Op.5/5<br>原书要点：集合 A [2,3,7,8,9] 与 B [0,1,5,6,7] 用来演示移位相等；书内脚注称反行，但按整数直接核对，B=T10(A)。<br>机制：移位只改变集合的绝对音高，不改变内部音程与音程向量；A 与 B 若相差固定整数，就属于同一集合类的不同移位。<br>读谱：把两集合都写成整数，逐项核对 B 的每个数是否等于 A 加 10；不要被音名、八度或书中“反行”字样带偏。<br>用法：分析无调性片段时，先算移位 Tn 与原型，再谈音区、配器造成的听感差异；同一集合可在不同音区与配器下产生不同效果。</span></li></ul></div>
 
 <div class="ocr-text">无调性音乐的结构<br>
 此处，按条件1来看，Ao和A3为标准序①。按照条件2来看，便选择<br>
@@ -78,7 +73,7 @@ B:[0, 1, 5, 6, 7]<br>
 ![福特《无调性音乐的结构》 PDF p.25（整页影印）](../assets/books/forte_atonal/p0025.jpg)
 
 <!-- MANUAL-REFS:p0025 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-set-theory-normal-form-p0025" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-set-theory-normal-form">音级集合与集合类 · set-theory.normal-form</a><br><span class="ref-text">手册提炼：音级集合的标准型是集合在一个八度内最紧凑的升序排列，是计算基本形与集合类的起点。</span></li><li id="ref-claim-set-theory-mod-12-p0025" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-set-theory-mod-12">音级集合与集合类 · set-theory.mod-12</a><br><span class="ref-text">手册提炼：后调性音高运算以 12 为模；移位、倒影、补集与音程向量都建立在这一等价关系上。</span></li><li id="ref-profile-profile-forte_atonal-p0025" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-set-theory-normal-form-p0025" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-set-theory-normal-form">音级集合与集合类 / set-theory.normal-form</a><br><span class="ref-text">手册提炼：音级集合的标准型是集合在一个八度内最紧凑的升序排列，是计算基本形与集合类的起点。</span></li><li id="ref-claim-set-theory-mod-12-p0025" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-set-theory-mod-12">音级集合与集合类 / set-theory.mod-12</a><br><span class="ref-text">手册提炼：后调性音高运算以 12 为模；移位、倒影、补集与音程向量都建立在这一等价关系上。</span></li><li id="ref-profile-profile-forte_atonal-p0025" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
 
 <div class="ocr-text">无调性音乐的结构<br>
 新的标准序<br>
@@ -123,7 +118,7 @@ E: [3, 6, 9, 10] F: [1, 2,5, 8]<br>
 ![福特《无调性音乐的结构》 PDF p.28（整页影印）](../assets/books/forte_atonal/p0028.jpg)
 
 <!-- MANUAL-REFS:p0028 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-forte_atonal-p0028" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-forte_atonal-p0028" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
 
 <div class="ocr-text">上篇音级集合及其关系<br>
 样一个个地计算下去直到ic6出现的总数写下为止。例如，例12中的<br>
@@ -169,7 +164,7 @@ E: [3, 6, 9, 10] F: [1, 2,5, 8]<br>
 ![福特《无调性音乐的结构》 PDF p.35（整页影印）](../assets/books/forte_atonal/p0035.jpg)
 
 <!-- MANUAL-REFS:p0035 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-set-theory-z-relation-p0035" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-set-theory-z-relation">音级集合与集合类 · set-theory.z-relation</a><br><span class="ref-text">手册提炼：相同音程向量不保证集合等价；4-Z15 与 4-Z29 向量同为 [111111]，却是不同原型，因此向量只能描述音程含量而不能替代集合身份。</span></li><li id="ref-profile-profile-forte_atonal-p0035" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-set-theory-z-relation-p0035" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-set-theory-z-relation">音级集合与集合类 / set-theory.z-relation</a><br><span class="ref-text">手册提炼：相同音程向量不保证集合等价；4-Z15 与 4-Z29 向量同为 [111111]，却是不同原型，因此向量只能描述音程含量而不能替代集合身份。</span></li><li id="ref-profile-profile-forte_atonal-p0035" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
 
 <div class="ocr-text">无调性音乐的结构<br>
 1.9向量相同的不相等音级集合<br>
@@ -212,7 +207,7 @@ E: [3, 6, 9, 10] F: [1, 2,5, 8]<br>
 ![福特《无调性音乐的结构》 PDF p.36（整页影印）](../assets/books/forte_atonal/p0036.jpg)
 
 <!-- MANUAL-REFS:p0036 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m06-p0036" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m06">手册案例 M06 · Z 关系：不同集合，相同音程向量</a><br><span class="ref-text">例21｜韦伯恩《三首小品》Op.11/1<br>原书要点：6-Z10 的 Z 对应 6-Z39 为 B 与 D 的并集；Z 关系使五个构造连成连锁型。<br>机制：Z 关系指两个集合互不包含，却具有相同音程向量；它们音高内容不同，但内部音程分布一致，可形成远层联系。<br>读谱：先列 A、B、C、D、E 的集合与 Z 标记；验证 B 与 D 的并集是否得到 6-Z39，再看它们在谱面上的位置与音区。<br>用法：需要统一而不重复的集合网络时，可用 Z 对或并集建立远层联系；音程向量负责统一，具体音高与音区负责变化。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m06-p0036" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m06">手册案例 M06 / Z 关系：不同集合，相同音程向量</a><br><span class="ref-text">例21｜韦伯恩《三首小品》Op.11/1<br>原书要点：6-Z10 的 Z 对应 6-Z39 为 B 与 D 的并集；Z 关系使五个构造连成连锁型。<br>机制：Z 关系指两个集合互不包含，却具有相同音程向量；它们音高内容不同，但内部音程分布一致，可形成远层联系。<br>读谱：先列 A、B、C、D、E 的集合与 Z 标记；验证 B 与 D 的并集是否得到 6-Z39，再看它们在谱面上的位置与音区。<br>用法：需要统一而不重复的集合网络时，可用 Z 对或并集建立远层联系；音程向量负责统一，具体音高与音区负责变化。</span></li></ul></div>
 
 <div class="ocr-text">上篇音级集合及其关系<br>
 为其特色：6-Z10/6-Z39与4-Z15/4-Z29。各集合的对应关系在例中用<br>
@@ -248,7 +243,7 @@ B或D中所有元素的集合。<br>
 ![福特《无调性音乐的结构》 PDF p.47（整页影印）](../assets/books/forte_atonal/p0047.jpg)
 
 <!-- MANUAL-REFS:p0047 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-forte_atonal-p0047" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-forte_atonal-p0047" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
 
 <div class="ocr-text">无调性音乐的结构<br>
 个t值的移位产生的不变音级的数目能够通过对向量项的观察来测<br>
@@ -294,7 +289,7 @@ t=5<br>
 ![福特《无调性音乐的结构》 PDF p.95（整页影印）](../assets/books/forte_atonal/p0095.jpg)
 
 <!-- MANUAL-REFS:p0095 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-forte_atonal-p0095" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-forte_atonal-p0095" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
 
 <div class="ocr-text">无调性音乐的结构<br>
 许明显的特性：它们必定是偶数，因为任何排列都有一个产生相同数<br>
@@ -335,7 +330,7 @@ bip4456(4种方法产生），1456（4种方法），1134（2种方法）。然�
 ![福特《无调性音乐的结构》 PDF p.108（整页影印）](../assets/books/forte_atonal/p0108.jpg)
 
 <!-- MANUAL-REFS:p0108 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-set-theory-segmentation-p0108" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-set-theory-segmentation">音级集合与集合类 · set-theory.segmentation</a><br><span class="ref-text">手册提炼：集合分析的起点是截段：先判断哪些音高事件属于同一分析单位；无调性作品缺少功能和声标签，因此截段更需要节奏、织体、音区等证据。</span></li><li id="ref-profile-profile-forte_atonal-p0108" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-set-theory-segmentation-p0108" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-set-theory-segmentation">音级集合与集合类 / set-theory.segmentation</a><br><span class="ref-text">手册提炼：集合分析的起点是截段：先判断哪些音高事件属于同一分析单位；无调性作品缺少功能和声标签，因此截段更需要节奏、织体、音区等证据。</span></li><li id="ref-profile-profile-forte_atonal-p0108" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
 
 <div class="ocr-text">上篇音级集合及其关系<br>
 7-22<br>
@@ -397,7 +392,7 @@ bip4456(4种方法产生），1456（4种方法），1134（2种方法）。然�
 ![福特《无调性音乐的结构》 PDF p.109（整页影印）](../assets/books/forte_atonal/p0109.jpg)
 
 <!-- MANUAL-REFS:p0109 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-deep-structure-p0109" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-deep-structure">无调性与自由音高组织 · atonal.deep-structure</a><br><span class="ref-text">手册提炼：无调性音乐仍有结构，只是结构由截段、集合关系与不变量等非功能关系承担；分析需重建这些关系。</span></li><li id="ref-profile-profile-forte_atonal-p0109" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-deep-structure-p0109" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-deep-structure">无调性与自由音高组织 / atonal.deep-structure</a><br><span class="ref-text">手册提炼：无调性音乐仍有结构，只是结构由截段、集合关系与不变量等非功能关系承担；分析需重建这些关系。</span></li><li id="ref-profile-profile-forte_atonal-p0109" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 福特</a><br><span class="ref-text">手册将本页列为《福特》代表页；该书定位：以音级集合、标准序/原型、音程向量、不变量、补集、截段与集合复合型分析无调性音乐。</span></li></ul></div>
 
 <div class="ocr-text">无调性音乐的结构<br>
 来表示作为传统意义上的一个单位的独立结构，比如，一个节奏明显<br>

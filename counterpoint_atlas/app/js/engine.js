@@ -1006,7 +1006,7 @@
     }
     const expositionEnd = alignToBar(cursor + 4);
     sections.push(makeSectionPlan("exposition", "呈示部", "exposition", 0, expositionEnd, {
-      summary: expositionEntries.map((entry) => entry.voice + " " + entry.form).join(" · "),
+      summary: expositionEntries.map((entry) => entry.voice + " " + entry.form).join(" / "),
       function: "建立主调与属调，让所有声部按主题/答题交替完成首次进入。",
       material: ["完整主题 T", (settings.answerType === "tonal" ? "守调答题 A" : "真实答题 A"), "第二进入起可加入固定对题 CS 候选"],
       entrySummary: expositionEntries.map((entry) => entry.voice + "：" + entry.form + "（第 " + entry.startBar + " 小节）").join("；"),
@@ -1102,7 +1102,7 @@
     }
     const strettoEnd = alignToBar(cursor + 4);
     sections.push(makeSectionPlan("stretto", "密接和应", "stretto", strettoStart, strettoEnd, {
-      summary: strettoEntries.map((entry) => entry.voice + " " + entry.form).join(" · ") + " · 间隔 " + strettoGap + " 拍",
+      summary: strettoEntries.map((entry) => entry.voice + " " + entry.form).join(" / ") + " / 间隔 " + strettoGap + " 拍",
       function: "让主题在尚未结束时再次进入，用重叠制造密度并收紧结构。",
       material: ["主题头/完整主题", "答题", "密接窗口内的自由对位"],
       entrySummary: strettoEntries.map((entry) => entry.voice + "：" + entry.form + "（第 " + entry.startBar + " 小节，间隔 " + strettoGap + " 拍）").join("；"),
@@ -1201,7 +1201,7 @@
       range: "—"
     });
     sections.push(makeSectionPlan("coda", "尾声", "coda", codaStart, codaEnd, {
-      summary: "主调终止 · 1 小节",
+      summary: "主调终止 / 1 小节",
       function: "用终止、持续音解决或紧接余波结束全曲。",
       material: ["主调终止式", "主题头短引用（可选）"],
       entrySummary: "全声部：主调终止",

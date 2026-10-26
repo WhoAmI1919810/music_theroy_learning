@@ -55,7 +55,7 @@ def pdf_href(book_id, page):
     return '/pdf/%s#page=%d' % (book_id, int(page))
 
 
-def source_links(claim, separator=' · '):
+def source_links(claim, separator=' / '):
     links = []
     for citation in claim.get('citations', []):
         book = BOOK_MAP[citation['book']]
@@ -130,7 +130,7 @@ def mechanisms_markdown():
                 links.append('[%s PDF p.%s](%s)' % (
                     book['short'], citation['pdfPage'],
                     archive_href(citation['book'], citation['pdfPage'], claim['id'])))
-            lines.append('- **教材**：' + ' · '.join(links))
+            lines.append('- **教材**：' + ' / '.join(links))
         else:
             lines.append('- **教材**：待补关键页原文。')
         lines.append('')
@@ -308,21 +308,21 @@ def markdown_to_html(markdown):
 
 
 MANUAL_CSS = r'''
-:root{--bg:#ece7dc;--paper:#fffdf8;--ink:#172123;--muted:#66716d;--line:#d5cbbb;--accent:#bb5d2b;--teal:#2c6c68;--wash:#f5f0e6}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Serif SC","Source Han Serif SC","Songti SC",serif}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.manual-layout{display:grid;grid-template-columns:250px minmax(0,900px);gap:26px;max-width:1240px;margin:0 auto;padding:28px}
-.manual-nav{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow:auto;background:transparent;border:0;border-right:1px solid var(--line);border-radius:0;padding:18px 18px 18px 0;font:12px/1.5 "Noto Sans SC","Microsoft YaHei",sans-serif}
-.manual-nav b{display:block;font-size:16px;margin-bottom:5px}.manual-nav .meta{color:var(--muted);font-size:10px;margin-bottom:12px}.manual-nav a{display:block;padding:3px 5px;border-radius:5px;color:#4f5c58}.manual-nav a:hover{background:var(--wash);text-decoration:none}.manual-nav .app-link{margin-top:12px;padding:7px 9px;background:var(--accent);color:white;text-align:center;border-radius:7px}
-main{min-width:0;background:transparent;border:0;border-radius:0;padding:44px 0 72px;box-shadow:none}
-h1,h2,h3,h4{font-family:"Noto Sans SC","Source Han Sans SC","Microsoft YaHei",sans-serif;line-height:1.38}h1{margin:0 0 20px;font-size:34px;letter-spacing:-.02em}h2{font-size:25px;margin:48px 0 14px;padding-top:12px;border-top:1px solid var(--line)}h3{font-size:19px;margin:28px 0 10px;color:#304441}h4{font-size:15px;margin:20px 0 6px;color:var(--accent)}
-p{margin:10px 0}.lead{font-size:18px;color:#465450}blockquote{margin:18px 0;padding:10px 0 10px 16px;border-left:3px solid var(--accent);background:transparent;color:#52605c;font-size:14px}
-main img{display:block;max-width:100%;height:auto;margin:16px 0 6px;border:1px solid var(--line);border-radius:10px;background:white}
-code{padding:1px 5px;border-radius:4px;background:#ece6da;font:13px ui-monospace,Consolas,monospace}hr{border:0;border-top:1px solid var(--line);margin:26px 0}
-ul,ol{padding-left:24px}li{margin:5px 0}.table-wrap{overflow:auto;margin:16px 0}table{width:100%;border-collapse:collapse;font:12px/1.6 "Noto Sans SC","Microsoft YaHei",sans-serif}th,td{border-bottom:1px solid var(--line);padding:8px 9px;text-align:left;vertical-align:top}th{background:var(--wash);color:#4b3c2c;font-weight:700}tr:hover td{background:#fcfaf4}
-.callout{border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0 0;background:transparent;margin:14px 0}.mechanism-anchor{scroll-margin-top:20px}
-@media(max-width:860px){.manual-layout{display:block;padding:10px}.manual-nav{position:relative;top:0;max-height:none;margin-bottom:10px;padding:0 0 12px;border-right:0;border-bottom:1px solid var(--line)}main{padding:25px 0 50px;border-radius:0}h1{font-size:27px}h2{font-size:22px}.table-wrap{margin-left:-4px;margin-right:-4px}}
-@media print{.manual-nav{display:none}.manual-layout{display:block;max-width:none;padding:0}main{border:0;box-shadow:none;padding:0}body{background:white}h2{page-break-after:avoid}a{color:#222}}
+:root{--max:900px}
+*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--theme-bg);color:var(--theme-text);font:15px/1.8 "Noto Serif SC","Source Han Serif SC","Songti SC",serif}
+a{color:var(--theme-gold);text-decoration:none}a:hover{text-decoration:underline}
+.manual-layout{display:grid;grid-template-columns:250px minmax(0,var(--max));gap:32px;max-width:1260px;margin:0 auto;padding:22px 0 56px}
+.manual-nav{position:sticky;top:calc(var(--music-site-nav-height,46px) + 12px);align-self:start;max-height:calc(100vh - var(--music-site-nav-height,46px) - 24px);overflow:auto;padding:0 16px 0 0;border:0;background:transparent;font:12px/1.5 var(--font-ui)}
+.manual-nav b{display:block;font-size:15px;margin-bottom:5px}.manual-nav .meta{color:var(--theme-muted);font-size:12px;margin-bottom:10px}.manual-nav a{display:block;padding:4px 5px;color:var(--theme-muted)}.manual-nav a:hover{background:var(--theme-surface-2);color:var(--theme-text);text-decoration:none}.manual-nav .app-link{margin-top:10px;padding:7px 0;border:.5px solid var(--amber-8);background:var(--amber-3);color:var(--amber-11);text-align:center}
+main{min-width:0;padding:10px 0 72px;border:0;background:transparent}
+h1,h2,h3,h4{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.38}h1{margin:0 0 10px;font-size:32px;letter-spacing:-.025em}h2{font-size:22px;margin:40px 0 14px;padding-top:12px;border-top:.5px solid var(--theme-line)}h3{font-size:15px;margin:26px 0 10px;color:var(--theme-text)}h4{font-size:15px;margin:20px 0 6px;color:var(--theme-gold)}
+p{margin:10px 0}.lead{font-size:15px;color:var(--theme-soft)}blockquote{margin:18px 0;padding:10px 0;border:0;border-top:.5px solid var(--theme-line);border-bottom:.5px solid var(--theme-line);background:transparent;color:var(--theme-soft);font-size:15px}
+main img{display:block;max-width:100%;height:auto;margin:16px 0 6px;border:.5px solid var(--theme-line);background:var(--sand-1)}
+code{padding:1px 5px;background:var(--theme-surface-2);color:var(--theme-text);font:12px var(--font-mono)}hr{border:0;border-top:.5px solid var(--theme-line);margin:26px 0}
+ul,ol{padding-left:24px}li{margin:5px 0}.table-wrap{overflow:auto;margin:16px 0}table{width:100%;border-collapse:collapse;font:12px/1.6 var(--font-ui)}th,td{border:0;border-bottom:.5px solid var(--theme-line);padding:8px 9px;text-align:left;vertical-align:top}th{background:var(--theme-surface-2);color:var(--theme-text);font-weight:700}
+.callout{border:0;border-top:.5px solid var(--theme-line);padding:12px 0 0;background:transparent;margin:14px 0}.mechanism-anchor{scroll-margin-top:calc(var(--music-site-nav-height,46px) + 14px)}
+@media(max-width:860px){.manual-layout{display:block;padding:10px}.manual-nav{position:relative;top:0;max-height:none;margin-bottom:10px;padding:0 0 12px}main{padding:25px 0 50px}h1{font-size:32px}h2{font-size:22px}}
+@media print{.manual-nav{display:none}.manual-layout{display:block;max-width:none;padding:0}main{border:0;padding:0}body{background:#fff}h2{page-break-after:avoid}a{color:#222}}
 '''
 
 
@@ -336,8 +336,8 @@ def build_manual():
     page = '''<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>配器法理论体系与推演手册</title><style>%s</style><link rel="stylesheet" href="../../manual-visuals/manual-visuals.css"></head><body class="mtv-light" data-manual="orchestration">
-<div class="manual-layout"><aside class="manual-nav"><b>配器法手册</b><div class="meta">7 册 / 4 部教材 · 关键页证据链 · 24 条机制</div>%s<a class="app-link" href="../app/index.html">打开配器推演台</a></aside>
-<main>%s<footer class="callout"><b>使用提醒</b><br>教材页码一律为 PDF 物理页。点击页内依据链接可查看扫描图与 OCR；原 PDF 链接需要本地服务运行。程序推演不代替试奏。</footer></main></div>
+<div class="manual-layout"><aside class="manual-nav"><b>配器法手册</b><div class="meta">7 册 / 4 部教材 / 关键页证据链 / 24 条机制</div>%s<a class="app-link" href="../app/index.html">打开配器推演台</a></aside>
+<main>%s</main></div>
 <script src="../../manual-visuals/manual-visuals.js"></script></body></html>''' % (MANUAL_CSS, toc_html, body)
     with open(MANUAL_HTML, 'w', encoding='utf-8', newline='\n') as handle:
         handle.write(page)
@@ -345,22 +345,22 @@ def build_manual():
 
 
 ARCHIVE_CSS = r'''
-:root{--bg:#ece7dc;--paper:#fffdf8;--ink:#172123;--muted:#66716d;--line:#d5cbbb;--accent:#bb5d2b;--wash:#f5f0e6}
-*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 "Noto Serif SC","Source Han Serif SC","Songti SC",serif}
-a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.layout{display:grid;grid-template-columns:230px minmax(0,980px);gap:24px;max-width:1280px;margin:0 auto;padding:24px}
-aside{position:sticky;top:18px;align-self:start;max-height:calc(100vh - 36px);overflow:auto;padding:17px;background:rgba(255,253,248,.94);border:1px solid var(--line);border-radius:14px;font:12px/1.55 "Noto Sans SC","Microsoft YaHei",sans-serif}
-aside b{display:block;font-size:16px;margin-bottom:5px}aside .meta{color:var(--muted);font-size:10px;margin-bottom:12px}.jump{display:flex;flex-wrap:wrap;gap:4px}.jump a{padding:3px 6px;border-radius:5px;background:var(--wash);color:#52605c}.jump a:hover{background:#eadfcd;text-decoration:none}.back{display:block;margin-top:12px;padding:7px;border-radius:7px;background:var(--accent);color:white;text-align:center}
-main{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:36px 46px 66px;box-shadow:0 18px 50px rgba(58,45,28,.08)}
-h1,h2{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}h1{margin:0 0 8px;font-size:29px}h2{font-size:18px;margin:0 0 10px;color:#4a3520}
-.book-head{border-bottom:2px solid var(--line);padding-bottom:20px;margin-bottom:24px}.book-head p{margin:5px 0}.book-head .hint{color:var(--muted);font-size:12px}
-.book-page{padding:24px 0 32px;border-bottom:1px solid var(--line);scroll-margin-top:18px}.page-title{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}.page-title h2{margin:0}.page-title span{color:var(--muted);font:11px ui-monospace,Consolas,monospace}
-.page-image{display:block;margin-top:12px;background:white;border:1px solid #d9d4c9;border-radius:8px;padding:7px}.page-image img{display:block;width:100%;height:auto;border-radius:4px;background:white}.page-image:hover{border-color:var(--accent)}
-.ocr-text{margin:12px 0 0;padding:12px 14px;background:var(--wash);border-left:3px solid #c6a679;color:#3d444b;font:12px/1.7 "Noto Sans SC","Microsoft YaHei",sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}
-.manual-refs{margin:12px 0 0;padding:12px 14px;background:#f8f1e3;border:1px solid #d8c6a6;border-radius:8px;font:12px/1.65 "Noto Sans SC","Microsoft YaHei",sans-serif}.manual-refs strong{display:block;margin-bottom:5px;color:#6f461d}.manual-refs ul{margin:0;padding-left:18px}.manual-refs li{margin:5px 0;padding:5px 7px;border-radius:5px;scroll-margin-top:16px}.manual-refs li:target{background:#ffe2b8;box-shadow:0 0 0 2px #bb5d2b}.manual-refs .quote{color:var(--muted);font-style:italic}
-.index-table{width:100%;border-collapse:collapse;font:12px/1.55 "Noto Sans SC","Microsoft YaHei",sans-serif}.index-table th,.index-table td{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.index-table th{background:var(--wash)}.index-note{color:var(--muted);font-size:12px}
-@media(max-width:820px){.layout{display:block;padding:10px}aside{position:relative;top:0;max-height:none;margin-bottom:10px}main{padding:22px 14px 48px;border-radius:12px}h1{font-size:24px}.book-page{padding:18px 0 24px}}
-@media print{aside{display:none}.layout{display:block;max-width:none;padding:0}main{border:0;box-shadow:none;padding:0}.book-page{border:0}.page-image{border:0;padding:0}.ocr-text{background:white}.back{display:none}body{background:white}}
+*{box-sizing:border-box}html{scroll-behavior:auto}body{margin:0;background:var(--theme-bg);color:var(--theme-text);font:15px/1.7 "Noto Serif SC","Source Han Serif SC","Songti SC",serif}
+a{color:var(--theme-gold);text-decoration:none}a:hover{text-decoration:underline}
+.layout{display:grid;grid-template-columns:220px minmax(0,980px);gap:32px;max-width:1260px;margin:0 auto;padding:22px 0 56px}
+aside{position:sticky;top:calc(var(--music-site-nav-height,46px) + 12px);align-self:start;max-height:calc(100vh - var(--music-site-nav-height,46px) - 24px);overflow:auto;padding:0 16px 0 0;border:0;background:transparent;font:12px/1.55 var(--font-ui)}
+aside b{display:block;font-size:15px;margin-bottom:5px}aside .meta{color:var(--theme-muted);font-size:12px;margin-bottom:10px}.jump{display:flex;flex-wrap:wrap;gap:3px 8px}.jump a{padding:3px 0;color:var(--theme-muted)}.jump a:hover{color:var(--theme-text)}
+.back{display:block;padding:7px 0;border:0;border-top:.5px solid var(--theme-line);color:var(--theme-gold);text-decoration:none}
+main{min-width:0;padding:10px 0 64px;border:0;background:transparent}
+h1,h2{font-family:"Noto Sans SC","Microsoft YaHei",sans-serif;line-height:1.4}h1{margin:0 0 8px;font-size:32px}h2{font-size:22px;margin:0 0 10px;color:var(--theme-text)}
+.book-head{border-bottom:.5px solid var(--theme-line-strong);padding-bottom:16px;margin-bottom:8px}.book-head p{margin:5px 0;color:var(--theme-soft)}
+.book-page{padding:24px 0 30px;border-bottom:.5px solid var(--theme-line);scroll-margin-top:calc(var(--music-site-nav-height,46px) + 14px)}.page-title{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}.page-title h2{margin:0}.page-title span{color:var(--theme-muted);font:12px var(--font-mono)}
+.page-image{display:block;margin-top:12px;background:var(--sand-1);border:.5px solid var(--theme-line)}.page-image img{display:block;width:100%;height:auto}.page-image:hover{border-color:var(--theme-line-strong)}
+.ocr-text{margin:10px 0 0;padding:10px 0 0;border-top:.5px solid var(--theme-line);color:var(--theme-soft);font:12px/1.7 var(--font-ui);white-space:pre-wrap;overflow-wrap:anywhere}
+.manual-refs{margin:12px 0 0;padding:10px 0 0;border-top:.5px solid var(--theme-line);font:12px/1.65 var(--font-ui)}.manual-refs strong{display:block;margin-bottom:5px;color:var(--theme-text)}.manual-refs ul{margin:0;padding-left:18px}.manual-refs li{margin:5px 0;scroll-margin-top:calc(var(--music-site-nav-height,46px) + 14px)}.manual-refs li:target{background:var(--amber-3)}.manual-refs .quote{color:var(--theme-muted)}
+.index-table{width:100%;border-collapse:collapse;font:12px/1.55 var(--font-ui)}.index-table th,.index-table td{padding:8px;border:0;border-bottom:.5px solid var(--theme-line);text-align:left;vertical-align:top}.index-table th{background:var(--theme-surface-2)}.index-note{color:var(--theme-muted);font-size:12px}
+@media(max-width:820px){.layout{display:block;padding:10px}aside{position:relative;top:0;max-height:none;margin-bottom:10px;padding:0 0 10px}main{padding:18px 0 48px}h1{font-size:32px}.book-page{padding:18px 0 24px}}
+@media print{aside{display:none}.layout{display:block;max-width:none;padding:0}main{padding:0}.book-page{border:0}.page-image{border:0}.ocr-text{background:#fff}.back{display:none}body{background:#fff}}
 '''
 
 
@@ -443,20 +443,21 @@ def build_book_archive(book, doc):
             claims.append(claim)
             if citation.get('printedPage'):
                 printed_values.append(str(citation['printedPage']))
-            if citation.get('chapter') and citation['chapter'] not in chapter_values:
-                chapter_values.append(citation['chapter'])
+            chapter = (citation.get('chapter') or '').replace(' · ', ' / ')
+            if chapter and chapter not in chapter_values:
+                chapter_values.append(chapter)
             for mechanism_id in claim.get('mechanisms', []):
                 if mechanism_id not in mechanism_ids:
                     mechanism_ids.append(mechanism_id)
-        printed_text = (' · 印刷 p.' + ' / '.join(sorted(set(printed_values)))) if printed_values else ''
-        chapter_text = (' · ' + '；'.join(chapter_values)) if chapter_values else ''
+        printed_text = (' / 印刷 p.' + ' / '.join(sorted(set(printed_values)))) if printed_values else ''
+        chapter_text = (' / ' + '；'.join(chapter_values)) if chapter_values else ''
         img_html = ''
         if image_path:
             rel = '../assets/sources/%s/p%04d.jpg' % (book['id'], page_number)
             size = image_dimensions(image_path)
             size_attr = ' width="%d" height="%d"' % size if size else ''
-            img_html = '<a class="page-image" href="/pdf/%s#page=%d" target="_blank"><img loading="lazy" src="%s" alt="%s PDF p.%d"%s></a>' % (
-                book['id'], page_number, rel, html.escape(book['title']), page_number, size_attr)
+            img_html = '<a class="page-image" href="%s" target="_blank" rel="noopener"><img loading="lazy" src="%s" alt="%s PDF p.%d"%s></a>' % (
+                rel, rel, html.escape(book['title']), page_number, size_attr)
         ocr_text = ''
         if page_number in ocr and ocr[page_number].get('text'):
             ocr_text = '<div class="ocr-text">%s</div>' % html.escape(ocr[page_number]['text'])
@@ -480,7 +481,7 @@ def build_book_archive(book, doc):
         page_sections.append('''<article class="book-page" id="p%04d"><div class="page-title"><h2>PDF 第 %d 页</h2><span>%s%s%s</span></div>%s%s%s</article>''' % (
             page_number, page_number, book['short'], printed_text, chapter_text, img_html, ocr_text, manual_refs))
     jumps = ''.join('<a href="#p%04d">p.%d</a>' % (page, page) for page in citations)
-    page = '''<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>%s · 教材原页</title><style>%s</style></head><body><div class="layout"><aside><b>%s</b><div class="meta">%d 个已引用页 · PDF 物理页码</div><div class="jump">%s</div><a class="back" href="../配器法手册.html#top">返回理论手册</a><a class="back" style="background:var(--teal)" href="../../app/index.html">返回推演台</a></aside><main><header class="book-head"><h1>%s</h1><p>%s</p><p class="hint">点击页面扫描图可打开原 PDF 对应页；原 PDF 链接需要本地服务运行。</p></header>%s</main></div></body></html>''' % (
+    page = '''<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#f9f9f8"><title>%s / 教材原页</title><style>%s</style></head><body><div class="layout"><aside><b>%s</b><div class="meta">%d 个引用页 / PDF 物理页码</div><div class="jump">%s</div><a class="back" href="../配器法手册.html#top">返回理论手册</a><a class="back" href="../../app/index.html">返回推演台</a></aside><main><header class="book-head"><h1>%s</h1><p>%s</p></header>%s</main></div></body></html>''' % (
         html.escape(book['title']), ARCHIVE_CSS, html.escape(book['short']), len(citations), jumps,
         html.escape(book['title']), html.escape(book['role']), ''.join(page_sections))
     target = os.path.join(BOOKS_DIR, book['id'] + '.html')
@@ -495,7 +496,7 @@ def build_book_index(book_counts):
         rows.append('<tr><td><a href="%s.html">%s</a></td><td>%s</td><td>%d</td><td>%s</td></tr>' % (
             book['id'], html.escape(book['title']), html.escape(book['role']),
             book_counts.get(book['id'], 0), html.escape(str(book['pages']))))
-    page = '''<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>教材原页索引</title><style>%s</style><style>.layout{display:block;max-width:1040px;margin:0 auto;padding:24px}main{padding:32px 38px}.back{display:inline-block;margin-top:16px;padding:7px 12px;border-radius:7px;background:var(--accent);color:white}</style></head><body><div class="layout"><main><h1>教材原页索引</h1><p class="index-note">这里只收录本手册实际引用的页面。扫描图用于核对谱例、表格与印刷页码；OCR 文本用于检索。</p><table class="index-table"><thead><tr><th>教材</th><th>分工</th><th>已引用页</th><th>总页数</th></tr></thead><tbody>%s</tbody></table><a class="back" href="../配器法手册.html#top">返回理论手册</a></main></div></body></html>''' % (
+    page = '''<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#f9f9f8"><title>配器法教材原页</title><style>%s</style></head><body><div class="layout"><main><h1>配器法教材原页</h1><table class="index-table"><thead><tr><th>教材</th><th>分工</th><th>已引用页</th><th>总页数</th></tr></thead><tbody>%s</tbody></table><a class="back" href="../配器法手册.html#top">返回理论手册</a></main></div></body></html>''' % (
         ARCHIVE_CSS, ''.join(rows))
     with open(os.path.join(BOOKS_DIR, 'index.html'), 'w', encoding='utf-8', newline='\n') as handle:
         handle.write(page)

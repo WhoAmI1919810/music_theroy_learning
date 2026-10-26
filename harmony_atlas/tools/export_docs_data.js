@@ -11,7 +11,7 @@ function compactSteps(steps) {
   return steps.map((step) => ({
     roman: pretty(step.chord.roman),
     notes: step.chord.noteNames.map(pretty),
-    reason: (step.reasons || []).slice(0, 2).join(' · '),
+    reason: (step.reasons || []).slice(0, 2).join(' / '),
     score: Number(step.score.toFixed(3))
   }));
 }

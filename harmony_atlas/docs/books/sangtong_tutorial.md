@@ -1,15 +1,10 @@
 # 桑桐《和声学教程》
 
 > **PDF 文件**：`桑桐《和声学教程》.pdf`  
-> **物理页数**：570（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.959  
-> **字符数**：206479
+> **总页数**：570  
+> **引用页**：38
 
-本文件收录**理论手册实际引用的 38 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.20](#p0020) · [p.22](#p0022) · [p.24](#p0024) · [p.26](#p0026) · [p.27](#p0027) · [p.32](#p0032) · [p.33](#p0033) · [p.34](#p0034) · [p.35](#p0035) · [p.60](#p0060) · [p.72](#p0072) · [p.103](#p0103) · [p.125](#p0125) · [p.131](#p0131) · [p.132](#p0132) · [p.171](#p0171) · [p.178](#p0178) · [p.179](#p0179) · [p.180](#p0180) · [p.181](#p0181) · [p.221](#p0221) · [p.222](#p0222) · [p.234](#p0234) · [p.268](#p0268) · [p.276](#p0276) · [p.293](#p0293) · [p.300](#p0300) · [p.301](#p0301) · [p.313](#p0313) · [p.352](#p0352) · [p.354](#p0354) · [p.382](#p0382) · [p.383](#p0383) · [p.410](#p0410) · [p.423](#p0423) · [p.498](#p0498) · [p.505](#p0505) · [p.563](#p0563)
+**快速跳页**：[p.20](#p0020) [p.22](#p0022) [p.24](#p0024) [p.26](#p0026) [p.27](#p0027) [p.32](#p0032) [p.33](#p0033) [p.34](#p0034) [p.35](#p0035) [p.60](#p0060) [p.72](#p0072) [p.103](#p0103) [p.125](#p0125) [p.131](#p0131) [p.132](#p0132) [p.171](#p0171) [p.178](#p0178) [p.179](#p0179) [p.180](#p0180) [p.181](#p0181) [p.221](#p0221) [p.222](#p0222) [p.234](#p0234) [p.268](#p0268) [p.276](#p0276) [p.293](#p0293) [p.300](#p0300) [p.301](#p0301) [p.313](#p0313) [p.352](#p0352) [p.354](#p0354) [p.382](#p0382) [p.383](#p0383) [p.410](#p0410) [p.423](#p0423) [p.498](#p0498) [p.505](#p0505) [p.563](#p0563)
 
 ---
 
@@ -20,7 +15,7 @@
 ![桑桐《和声学教程》 PDF p.20（整页影印）](../assets/books/sangtong_tutorial/p0020.jpg)
 
 <!-- MANUAL-REFS:p0020 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-prose-cite-sangtong_tutorial-p0020-1-p0020" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0020-1">手册正文引用</a><br><span class="ref-text">桑桐《和声学教程》PDF p.20 给出一个仍然适用于四部和声的基本层级：</span></li><li id="ref-profile-profile-sangtong_tutorial-p0020" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-prose-cite-sangtong_tutorial-p0020-1-p0020" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0020-1">手册正文引用</a><br><span class="ref-text">桑桐《和声学教程》PDF p.20 给出一个仍然适用于四部和声的基本层级：</span></li><li id="ref-profile-profile-sangtong_tutorial-p0020" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">4中国艺术教育大系/音乐卷和声学教程<br>
 或省略。<br>
@@ -74,7 +69,7 @@ d<br>
 ![桑桐《和声学教程》 PDF p.22（整页影印）](../assets/books/sangtong_tutorial/p0022.jpg)
 
 <!-- MANUAL-REFS:p0022 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-bass-function-p0022" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-function">转位、低音与和声节奏 · inversion.bass-function</a><br><span class="ref-text">手册提炼：转位由低音是否为根音决定；低音改变会削弱根音支持，并改变和弦的连接与结构功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-bass-function-p0022" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-bass-function">转位、低音与和声节奏 / inversion.bass-function</a><br><span class="ref-text">手册提炼：转位由低音是否为根音决定；低音改变会削弱根音支持，并改变和弦的连接与结构功能。</span></li></ul></div>
 
 <div class="ocr-text">中国艺术教育大系/音乐卷和声学教程<br>
 五、原位和弦与转位和弦<br>
@@ -131,7 +126,7 @@ VIg<br>
 ![桑桐《和声学教程》 PDF p.24（整页影印）](../assets/books/sangtong_tutorial/p0024.jpg)
 
 <!-- MANUAL-REFS:p0024 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0024" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 · voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0024-1-p0024" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0024-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0024" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0024" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 / voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0024-1-p0024" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0024-1">手册正文引用</a><br><span class="ref-text">平行纯五度、纯八度：两个声部以相同纯音程同向移动到新的纯音程，会削弱独立性，传统写作中避免。桑桐教程 PDF p.24、柴可夫斯基 PDF p.21、《概述》PDF p.103、斯波索宾上册答案 PDF p.20、徐平力 PDF p.379、桑桐《半音化的历史演进》PDF p.114、佩尔西采蒂 PDF p.68、基泽勒 PDF p.56。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0024" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">中国艺术教育大系/音乐卷和声学教程<br>
 方面。<br>
@@ -165,7 +160,7 @@ VIg<br>
 ![桑桐《和声学教程》 PDF p.26（整页影印）](../assets/books/sangtong_tutorial/p0026.jpg)
 
 <!-- MANUAL-REFS:p0026 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-root-motion-fourth-up-p0026" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-root-motion-fourth-up">自然音级功能：T–S–D · root-motion.fourth-up</a><br><span class="ref-text">手册提炼：根音向上四度的进行具有最强的功能推进力；新根音把前一和弦根音纳入自身结构，从听感上提升其功能等级。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-root-motion-fourth-up-p0026" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-root-motion-fourth-up">自然音级功能：T–S–D / root-motion.fourth-up</a><br><span class="ref-text">手册提炼：根音向上四度的进行具有最强的功能推进力；新根音把前一和弦根音纳入自身结构，从听感上提升其功能等级。</span></li></ul></div>
 
 <div class="ocr-text">10<br>
 ）中国艺术教育大系/音乐卷和声学教程<br>
@@ -207,7 +202,7 @@ VIg<br>
 ![桑桐《和声学教程》 PDF p.27（整页影印）](../assets/books/sangtong_tutorial/p0027.jpg)
 
 <!-- MANUAL-REFS:p0027 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-root-motion-fourth-up-p0027" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-root-motion-fourth-up">自然音级功能：T–S–D · root-motion.fourth-up</a><br><span class="ref-text">手册提炼：根音向上四度的进行具有最强的功能推进力；新根音把前一和弦根音纳入自身结构，从听感上提升其功能等级。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-root-motion-fourth-up-p0027" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-root-motion-fourth-up">自然音级功能：T–S–D / root-motion.fourth-up</a><br><span class="ref-text">手册提炼：根音向上四度的进行具有最强的功能推进力；新根音把前一和弦根音纳入自身结构，从听感上提升其功能等级。</span></li></ul></div>
 
 <div class="ocr-text">第一章垦本写：正要求11<br>
 例22<br>
@@ -235,7 +230,7 @@ VIg<br>
 ![桑桐《和声学教程》 PDF p.32（整页影印）](../assets/books/sangtong_tutorial/p0032.jpg)
 
 <!-- MANUAL-REFS:p0032 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-leading-tone-p0032" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-leading-tone">声部进行与不协和解决 · voice-leading.leading-tone</a><br><span class="ref-text">手册提炼：导音具有上行到主音的强烈倾向；当它位于外声部时，这一解决要求尤其严格。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0032-1-p0032" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0032-1">手册正文引用</a><br><span class="ref-text">桑桐 PDF p.32–34 将调内三和弦按稳定/不稳定与倾向关系归入三类功能：</span></li><li id="ref-profile-profile-sangtong_tutorial-p0032" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-leading-tone-p0032" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-leading-tone">声部进行与不协和解决 / voice-leading.leading-tone</a><br><span class="ref-text">手册提炼：导音具有上行到主音的强烈倾向；当它位于外声部时，这一解决要求尤其严格。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0032-1-p0032" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0032-1">手册正文引用</a><br><span class="ref-text">桑桐 PDF p.32–34 将调内三和弦按稳定/不稳定与倾向关系归入三类功能：</span></li><li id="ref-profile-profile-sangtong_tutorial-p0032" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">中国艺术教育大系/彦乐卷和声学教程<br>
 16<br>
@@ -297,7 +292,7 @@ VI<br>
 ![桑桐《和声学教程》 PDF p.33（整页影印）](../assets/books/sangtong_tutorial/p0033.jpg)
 
 <!-- MANUAL-REFS:p0033 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-tonic-subdominant-dominant-p0033" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-tonic-subdominant-dominant">自然音级功能：T–S–D · diatonic.tonic-subdominant-dominant</a><br><span class="ref-text">手册提炼：大调 I、IV、V 分别承担主、下属、属的核心功能，其他自然三和弦按共同音与倾向归入功能组。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-tonic-subdominant-dominant-p0033" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-tonic-subdominant-dominant">自然音级功能：T–S–D / diatonic.tonic-subdominant-dominant</a><br><span class="ref-text">手册提炼：大调 I、IV、V 分别承担主、下属、属的核心功能，其他自然三和弦按共同音与倾向归入功能组。</span></li></ul></div>
 
 <div class="ocr-text">第二章三和弦17<br>
 功能的这种性质是由于旋律调式中下属音对于主音的和声性倾向与对于属音或中音的旋律性倾<br>
@@ -348,7 +343,7 @@ S<br>
 ![桑桐《和声学教程》 PDF p.34（整页影印）](../assets/books/sangtong_tutorial/p0034.jpg)
 
 <!-- MANUAL-REFS:p0034 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-function-sequence-p0034" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-function-sequence">自然音级功能：T–S–D · diatonic.function-sequence</a><br><span class="ref-text">手册提炼：功能和声的基本序列是稳定—不稳定—稳定，典型为 T–S–D–T；D–S 属特殊情况而非常规。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0034" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diatonic-function-sequence-p0034" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diatonic-function-sequence">自然音级功能：T–S–D / diatonic.function-sequence</a><br><span class="ref-text">手册提炼：功能和声的基本序列是稳定—不稳定—稳定，典型为 T–S–D–T；D–S 属特殊情况。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0034" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">中世艺术教育大系音乐卷和声学教程<br>
 18<br>
@@ -392,7 +387,7 @@ SM</div>
 ![桑桐《和声学教程》 PDF p.35（整页影印）](../assets/books/sangtong_tutorial/p0035.jpg)
 
 <!-- MANUAL-REFS:p0035 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-half-plagal-deceptive-p0035" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-half-plagal-deceptive">终止式 · cadence.half-plagal-deceptive</a><br><span class="ref-text">手册提炼：半终止停在属功能，变格终止为 IV–I，阻碍进行为 V–vi；三者收束强度与结构作用不同。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-cadence-half-plagal-deceptive-p0035" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-cadence-half-plagal-deceptive">终止式 / cadence.half-plagal-deceptive</a><br><span class="ref-text">手册提炼：半终止停在属功能，变格终止为 IV–I，阻碍进行为 V–vi；三者收束强度与结构作用不同。</span></li></ul></div>
 
 <div class="ocr-text">第二章三和弦19<br>
 例37<br>
@@ -452,7 +447,7 @@ T(t)--S(s)<br>
 ![桑桐《和声学教程》 PDF p.60（整页影印）](../assets/books/sangtong_tutorial/p0060.jpg)
 
 <!-- MANUAL-REFS:p0060 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-cadential-six-four-p0060" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-cadential-six-four">转位、低音与和声节奏 · inversion.cadential-six-four</a><br><span class="ref-text">手册提炼：终止四六和弦延迟 V 的到来，应处于比其后 V 更强的节奏位置，并以平稳声部进出。</span></li><li id="ref-claim-seventh-general-resolution-p0060" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 · seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0060-1-p0060" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0060-1">手册正文引用</a><br><span class="ref-text">七和弦常可省略五音，有时省略三音；省略后通常重复根音。属九和弦的九音通常不可省略，因为九音既增加张力，也常暗示调式性质（桑桐 PDF p.60、p.72）。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0060-2-p0060" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0060-2">手册正文引用</a><br><span class="ref-text">桑桐 PDF p.60、p.72 与柴可夫斯基 PDF p.46 对七/九和弦的省略、重复、解决给出了可操作规则；程序的 tendencyWarnings() 会对未解决到目标音的导音、七音、增六音给出警告。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0060" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-cadential-six-four-p0060" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-cadential-six-four">转位、低音与和声节奏 / inversion.cadential-six-four</a><br><span class="ref-text">手册提炼：终止四六和弦延迟 V 的到来，应处于比其后 V 更强的节奏位置，并以平稳声部进出。</span></li><li id="ref-claim-seventh-general-resolution-p0060" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 / seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0060-1-p0060" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0060-1">手册正文引用</a><br><span class="ref-text">七和弦常可省略五音，有时省略三音；省略后通常重复根音。属九和弦的九音通常不可省略，因为九音既增加张力，也常暗示调式性质（桑桐 PDF p.60、p.72）。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0060-2-p0060" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0060-2">手册正文引用</a><br><span class="ref-text">桑桐 PDF p.60、p.72 与柴可夫斯基 PDF p.46 对七/九和弦的省略、重复、解决给出了可操作规则；程序的 tendencyWarnings() 会对未解决到目标音的导音、七音、增六音给出警告。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0060" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">44中国艺术教育大系/音乐卷和声学教程<br>
 以上是大调各级七和弦处理方法的和弦连接图式。小调的各级七和弦处理方法基本相同，<br>
@@ -498,7 +493,7 @@ p</div>
 ![桑桐《和声学教程》 PDF p.72（整页影印）](../assets/books/sangtong_tutorial/p0072.jpg)
 
 <!-- MANUAL-REFS:p0072 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-seventh-ninth-composite-p0072" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-ninth-composite">七和弦、九和弦与不协和等级 · seventh.ninth-composite</a><br><span class="ref-text">手册提炼：属九和弦在属功能上叠入下属功能因素，形成复合功能；九音通常不可省略并下行解决。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0072-1-p0072" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0072-1">手册正文引用</a><br><span class="ref-text">七和弦常可省略五音，有时省略三音；省略后通常重复根音。属九和弦的九音通常不可省略，因为九音既增加张力，也常暗示调式性质（桑桐 PDF p.60、p.72）。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0072-2-p0072" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0072-2">手册正文引用</a><br><span class="ref-text">桑桐 PDF p.60、p.72 与柴可夫斯基 PDF p.46 对七/九和弦的省略、重复、解决给出了可操作规则；程序的 tendencyWarnings() 会对未解决到目标音的导音、七音、增六音给出警告。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0072" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-seventh-ninth-composite-p0072" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-ninth-composite">七和弦、九和弦与不协和等级 / seventh.ninth-composite</a><br><span class="ref-text">手册提炼：属九和弦在属功能上叠入下属功能因素，形成复合功能；九音通常不可省略并下行解决。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0072-1-p0072" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0072-1">手册正文引用</a><br><span class="ref-text">七和弦常可省略五音，有时省略三音；省略后通常重复根音。属九和弦的九音通常不可省略，因为九音既增加张力，也常暗示调式性质（桑桐 PDF p.60、p.72）。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0072-2-p0072" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0072-2">手册正文引用</a><br><span class="ref-text">桑桐 PDF p.60、p.72 与柴可夫斯基 PDF p.46 对七/九和弦的省略、重复、解决给出了可操作规则；程序的 tendencyWarnings() 会对未解决到目标音的导音、七音、增六音给出警告。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0072" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">中国艺术教育大系/音乐卷和声学教程<br>
 56<br>
@@ -542,7 +537,7 @@ D={P<br>
 ![桑桐《和声学教程》 PDF p.103（整页影印）](../assets/books/sangtong_tutorial/p0103.jpg)
 
 <!-- MANUAL-REFS:p0103 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-prose-cite-sangtong_tutorial-p0103-1-p0103" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0103-1">手册正文引用</a><br><span class="ref-text">桑桐 PDF p.103–105 特别指出：除宫调式外，许多调式缺少导音，因此确立中心不能主要依赖属七，而要靠旋律终止感、结构位置与相应终止式。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0103" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-prose-cite-sangtong_tutorial-p0103-1-p0103" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0103-1">手册正文引用</a><br><span class="ref-text">桑桐 PDF p.103–105 特别指出：除宫调式外，许多调式缺少导音，因此确立中心不能主要依赖属七，而要靠旋律终止感、结构位置与相应终止式。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0103" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">第五章其他自然音调式和声<br>
 除人小调式外，尚有其他类型的自然调式。有些为各民族、民间音乐的调式，有些为欧洲古<br>
@@ -606,7 +601,7 @@ V<br>
 ![桑桐《和声学教程》 PDF p.125（整页影印）](../assets/books/sangtong_tutorial/p0125.jpg)
 
 <!-- MANUAL-REFS:p0125 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-natural-modes-p0125" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-natural-modes">调式、音阶与音级 · scale.natural-modes</a><br><span class="ref-text">手册提炼：自然七调式可由同一音列移位并更换中心音得到；中心音与调式名称共同决定音阶身份。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-scale-natural-modes-p0125" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-scale-natural-modes">调式、音阶与音级 / scale.natural-modes</a><br><span class="ref-text">手册提炼：自然七调式可由同一音列移位并更换中心音得到；中心音与调式名称共同决定音阶身份。</span></li></ul></div>
 
 <div class="ocr-text">第五章其他自然音调式和声109<br>
 复合调式的运用，可以进一步构成调式和声色彩的变化，使旋律与和声之间形成明暗不同的<br>
@@ -640,7 +635,7 @@ J.瓦尔特（1496一1570)：《圣咏》<br>
 ![桑桐《和声学教程》 PDF p.131（整页影印）](../assets/books/sangtong_tutorial/p0131.jpg)
 
 <!-- MANUAL-REFS:p0131 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-c04-p0131" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c04">手册案例 C04 · 副属和弦：局部主音化</a><br><span class="ref-text">例290｜韦伯《自由射手》序曲<br>原书要点：副属和弦分别强化 III、V、VI，使局部像进入降E大调、g小调、降B大调的 V–I。<br>机制：副属和弦把目标和弦临时当作主音：它自身的导音或三全音指向目标和弦，目标出现后临时主音化结束。<br>读谱：从每个副属和弦看三全音或导音指向哪个目标和弦；目标一出现，临时主音化就结束。<br>用法：让某级和弦获得到达感时，在它前面写自己的 V(7)；目标出现后回到原调，避免临时中心持续过久。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-c04-p0131" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-c04">手册案例 C04 / 副属和弦：局部主音化</a><br><span class="ref-text">例290｜韦伯《自由射手》序曲<br>原书要点：副属和弦分别强化 III、V、VI，使局部像进入降E大调、g小调、降B大调的 V–I。<br>机制：副属和弦把目标和弦临时当作主音：它自身的导音或三全音指向目标和弦，目标出现后临时主音化结束。<br>读谱：从每个副属和弦看三全音或导音指向哪个目标和弦；目标一出现，临时主音化就结束。<br>用法：让某级和弦获得到达感时，在它前面写自己的 V(7)；目标出现后回到原调，避免临时中心持续过久。</span></li></ul></div>
 
 <div class="ocr-text">第二部分<br>
 离调与转调<br>
@@ -681,7 +676,7 @@ I)</div>
 ![桑桐《和声学教程》 PDF p.132（整页影印）](../assets/books/sangtong_tutorial/p0132.jpg)
 
 <!-- MANUAL-REFS:p0132 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-definition-p0132" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-definition">副属和弦与离调 · secondary-dominant.definition</a><br><span class="ref-text">手册提炼：副属和弦把调内某一大三或小三和弦临时当主，以 V/x 或 vii°/x 加强它而不改变全局主调。</span></li><li id="ref-claim-secondary-dominant-targets-p0132" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-targets">副属和弦与离调 · secondary-dominant.targets</a><br><span class="ref-text">手册提炼：除主和弦外，调内自然大三、小三和弦都可成为副属或副属七的临时主和弦。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0132" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-secondary-dominant-definition-p0132" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-definition">副属和弦与离调 / secondary-dominant.definition</a><br><span class="ref-text">手册提炼：副属和弦把调内某一大三或小三和弦临时当主，以 V/x 或 vii°/x 加强它而不改变全局主调。</span></li><li id="ref-claim-secondary-dominant-targets-p0132" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-secondary-dominant-targets">副属和弦与离调 / secondary-dominant.targets</a><br><span class="ref-text">手册提炼：除主和弦外，调内自然大三、小三和弦都可成为副属或副属七的临时主和弦。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0132" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">116中国艺术教育大系/音乐卷和声学教程<br>
 2.离调。<br>
@@ -722,7 +717,7 @@ Moderato<br>
 ![桑桐《和声学教程》 PDF p.171（整页影印）](../assets/books/sangtong_tutorial/p0171.jpg)
 
 <!-- MANUAL-REFS:p0171 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-transposition-p0171" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-transposition">模进与五度循环 · sequence.transposition</a><br><span class="ref-text">手册提炼：模进把同一和声单元整体移位，可保持局部连接语法，同时累积离开原调的压力。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-sequence-transposition-p0171" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-sequence-transposition">模进与五度循环 / sequence.transposition</a><br><span class="ref-text">手册提炼：模进把同一和声单元整体移位，可保持局部连接语法，同时累积离开原调的压力。</span></li></ul></div>
 
 <div class="ocr-text">第九章副属和弦与副下属和弦（四）155<br>
 例388<br>
@@ -762,7 +757,7 @@ VVIVVl+VI/V<br>
 ![桑桐《和声学教程》 PDF p.178（整页影印）](../assets/books/sangtong_tutorial/p0178.jpg)
 
 <!-- MANUAL-REFS:p0178 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-time-structure-p0178" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-time-structure">临时主音化（离调） · tonicization.time-structure</a><br><span class="ref-text">手册提炼：离调与转调的界限主要取决于持续时间、结构位置与终止确认；单靠一个变化和弦不能判定转调。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0178-1-p0178" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0178-1">手册正文引用</a><br><span class="ref-text">时间是最重要的因素之一（《概述》PDF p.313）；桑桐 PDF p.178 则把结构位置与终止确认作为区分离调、交替、转调的关键。实际作品中存在连续过渡，分析应说明证据强弱，而不是强行二选一。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0178" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-tonicization-time-structure-p0178" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-tonicization-time-structure">临时主音化（离调） / tonicization.time-structure</a><br><span class="ref-text">手册提炼：离调与转调的界限主要取决于持续时间、结构位置与终止确认；单靠一个变化和弦不能判定转调。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0178-1-p0178" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0178-1">手册正文引用</a><br><span class="ref-text">时间是最重要的因素之一（《概述》PDF p.313）；桑桐 PDF p.178 则把结构位置与终止确认作为区分离调、交替、转调的关键。实际作品中存在连续过渡，分析应说明证据强弱；连续过渡可以同时保留两种解释。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0178" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">第十章 近关系调的转调（一)<br>
 一、绪论<br>
@@ -796,7 +791,7 @@ Allegretto</div>
 ![桑桐《和声学教程》 PDF p.179（整页影印）](../assets/books/sangtong_tutorial/p0179.jpg)
 
 <!-- MANUAL-REFS:p0179 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0179" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 · modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-confirmation-p0179" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-confirmation">转调体系：类型、距离与确认 / modulation.confirmation</a><br><span class="ref-text">手册提炼：转调必须由新调的和声进行与终止式确认；短促强调或单一副属和弦通常只是离调。</span></li></ul></div>
 
 <div class="ocr-text">第十章近关系调的转调（·）163<br>
 2.构成转调的条件。<br>
@@ -837,7 +832,7 @@ Allegretto</div>
 ![桑桐《和声学教程》 PDF p.180（整页影印）](../assets/books/sangtong_tutorial/p0180.jpg)
 
 <!-- MANUAL-REFS:p0180 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-distance-p0180" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-distance">转调体系：类型、距离与确认 · modulation.distance</a><br><span class="ref-text">手册提炼：调性远近应综合调号、共同和弦、主音距离与转调方法来判定，不能只看调号差。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-distance-p0180" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-distance">转调体系：类型、距离与确认 / modulation.distance</a><br><span class="ref-text">手册提炼：调性远近应综合调号、共同和弦、主音距离与转调方法来判定，不能只看调号差。</span></li></ul></div>
 
 <div class="ocr-text">164中国艺术教育大系/音乐卷和声学教程<br>
 对比与动力作用。<br>
@@ -881,7 +876,7 @@ a小调<br>
 ![桑桐《和声学教程》 PDF p.181（整页影印）](../assets/books/sangtong_tutorial/p0181.jpg)
 
 <!-- MANUAL-REFS:p0181 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-common-chord-p0181" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-common-chord">中介和弦与转调 · pivot.common-chord</a><br><span class="ref-text">手册提炼：中介和弦转调以两调共有的和弦为连接点；同一音集从旧调功能重释为新调功能，再由新调的属—主或终止式确认。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-common-chord-p0181" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-common-chord">中介和弦与转调 / pivot.common-chord</a><br><span class="ref-text">手册提炼：中介和弦转调以两调共有的和弦为连接点；同一音集从旧调功能重释为新调功能，再由新调的属—主或终止式确认。</span></li></ul></div>
 
 <div class="ocr-text">第十章近关系调的转调（一）165<br>
 序，区分为：上、下大小三度关系及其平行调；上、下大二度关系及其平行调；上、下小二度关系及<br>
@@ -931,7 +926,7 @@ bE、c;bA、f.<br>
 ![桑桐《和声学教程》 PDF p.221（整页影印）](../assets/books/sangtong_tutorial/p0221.jpg)
 
 <!-- MANUAL-REFS:p0221 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-borrowed-p0221" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-borrowed">同主音调式交替（借用和弦） · modal-interchange.borrowed</a><br><span class="ref-text">手册提炼：同主音交替以主音不变为前提，把另一调式的特性音级与和弦借入当前调式，是变化和弦的重要来源。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0221" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-borrowed-p0221" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-borrowed">同主音调式交替（借用和弦） / modal-interchange.borrowed</a><br><span class="ref-text">手册提炼：同主音交替以主音不变为前提，把另一调式的特性音级与和弦借入当前调式，是变化和弦的重要来源。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0221" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">第三部分<br>
 同主音大小调交替和声体系<br>
@@ -967,7 +962,7 @@ bE、c;bA、f.<br>
 ![桑桐《和声学教程》 PDF p.222（整页影印）](../assets/books/sangtong_tutorial/p0222.jpg)
 
 <!-- MANUAL-REFS:p0222 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-flat-degrees-p0222" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-flat-degrees">同主音调式交替（借用和弦） · modal-interchange.flat-degrees</a><br><span class="ref-text">手册提炼：大调借用中最常见的是含 ♭6 的 iv、♭VI、iiø7、vii°7；♭3 与 ♭7 进一步扩展色彩。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-flat-degrees-p0222" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-flat-degrees">同主音调式交替（借用和弦） / modal-interchange.flat-degrees</a><br><span class="ref-text">手册提炼：大调借用中最常见的是含 ♭6 的 iv、♭VI、iiø7、vii°7；♭3 与 ♭7 进一步扩展色彩。</span></li></ul></div>
 
 <div class="ocr-text">206中国艺术教育大系/音乐卷和声学教程<br>
 （3）同主音调与平行调的相互混合交替，是大调与它的平行大调（平行小调的同主音大调）、<br>
@@ -1056,7 +1051,7 @@ V级音，产生了旋律小调式，并形成了大的下属和弦。另外，�
 ![桑桐《和声学教程》 PDF p.268（整页影印）](../assets/books/sangtong_tutorial/p0268.jpg)
 
 <!-- MANUAL-REFS:p0268 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-sustained-dominant-p0268" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-sustained-dominant">延长、层次与曲式 · prolongation.sustained-dominant</a><br><span class="ref-text">手册提炼：属持续音把属功能保持在同一低音上，常用于再现前的属准备，延迟并强化结构回归。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-sustained-dominant-p0268" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-sustained-dominant">延长、层次与曲式 / prolongation.sustained-dominant</a><br><span class="ref-text">手册提炼：属持续音把属功能保持在同一低音上，常用于再现前的属准备，延迟并强化结构回归。</span></li></ul></div>
 
 <div class="ocr-text">252中国艺术教育大系/音乐卷和声学教程<br>
 2.属持续音。<br>
@@ -1091,7 +1086,7 @@ V级音，产生了旋律小调式，并形成了大的下属和弦。另外，�
 ![桑桐《和声学教程》 PDF p.276（整页影印）](../assets/books/sangtong_tutorial/p0276.jpg)
 
 <!-- MANUAL-REFS:p0276 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-definition-p0276" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-definition">增六和弦 · augmented-sixth.definition</a><br><span class="ref-text">手册提炼：增六和弦以增六度音程半音向外解决到属音，是强属前和弦，包含意大利、法国、德国三类常见形态。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-definition-p0276" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-definition">增六和弦 / augmented-sixth.definition</a><br><span class="ref-text">手册提炼：增六和弦以增六度音程半音向外解决到属音，是强属前和弦，包含意大利、法国、德国三类常见形态。</span></li></ul></div>
 
 <div class="ocr-text">260中国艺术教育大系/音乐卷和声学教程<br>
 一、重属变和弦<br>
@@ -1152,7 +1147,7 @@ VI7/v<br>
 ![桑桐《和声学教程》 PDF p.293（整页影印）](../assets/books/sangtong_tutorial/p0293.jpg)
 
 <!-- MANUAL-REFS:p0293 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-resolution-p0293" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-resolution">增六和弦 · augmented-sixth.resolution</a><br><span class="ref-text">手册提炼：增六度的两个外音半音向外扩张到八度属音；上方音偶尔可下行成为 V7 的七音。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-augmented-sixth-resolution-p0293" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-augmented-sixth-resolution">增六和弦 / augmented-sixth.resolution</a><br><span class="ref-text">手册提炼：增六度的两个外音半音向外扩张到八度属音；上方音偶尔可下行成为 V7 的七音。</span></li></ul></div>
 
 <div class="ocr-text">第二十章变和弦（二）277<br>
 例643<br>
@@ -1195,7 +1190,7 @@ C:<br>
 ![桑桐《和声学教程》 PDF p.300（整页影印）](../assets/books/sangtong_tutorial/p0300.jpg)
 
 <!-- MANUAL-REFS:p0300 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-neapolitan-definition-p0300" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-definition">拿波里和弦（♭II） · neapolitan.definition</a><br><span class="ref-text">手册提炼：拿波里和弦是降低二级音上建立的大三和弦，常以第一转位出现并承担属前功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-neapolitan-definition-p0300" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-definition">拿波里和弦（♭II） / neapolitan.definition</a><br><span class="ref-text">手册提炼：拿波里和弦是降低二级音上建立的大三和弦，常以第一转位出现并承担属前功能。</span></li></ul></div>
 
 <div class="ocr-text">第二十一章变和弦 (三)<br>
 四、下属变和弦<br>
@@ -1228,7 +1223,7 @@ A·斯卡拉蒂（1660--1725）：《大合唱》</div>
 ![桑桐《和声学教程》 PDF p.301（整页影印）](../assets/books/sangtong_tutorial/p0301.jpg)
 
 <!-- MANUAL-REFS:p0301 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-neapolitan-resolution-p0301" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-resolution">拿波里和弦（♭II） · neapolitan.resolution</a><br><span class="ref-text">手册提炼：拿波里的 ♭2 通常下行到导音，再进入属；应避免在它后面接 iv 或 ii。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-neapolitan-resolution-p0301" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-neapolitan-resolution">拿波里和弦（♭II） / neapolitan.resolution</a><br><span class="ref-text">手册提炼：拿波里的 ♭2 通常下行到导音，再进入属；应避免在它后面接 iv 或 ii。</span></li></ul></div>
 
 <div class="ocr-text">第二十一章变和弦（三）285<br>
 例671<br>
@@ -1258,7 +1253,7 @@ A·斯特勒泰拉（1642一1682）：《弗罗莉杜罗》第三幕<br>
 ![桑桐《和声学教程》 PDF p.313（整页影印）](../assets/books/sangtong_tutorial/p0313.jpg)
 
 <!-- MANUAL-REFS:p0313 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m01-p0313" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m01">手册案例 M01 · 全音阶：缺少导音后的组织方式</a><br><span class="ref-text">例707｜德彪西《帆》<br>原书要点：建立在全音阶上的和声，其结构可追溯为升、降五音的属九和弦；实际相当于降E的降五音属九。<br>机制：全音阶没有半音导音，因此 V→I 的倾向被削弱；音高组织更多依赖音集、低音、音区与节奏的重复和变化。<br>读谱：先圈出是否只有全音阶六音，找有没有半音导音；再看低音是否提供唯一的方向感。<br>用法：需要弱化功能方向时，可选全音阶截段与属九变体，省略导音；用低音与音区变化组织段落。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m01-p0313" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m01">手册案例 M01 / 全音阶：缺少导音后的组织方式</a><br><span class="ref-text">例707｜德彪西《帆》<br>原书要点：建立在全音阶上的和声，其结构可追溯为升、降五音的属九和弦；实际相当于降E的降五音属九。<br>机制：全音阶没有半音导音，因此 V→I 的倾向被削弱；音高组织更多依赖音集、低音、音区与节奏的重复和变化。<br>读谱：先圈出是否只有全音阶六音，找有没有半音导音；再看低音是否提供唯一的方向感。<br>用法：需要弱化功能方向时，可选全音阶截段与属九变体，省略导音；用低音与音区变化组织段落。</span></li></ul></div>
 
 <div class="ocr-text">第二十二章变和弦（四）297<br>
 则应用更晚，约在19世纪末才较多使用。<br>
@@ -1299,7 +1294,7 @@ PP<br>
 ![桑桐《和声学教程》 PDF p.352（整页影印）](../assets/books/sangtong_tutorial/p0352.jpg)
 
 <!-- MANUAL-REFS:p0352 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-enharmonic-modulation-definition-p0352" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-modulation-definition">等音转调 · enharmonic-modulation.definition</a><br><span class="ref-text">手册提炼：等和弦转调把两调共同的大小七或减七和弦作等音功能重释，再按新调倾向解决。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0352-1-p0352" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0352-1">手册正文引用</a><br><span class="ref-text">减七由三个小三度叠置，完全对称；转位后小三度可写为增二度，用等音小三度替换即产生新减七。每个减七有三种等音写法（同一音响）和四个解决方向，可作为属功能、副属功能或导音和弦进入不同调（柴可夫斯基 PDF p.109；桑桐 PDF p.352–354）。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0352" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-enharmonic-modulation-definition-p0352" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-modulation-definition">等音转调 / enharmonic-modulation.definition</a><br><span class="ref-text">手册提炼：等和弦转调把两调共同的大小七或减七和弦作等音功能重释，再按新调倾向解决。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0352-1-p0352" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0352-1">手册正文引用</a><br><span class="ref-text">减七由三个小三度叠置，完全对称；转位后小三度可写为增二度，用等音小三度替换即产生新减七。每个减七有三种等音写法（同一音响）和四个解决方向，可作为属功能、副属功能或导音和弦进入不同调（柴可夫斯基 PDF p.109；桑桐 PDF p.352–354）。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0352" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">第二十七章等音转调（一）<br>
 一、概述<br>
@@ -1337,7 +1332,7 @@ PP<br>
 ![桑桐《和声学教程》 PDF p.354（整页影印）](../assets/books/sangtong_tutorial/p0354.jpg)
 
 <!-- MANUAL-REFS:p0354 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diminished-seventh-four-resolutions-p0354" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-four-resolutions">减七和弦与等音网络 · diminished-seventh.four-resolutions</a><br><span class="ref-text">手册提炼：同一减七音响可向四个方向解决，因而能通向二十四个调，是远关系转调的常用连接和弦。</span></li><li id="ref-claim-enharmonic-modulation-four-directions-p0354" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-modulation-four-directions">等音转调 · enharmonic-modulation.four-directions</a><br><span class="ref-text">手册提炼：减七和弦可向四个方向解决；大小七和弦因等音关系有两个解决方向，但实际路线受记谱与声部进行约束。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0354-1-p0354" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0354-1">手册正文引用</a><br><span class="ref-text">减七和弦可等音重写为四个不同根音的减七，分别解决到四个方向；同一减七音响因此可通向 24 个调（柴可夫斯基 PDF p.109；桑桐 PDF p.354）。大小七和弦可等音为德国增六或另一调属七，形成两个主要解决方向（《概述》PDF p.433–434）。等音转调的关键不只是“音响相同”，而是：</span></li><li id="ref-profile-profile-sangtong_tutorial-p0354" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-diminished-seventh-four-resolutions-p0354" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-diminished-seventh-four-resolutions">减七和弦与等音网络 / diminished-seventh.four-resolutions</a><br><span class="ref-text">手册提炼：同一减七音响可向四个方向解决，因而能通向二十四个调，是远关系转调的常用连接和弦。</span></li><li id="ref-claim-enharmonic-modulation-four-directions-p0354" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-enharmonic-modulation-four-directions">等音转调 / enharmonic-modulation.four-directions</a><br><span class="ref-text">手册提炼：减七和弦可向四个方向解决；大小七和弦因等音关系有两个解决方向，但实际路线受记谱与声部进行约束。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0354-1-p0354" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0354-1">手册正文引用</a><br><span class="ref-text">减七和弦可等音重写为四个不同根音的减七，分别解决到四个方向；同一减七音响因此可通向 24 个调（柴可夫斯基 PDF p.109；桑桐 PDF p.354）。大小七和弦可等音为德国增六或另一调属七，形成两个主要解决方向（《概述》PDF p.433–434）。等音转调要同时满足音响等值与功能重解释：</span></li><li id="ref-profile-profile-sangtong_tutorial-p0354" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">338中国艺术教育大系/音乐卷和声学教程<br>
 因此，--个减七和弦可以通过等音变化，改变其位置与功能意义而属于二十四个不同的调。<br>
@@ -1379,7 +1374,7 @@ VII=F:VIl2<br>
 ![桑桐《和声学教程》 PDF p.382（整页影印）](../assets/books/sangtong_tutorial/p0382.jpg)
 
 <!-- MANUAL-REFS:p0382 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-chord-material-p0382" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-chord-material">无调性与自由音高组织 · atonal.chord-material</a><br><span class="ref-text">手册提炼：后调性和弦不再只按三度叠置；三度/六度、四度/五度、二度/七度都可作为构建和弦的音程材料。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-chord-material-p0382" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-chord-material">无调性与自由音高组织 / atonal.chord-material</a><br><span class="ref-text">手册提炼：后调性和弦不再只按三度叠置；三度/六度、四度/五度、二度/七度都可作为构建和弦的音程材料。</span></li></ul></div>
 
 <div class="ocr-text">366中国艺术教育大系/音乐卷和声学教程<br>
 则：但它亦是一种不协和和弦的构成方法。和弦外音未予解决而形成的不协和和弦形态是传统<br>
@@ -1427,7 +1422,7 @@ VII=F:VIl2<br>
 ![桑桐《和声学教程》 PDF p.383（整页影印）](../assets/books/sangtong_tutorial/p0383.jpg)
 
 <!-- MANUAL-REFS:p0383 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-tonal-continuum-p0383" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-tonal-continuum">无调性与自由音高组织 · atonal.tonal-continuum</a><br><span class="ref-text">手册提炼：调性与无调性可按调中心引力的强弱排成连续范围；局部无调性可在模糊、过渡或属准备中发挥作用。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-tonal-continuum-p0383" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-tonal-continuum">无调性与自由音高组织 / atonal.tonal-continuum</a><br><span class="ref-text">手册提炼：调性与无调性可按调中心引力的强弱排成连续范围；局部无调性可在模糊、过渡或属准备中发挥作用。</span></li></ul></div>
 
 <div class="ocr-text">绪言367<br>
 调性观念的扩大化<br>
@@ -1475,7 +1470,7 @@ VII=F:VIl2<br>
 ![桑桐《和声学教程》 PDF p.410（整页影印）](../assets/books/sangtong_tutorial/p0410.jpg)
 
 <!-- MANUAL-REFS:p0410 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-symmetry-whole-tone-p0410" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-symmetry-whole-tone">对称音阶与有限移位 · symmetry.whole-tone</a><br><span class="ref-text">手册提炼：全音阶把八度等分为六个全音，只有两种不同组成音的移位，缺乏导音与纯五度，因而削弱功能调性。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0410-1-p0410" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0410-1">手册正文引用</a><br><span class="ref-text">全音阶：八度等分为六个全音，只有两种不同组成音的移位，无导音、无纯五度，功能属—主进行被削弱。适合悬浮、梦境、紧张渐强与色彩块（桑桐 PDF p.410）。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0410" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-symmetry-whole-tone-p0410" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-symmetry-whole-tone">对称音阶与有限移位 / symmetry.whole-tone</a><br><span class="ref-text">手册提炼：全音阶把八度等分为六个全音，只有两种不同组成音的移位，缺乏导音与纯五度，因而削弱功能调性。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0410-1-p0410" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0410-1">手册正文引用</a><br><span class="ref-text">全音阶：八度等分为六个全音，只有两种不同组成音的移位，无导音、无纯五度，功能属—主进行被削弱。适合悬浮、梦境、紧张渐强与色彩块（桑桐 PDF p.410）。</span></li><li id="ref-profile-profile-sangtong_tutorial-p0410" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">第三十二章各类调式音阶的和声方法（三）<br>
 五、全音音阶<br>
@@ -1512,7 +1507,7 @@ VII=F:VIl2<br>
 ![桑桐《和声学教程》 PDF p.423（整页影印）](../assets/books/sangtong_tutorial/p0423.jpg)
 
 <!-- MANUAL-REFS:p0423 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m02-p0423" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m02">手册案例 M02 · 八声音阶：音程模式决定身份</a><br><span class="ref-text">例935｜巴托克钢琴组曲 III<br>原书要点：音阶式运动虽缺降D音，八声音阶特性仍鲜明；前两小节有降五度五声音列特点。<br>机制：八声音阶由半音与全音交替构成；判断身份看小二、增二、大三度的固定排列，缺一个音仍是省略。<br>读谱：把旋律音按半音整数排列，找小二—大三或全—半的交替模式；确认缺的是哪个音，而非误判成其他音阶。<br>用法：写八声色彩时先定 1–2–1–2 的对称结构，可省略一个音避免过密；让特征小二度落在句法重音上。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m02-p0423" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m02">手册案例 M02 / 八声音阶：音程模式决定身份</a><br><span class="ref-text">例935｜巴托克钢琴组曲 III<br>原书要点：音阶式运动虽缺降D音，八声音阶特性仍鲜明；前两小节有降五度五声音列特点。<br>机制：八声音阶由半音与全音交替构成；判断身份看小二、增二、大三度的固定排列，缺一个音仍是省略。<br>读谱：把旋律音按半音整数排列，找小二—大三或全—半的交替模式；确认缺的是哪个音，再排除其他音阶。<br>用法：写八声色彩时先定 1–2–1–2 的对称结构，可省略一个音避免过密；让特征小二度落在句法重音上。</span></li></ul></div>
 
 <div class="ocr-text">第三十三章各类调式音阶的和声方法（四）<br>
 407<br>
@@ -1545,7 +1540,7 @@ ff<br>
 ![桑桐《和声学教程》 PDF p.498（整页影印）](../assets/books/sangtong_tutorial/p0498.jpg)
 
 <!-- MANUAL-REFS:p0498 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m03-p0498" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m03">手册案例 M03 · 复合和弦：两个完整和弦的叠置</a><br><span class="ref-text">例1106｜斯特拉文斯基《春之祭》<br>原书要点：下方为降F大三和弦（等音为 E），上方为降E属七第一转位，根音相差半音；两层结构明确、关系远，故是复合和弦。<br>机制：复合和弦由两个可分别命名的完整和弦同时构成；根音距离、音区分离与音色分工决定两层是否可辨。<br>读谱：分别给下方和上方写和弦名，确认两层各自完整；再看根音是否半音、音区是否拉开。<br>用法：写复合和弦时先分别写两个完整和弦，使根音相差半音或三全音，再用音区或节奏分开；避免随机堆音。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-example-m03-p0498" class="manual-ref-item" data-kind="example"><span class="ref-kind">案例</span><a href="../和声学手册.html#example-m03">手册案例 M03 / 复合和弦：两个完整和弦的叠置</a><br><span class="ref-text">例1106｜斯特拉文斯基《春之祭》<br>原书要点：下方为降F大三和弦（等音为 E），上方为降E属七第一转位，根音相差半音；两层结构明确、关系远，故是复合和弦。<br>机制：复合和弦由两个可分别命名的完整和弦同时构成；根音距离、音区分离与音色分工决定两层是否可辨。<br>读谱：分别给下方和上方写和弦名，确认两层各自完整；再看根音是否半音、音区是否拉开。<br>用法：写复合和弦时先分别写两个完整和弦，使根音相差半音或三全音，再用音区或节奏分开；避免随机堆音。</span></li></ul></div>
 
 <div class="ocr-text">第四十章和声材料与处理方法(五)<br>
 五、复合和声或复合和弦<br>
@@ -1584,7 +1579,7 @@ ff<br>
 ![桑桐《和声学教程》 PDF p.505（整页影印）](../assets/books/sangtong_tutorial/p0505.jpg)
 
 <!-- MANUAL-REFS:p0505 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-serialism-row-p0505" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-row">十二音序列与序列和声 · serialism.row</a><br><span class="ref-text">手册提炼：十二音技法以预先设计的十二音级排序为全曲音高材料，并通过移位、逆行、倒影、逆行倒影组织 48 种形式。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-serialism-row-p0505" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-serialism-row">十二音序列与序列和声 / serialism.row</a><br><span class="ref-text">手册提炼：十二音技法以预先设计的十二音级排序为全曲音高材料，并通过移位、逆行、倒影、逆行倒影组织 48 种形式。</span></li></ul></div>
 
 <div class="ocr-text">第四十一章和声材料与处理方法(六)<br>
 六、序列和声<br>
@@ -1618,7 +1613,7 @@ ff<br>
 ![桑桐《和声学教程》 PDF p.563（整页影印）](../assets/books/sangtong_tutorial/p0563.jpg)
 
 <!-- MANUAL-REFS:p0563 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-features-p0563" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-features">无调性与自由音高组织 · atonal.features</a><br><span class="ref-text">手册提炼：自由无调性常避免主和弦与大三、小三和弦，自由运用半音阶与不协和音，并让每首作品自定进行规则。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0563-1-p0563" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0563-1">手册正文引用</a><br><span class="ref-text">无调性避免形成可辨认的调中心。桑桐 PDF p.563 列出其主要特征：无主和弦、半音阶自由运用、纵向不协和、避免功能进行、织体多层次等。《概述》PDF p.536 把无调性定义为“避免形成任何调中心或中心的作曲方法”。分析时应关注：</span></li><li id="ref-profile-profile-sangtong_tutorial-p0563" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-atonal-features-p0563" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-atonal-features">无调性与自由音高组织 / atonal.features</a><br><span class="ref-text">手册提炼：自由无调性常避免主和弦与大三、小三和弦，自由运用半音阶与不协和音，并让每首作品自定进行规则。</span></li><li id="ref-prose-cite-sangtong_tutorial-p0563-1-p0563" class="manual-ref-item" data-kind="prose"><span class="ref-kind">正文引用</span><a href="../和声学手册.html#cite-sangtong_tutorial-p0563-1">手册正文引用</a><br><span class="ref-text">无调性避免形成可辨认的调中心。桑桐 PDF p.563 列出其主要特征：无主和弦、半音阶自由运用、纵向不协和、避免功能进行、织体多层次等。《概述》PDF p.536 把无调性定义为“避免形成任何调中心或中心的作曲方法”。分析时应关注：</span></li><li id="ref-profile-profile-sangtong_tutorial-p0563" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 桑桐教程</a><br><span class="ref-text">手册将本页列为《桑桐教程》代表页；该书定位：汉语功能体系和声的主干教材：写作规则、T–S–D、七/九和弦、离调、交替、转调、调式与近现代概览。</span></li></ul></div>
 
 <div class="ocr-text">第四十七章调性的类型（三）<br>
 三、无调性<br>

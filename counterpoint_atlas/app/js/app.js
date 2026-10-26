@@ -85,7 +85,7 @@
     }).filter(Boolean).join("");
     if (!chips) return "";
     return '<div class="evidence-links' + (compact ? " compact" : "") + '">' +
-      '<div class="evidence-label">教材依据 · 点击进入对应页与论点</div>' + chips + "</div>";
+      '<div class="evidence-label">教材依据 / 点击进入对应页与论点</div>' + chips + "</div>";
   }
 
   function manualAnchorFor(claimIds) {
@@ -121,7 +121,7 @@
       return '<article class="issue ' + esc(severity) + '">' +
         '<div class="issue-top"><span class="issue-dot"></span><b>' + esc(position) + "</b><span>" + esc(severityLabel(severity)) + "</span></div>" +
         "<p>" + esc(issue.message) + "</p>" +
-        (voices || issue.detail ? '<div class="issue-meta">' + esc(voices) + (voices && issue.detail ? " · " : "") + esc(issue.detail || "") + "</div>" : "") +
+        (voices || issue.detail ? '<div class="issue-meta">' + esc(voices) + (voices && issue.detail ? " / " : "") + esc(issue.detail || "") + "</div>" : "") +
         "</article>";
     }).join("") + (hidden > 0 ? '<div class="issue-overflow">另有 ' + hidden + ' 条同类检查未展开；先修前 ' + visible.length + ' 条，再重新生成以减少重复提示。</div>' : "");
   }
@@ -183,7 +183,7 @@
   }
 
   function planFact(label, value) {
-    const text = Array.isArray(value) ? value.join(" · ") : value;
+    const text = Array.isArray(value) ? value.join(" / ") : value;
     return '<div><dt>' + esc(label) + '</dt><dd>' + esc(text || "—") + "</dd></div>";
   }
 
@@ -192,7 +192,7 @@
     container.innerHTML = (sections || []).map((section) => {
       const checks = (section.checkpoints || []).map((item) => "<li>" + esc(item) + "</li>").join("");
       return '<article class="section-plan ' + esc(section.type) + '">' +
-        '<header><div><span class="plan-range">第 ' + section.startBar + "–" + section.endBar + ' 小节 · ' + section.bars + ' 小节</span><h4>' + esc(section.label) + '</h4></div><span class="plan-type">' + esc(section.type === "episode" ? "间插" : section.type === "middle" ? "中间部" : section.type === "stretto" ? "密接" : section.type === "pedal" ? "持续音" : section.type === "recap" ? "再现" : section.type === "coda" ? "终止" : "呈示") + "</span></header>" +
+        '<header><div><span class="plan-range">第 ' + section.startBar + "–" + section.endBar + ' 小节 / ' + section.bars + ' 小节</span><h4>' + esc(section.label) + '</h4></div><span class="plan-type">' + esc(section.type === "episode" ? "间插" : section.type === "middle" ? "中间部" : section.type === "stretto" ? "密接" : section.type === "pedal" ? "持续音" : section.type === "recap" ? "再现" : section.type === "coda" ? "终止" : "呈示") + "</span></header>" +
         '<p class="plan-function">' + esc(section.function) + "</p>" +
         '<dl class="plan-facts">' +
         planFact("材料", section.material) +
@@ -388,7 +388,7 @@
     }
     state.canonResult = result;
     const intervalLabel = $("#canonInterval").selectedOptions[0] ? $("#canonInterval").selectedOptions[0].textContent : String(interval);
-    $("#canonMeta").textContent = result.settings.voices + " 声部 · " + result.settings.cycles + " 轮 · " + (ENTRY_MODE_LABELS[entryMode] || entryMode) + " · " + (TRANSFORM_LABELS[transform] || transform) + " · " + intervalLabel + " · 延迟 " + delay + " 拍";
+    $("#canonMeta").textContent = result.settings.voices + " 声部 / " + result.settings.cycles + " 轮 / " + (ENTRY_MODE_LABELS[entryMode] || entryMode) + " / " + (TRANSFORM_LABELS[transform] || transform) + " / " + intervalLabel + " / 延迟 " + delay + " 拍";
     renderScoreRows($("#canonScore"), result.rows.map((row) => ({ name: row.name, marker: row.marker })), 4, "暂无可显示的卡农关系。");
     const rowRanges = {};
     result.rows.forEach((row) => { rowRanges[row.id] = row.range; });
@@ -482,7 +482,7 @@
     }
     state.fugueResult = result;
     const preferFlats = /b/.test(settings.key) || settings.key === "F";
-    $("#fugueMeta").textContent = result.subjectNames.length + " 音主题 · " + result.subjectSpan + " 拍 · " + settings.voices + " 声部 · 约 " + result.bars + " 小节计划";
+    $("#fugueMeta").textContent = result.subjectNames.length + " 音主题 / " + result.subjectSpan + " 拍 / " + settings.voices + " 声部 / 约 " + result.bars + " 小节计划";
     const invertibility = result.counterSubject && result.counterSubject.invertibility;
     const csNote = invertibility && invertibility.total
       ? "对题候选：原位协和 " + invertibility.directConsonant + "/" + invertibility.total + "，八度转位后仍协和 " + invertibility.passBoth + "/" + invertibility.total + "。转位失败处必须改音，不能直接当作固定对题。"
@@ -544,7 +544,7 @@
 
   function init() {
     if (!D || !E) {
-      document.body.innerHTML = '<div style="padding:40px;color:#fff;font-family:sans-serif">资源加载失败：请确认 theory-data.js、engine.js、evidence-links.js 与 app.js 均存在。</div>';
+      document.body.innerHTML = '<div style="padding:40px;color:var(--theme-text);font-family:sans-serif">资源加载失败：请确认 theory-data.js、engine.js、evidence-links.js 与 app.js 均存在。</div>';
       return;
     }
     initTabs();
@@ -554,7 +554,7 @@
     initFugue();
     initChecker();
     const footer = $(".footer span");
-    if (footer) footer.textContent = "复调推演台 · " + Object.keys(L).length + " 条论点可回查 · 规则筛选器，不冒充完整作曲";
+    if (footer) footer.textContent = "复调推演台 / " + Object.keys(L).length + " 条论点可回查";
   }
 
   init();

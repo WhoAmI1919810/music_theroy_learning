@@ -8,7 +8,7 @@
     "citations": [
       {
         "bookId": "yang_species",
-        "bookTitle": "对位法（第一册）·分类对位法",
+        "bookTitle": "对位法（第一册）：分类对位法",
         "author": "杨勇",
         "pdfPage": 12,
         "printedPage": 3,
@@ -100,7 +100,7 @@
     "citations": [
       {
         "bookId": "yang_free",
-        "bookTitle": "对位法（第二册）·自由对位法",
+        "bookTitle": "对位法（第二册）：自由对位法",
         "author": "杨勇",
         "pdfPage": 165,
         "printedPage": 155,
@@ -126,7 +126,7 @@
     "citations": [
       {
         "bookId": "yang_species",
-        "bookTitle": "对位法（第一册）·分类对位法",
+        "bookTitle": "对位法（第一册）：分类对位法",
         "author": "杨勇",
         "pdfPage": 20,
         "printedPage": 11,
@@ -172,7 +172,7 @@
     "citations": [
       {
         "bookId": "yang_species",
-        "bookTitle": "对位法（第一册）·分类对位法",
+        "bookTitle": "对位法（第一册）：分类对位法",
         "author": "杨勇",
         "pdfPage": 25,
         "printedPage": 16,
@@ -208,7 +208,7 @@
     "citations": [
       {
         "bookId": "yang_species",
-        "bookTitle": "对位法（第一册）·分类对位法",
+        "bookTitle": "对位法（第一册）：分类对位法",
         "author": "杨勇",
         "pdfPage": 30,
         "printedPage": 21,
@@ -254,7 +254,7 @@
     "citations": [
       {
         "bookId": "yang_species",
-        "bookTitle": "对位法（第一册）·分类对位法",
+        "bookTitle": "对位法（第一册）：分类对位法",
         "author": "杨勇",
         "pdfPage": 39,
         "printedPage": 30,
@@ -734,7 +734,7 @@
       },
       {
         "bookId": "yang_free",
-        "bookTitle": "对位法（第二册）·自由对位法",
+        "bookTitle": "对位法（第二册）：自由对位法",
         "author": "杨勇",
         "pdfPage": 158,
         "printedPage": 148,

@@ -59,10 +59,10 @@ function renderTerm(term, titleById) {
     ? '<p class="term-sources"><span class="term-label">教材原页</span>' + term.sources.map((source) => {
       const title = source.title ? ' title="' + esc(source.title) + '"' : "";
       return '<a href="' + esc(source.href) + '"' + title + '>' + esc(source.label) + "</a>";
-    }).join(" · ") + "</p>"
+    }).join(" / ") + "</p>"
     : "";
   const see = term.see && term.see.length
-    ? '<p class="term-see">另见：' + term.see.map((id) => '<a href="#' + esc(id) + '">' + esc(titleById[id]) + "</a>").join(" · ") + "</p>"
+    ? '<p class="term-see">另见：' + term.see.map((id) => '<a href="#' + esc(id) + '">' + esc(titleById[id]) + "</a>").join(" / ") + "</p>"
     : "";
   return '<article class="term-entry" id="' + esc(term.id) + '" data-subject="' + esc(term.subject) + '">'
     + '<div class="term-name"><h4>' + esc(term.title) + "</h4>" + meta.join("") + "</div>"
@@ -82,7 +82,7 @@ function main() {
   const filters = ['<button type="button" data-subject-filter="all" aria-pressed="true">全部 ' + terms.length + "</button>"];
   const indexLinks = [];
   for (const subject of subjects) {
-    indexLinks.push('<a href="#' + esc(subject.id) + '"><b>' + esc(subject.label) + "</b><span>" + esc(subject.en) + " · " + counts[subject.id] + " 条</span></a>");
+    indexLinks.push('<a href="#' + esc(subject.id) + '"><b>' + esc(subject.label) + "</b><span>" + esc(subject.en) + " / " + counts[subject.id] + " 条</span></a>");
     filters.push('<button type="button" data-subject-filter="' + esc(subject.id) + '" aria-pressed="false">' + esc(subject.label) + " " + counts[subject.id] + "</button>");
   }
 
@@ -111,7 +111,7 @@ function main() {
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0b1119">
 <meta name="description" content="音乐理论工作台全站名词解释：和声、曲式、配器与复调术语索引，含可执行写法、检查步骤、曲例与教材原页链接。">
-<title>名词解释 · 音乐理论工作台</title>
+<title>名词解释 / 音乐理论工作台</title>
 ${THEME_INIT}
 <link rel="stylesheet" href="../site-theme.css" data-site-theme-css>
 <link rel="stylesheet" href="glossary.css">
@@ -120,19 +120,18 @@ ${THEME_INIT}
 <a class="skip" href="#main">跳到主要内容</a>
 <main id="main"><div class="wrap">
 <header class="glossary-hero">
-<p class="eyebrow">全站名词索引 · GLOSSARY</p>
+<p class="eyebrow">全站名词索引 / GLOSSARY</p>
 <h1>名词解释</h1>
-<p class="lead">${esc(data.scope)}。解释先给判别条件，再给可执行的写法与排错步骤；有教材原页的条目直接链到扫描页，有作品例证的条目写明段落、乐器与听感。</p>
-<ul class="glossary-facts"><li><b>${subjects.length}</b> 个学科</li><li><b>${terms.length}</b> 条术语</li><li><b>${enrichedCount}</b> 条含写法或例证</li><li><b>${sourceCount}</b> 个教材链接</li><li>搜索按 / 聚焦</li></ul>
+<p class="lead">查和声、曲式、配器与复调的术语、判定条件、写法与检查步骤，并附教材原页和作品例证。</p>
+<ul class="glossary-facts"><li><b>${subjects.length}</b> 个学科</li><li><b>${terms.length}</b> 条术语</li><li><b>${enrichedCount}</b> 条含写法或例证</li><li><b>${sourceCount}</b> 个教材链接</li></ul>
 </header>
 <section class="glossary-tools" aria-label="术语筛选">
 <label class="term-search"><span>查找名词</span><input id="termSearch" type="search" placeholder="输入中文、英文、缩写或释义关键词…" autocomplete="off" aria-label="搜索术语"></label>
 <div class="subject-filters" role="group" aria-label="按学科筛选">${filters.join("")}</div>
-<p class="result-count" id="resultCount" aria-live="polite">显示 ${terms.length} / ${terms.length} 个词条</p>
+<p class="result-count" id="resultCount" aria-live="polite">${terms.length} 条术语</p>
 </section>
 <nav class="subject-index" aria-label="学科索引">${indexLinks.join("")}</nav>
 ${sections.join("")}
-<footer class="glossary-footer"><p>收词范围：${esc(data.scope)}。教材链接打开该书的引用原页；页码标签优先显示印刷页，无印刷页信息时显示 PDF 物理页。具体和弦拼写、乐器音域与推演参数保留在各科工具中。</p></footer>
 </div></main>
 <script src="../site-nav.js" data-site-nav></script>
 <script src="glossary.js"></script>

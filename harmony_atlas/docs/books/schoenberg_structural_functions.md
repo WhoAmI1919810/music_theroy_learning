@@ -1,15 +1,10 @@
 # 勋伯格《和声的结构功能》
 
 > **PDF 文件**：`勋伯格《和声的结构功能》.pdf`  
-> **物理页数**：236（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.873  
-> **字符数**：17291
+> **总页数**：236  
+> **引用页**：14
 
-本文件收录**理论手册实际引用的 14 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.9](#p0009) · [p.11](#p0011) · [p.44](#p0044) · [p.60](#p0060) · [p.68](#p0068) · [p.89](#p0089) · [p.98](#p0098) · [p.143](#p0143) · [p.145](#p0145) · [p.166](#p0166) · [p.171](#p0171) · [p.173](#p0173) · [p.178](#p0178) · [p.202](#p0202)
+**快速跳页**：[p.9](#p0009) [p.11](#p0011) [p.44](#p0044) [p.60](#p0060) [p.68](#p0068) [p.89](#p0089) [p.98](#p0098) [p.143](#p0143) [p.145](#p0145) [p.166](#p0166) [p.171](#p0171) [p.173](#p0173) [p.178](#p0178) [p.202](#p0202)
 
 ---
 
@@ -20,7 +15,7 @@
 ![勋伯格《和声的结构功能》 PDF p.9（整页影印）](../assets/books/schoenberg_structural_functions/p0009.jpg)
 
 <!-- MANUAL-REFS:p0009 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0009" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 · voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-claim-seventh-general-resolution-p0009" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 · seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0009" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-voice-leading-parallels-p0009" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-voice-leading-parallels">声部进行与不协和解决 / voice-leading.parallels</a><br><span class="ref-text">手册提炼：平行纯五度、纯八度削弱声部独立性，因此传统调性写作把它们视为需要避免的进行。</span></li><li id="ref-claim-seventh-general-resolution-p0009" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-seventh-general-resolution">七和弦、九和弦与不协和等级 / seventh.general-resolution</a><br><span class="ref-text">手册提炼：七和弦是不协和和弦，需准备并按倾向解决；其七音通常下行级进，属七是最强的功能和声形态。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0009" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">声部进行<br>
 连接和弦时，四个声部（普通用高音部、中音部、次中音<br>
@@ -56,7 +51,7 @@ b)<br>
 ![勋伯格《和声的结构功能》 PDF p.11（整页影印）](../assets/books/schoenberg_structural_functions/p0011.jpg)
 
 <!-- MANUAL-REFS:p0011 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-root-motion-fourth-up-p0011" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-root-motion-fourth-up">自然音级功能：T–S–D · root-motion.fourth-up</a><br><span class="ref-text">手册提炼：根音向上四度的进行具有最强的功能推进力；新根音把前一和弦根音纳入自身结构，从听感上提升其功能等级。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0011" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-root-motion-fourth-up-p0011" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-root-motion-fourth-up">自然音级功能：T–S–D / root-motion.fourth-up</a><br><span class="ref-text">手册提炼：根音向上四度的进行具有最强的功能推进力；新根音把前一和弦根音纳入自身结构，从听感上提升其功能等级。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0011" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">一个和弦的结构上的意义是完全根据音阶上的级而决定<br>
 的。把三音、五音或七音用在低音部只是为了使“第二曲调”<br>
@@ -109,7 +104,7 @@ VIIV<br>
 ![勋伯格《和声的结构功能》 PDF p.44（整页影印）](../assets/books/schoenberg_structural_functions/p0044.jpg)
 
 <!-- MANUAL-REFS:p0044 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-wandering-chords-p0044" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-wandering-chords">功能网与功能转换 · function-network.wandering-chords</a><br><span class="ref-text">手册提炼：游移和弦不固定属于某一调，其功能由前后和弦决定，并可在多个方向与远关系调之间连接；同一和弦因此可被重新解释。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0044" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-function-network-wandering-chords-p0044" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-function-network-wandering-chords">功能网与功能转换 / function-network.wandering-chords</a><br><span class="ref-text">手册提炼：游移和弦不固定属于某一调，其功能由前后和弦决定，并可在多个方向与远关系调之间连接；同一和弦因此可被重新解释。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0044" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">第五章<br>
 变和弦<br>
@@ -140,7 +135,7 @@ c)<br>
 ![勋伯格《和声的结构功能》 PDF p.60（整页影印）](../assets/books/schoenberg_structural_functions/p0060.jpg)
 
 <!-- MANUAL-REFS:p0060 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-neutral-chord-double-label-p0060" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-neutral-chord-double-label">中介和弦与转调 · pivot.neutral-chord-double-label</a><br><span class="ref-text">手册提炼：转调初期以两调共同的中立和弦为媒介，并对其作双重功能标记；随后进入新调属和弦，再用终止式确认新调。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0060" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-pivot-neutral-chord-double-label-p0060" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-pivot-neutral-chord-double-label">中介和弦与转调 / pivot.neutral-chord-double-label</a><br><span class="ref-text">手册提炼：转调初期以两调共同的中立和弦为媒介，并对其作双重功能标记；随后进入新调属和弦，再用终止式确认新调。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0060" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">一下，只用一个自然音阶以外的和弦不能建立领域，也不能明<br>
 确地离弃一个领域。这种和弦究竟归入哪一领域，应决定于<br>
@@ -200,7 +195,7 @@ V<br>
 ![勋伯格《和声的结构功能》 PDF p.68（整页影印）](../assets/books/schoenberg_structural_functions/p0068.jpg)
 
 <!-- MANUAL-REFS:p0068 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0068" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0068" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">75<br>
 #<br>
@@ -262,7 +257,7 @@ sa<br>
 ![勋伯格《和声的结构功能》 PDF p.89（整页影印）](../assets/books/schoenberg_structural_functions/p0089.jpg)
 
 <!-- MANUAL-REFS:p0089 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-distance-p0089" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-distance">转调体系：类型、距离与确认 · modulation.distance</a><br><span class="ref-text">手册提炼：调性远近应综合调号、共同和弦、主音距离与转调方法来判定，不能只看调号差。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0089" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-distance-p0089" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-distance">转调体系：类型、距离与确认 / modulation.distance</a><br><span class="ref-text">手册提炼：调性远近应综合调号、共同和弦、主音距离与转调方法来判定，不能只看调号差。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0089" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">具多芬：《奏曲》，作品7，回旋曲<br>
 VI<br>
@@ -280,7 +275,7 @@ VI<br>
 ![勋伯格《和声的结构功能》 PDF p.98（整页影印）](../assets/books/schoenberg_structural_functions/p0098.jpg)
 
 <!-- MANUAL-REFS:p0098 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0098" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0098" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">舒柏特：《在河上》<br>
 Derdu solustigrauschtestdu heller,wilder Fluss, le still bist dug<br>
@@ -313,7 +308,7 @@ Es dunkelt schon<br>
 ![勋伯格《和声的结构功能》 PDF p.143（整页影印）](../assets/books/schoenberg_structural_functions/p0143.jpg)
 
 <!-- MANUAL-REFS:p0143 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0143" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0143" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">后乐句<br>
 2)<br>
@@ -353,7 +348,7 @@ IV-V-IIV-I-V1<br>
 ![勋伯格《和声的结构功能》 PDF p.145（整页影印）](../assets/books/schoenberg_structural_functions/p0145.jpg)
 
 <!-- MANUAL-REFS:p0145 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-micro-macro-p0145" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-micro-macro">曲式中的和声策略 · form.micro-macro</a><br><span class="ref-text">手册提炼：微观和声事件需与宏观调性布局互相校验，才能解释其在曲式中的功能。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0145" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-micro-macro-p0145" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-micro-macro">曲式中的和声策略 / form.micro-macro</a><br><span class="ref-text">手册提炼：微观和声事件需与宏观调性布局互相校验，才能解释其在曲式中的功能。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0145" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">A<br>
 IIA<br>
@@ -387,7 +382,7 @@ V)在I上开始。在一般情况下，对比性的中段不从用以开始<br>
 ![勋伯格《和声的结构功能》 PDF p.166（整页影印）](../assets/books/schoenberg_structural_functions/p0166.jpg)
 
 <!-- MANUAL-REFS:p0166 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0166" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0166" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">持续音<br>
 持续音是一种具有延迟或约束性能的作曲技巧，它可以<br>
@@ -415,7 +410,7 @@ V)在I上开始。在一般情况下，对比性的中段不从用以开始<br>
 ![勋伯格《和声的结构功能》 PDF p.171（整页影印）](../assets/books/schoenberg_structural_functions/p0171.jpg)
 
 <!-- MANUAL-REFS:p0171 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0171" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0171" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">等40<br>
 等<br>
@@ -448,7 +443,7 @@ M之前有一段迁回过程；也许这说明了为什么要进入中音大<br>
 ![勋伯格《和声的结构功能》 PDF p.173（整页影印）](../assets/books/schoenberg_structural_functions/p0173.jpg)
 
 <!-- MANUAL-REFS:p0173 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-sonata-conflict-p0173" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-sonata-conflict">曲式中的和声策略 · form.sonata-conflict</a><br><span class="ref-text">手册提炼：奏鸣曲呈示部建立主调与副调的主题/调性冲突，展开部扩大不稳定，再现部把副调主题带回主调解决冲突。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0173" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-sonata-conflict-p0173" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-sonata-conflict">曲式中的和声策略 / form.sonata-conflict</a><br><span class="ref-text">手册提炼：奏鸣曲呈示部建立主调与副调的主题/调性冲突，展开部扩大不稳定，再现部把副调主题带回主调解决冲突。</span></li><li id="ref-profile-profile-schoenberg_structural_functions-p0173" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">①Mm册<br>
 d）《奏骗曲》，作品7<br>
@@ -478,7 +473,7 @@ d）《奏骗曲》，作品7<br>
 ![勋伯格《和声的结构功能》 PDF p.178（整页影印）](../assets/books/schoenberg_structural_functions/p0178.jpg)
 
 <!-- MANUAL-REFS:p0178 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0178" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0178" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">比较之下，海顿在他的《G大调交响曲（惊)》中使用了<br>
 更多、更远的领域，其中甚至有一个领域是属于间接远关系<br>
@@ -507,7 +502,7 @@ VI<br>
 ![勋伯格《和声的结构功能》 PDF p.202（整页影印）](../assets/books/schoenberg_structural_functions/p0202.jpg)
 
 <!-- MANUAL-REFS:p0202 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0202" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-schoenberg_structural_functions-p0202" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 和声的结构功能</a><br><span class="ref-text">手册将本页列为《和声的结构功能》代表页；该书定位：把功能和声放回结构目的：根音进行、代替音与领域、游移和弦、扩张调性，以及乐句、乐段、过渡、贯串和持续音如何承担曲式功能。</span></li></ul></div>
 
 <div class="ocr-text">贝多芬的引子，和这位伟大的音乐家所创作的一切作品<br>
 一样，一开始就部分地介绍了后面的戏剧化的音乐内容。《莱<br>

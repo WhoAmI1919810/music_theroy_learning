@@ -3,7 +3,7 @@
   "books": [
     {
       "id": "qian1",
-      "short": "钱亦平·上",
+      "short": "钱亦平（上）",
       "title": "钱亦平《音乐作品分析简明教程（上）》",
       "file": "音乐作品分析简明教程（上） (钱亦平编著) (Z-Library).pdf",
       "pages": 376,
@@ -11,7 +11,7 @@
     },
     {
       "id": "qian2",
-      "short": "钱亦平·下",
+      "short": "钱亦平（下）",
       "title": "钱亦平《音乐作品分析简明教程（下）》",
       "file": "音乐作品分析简明教程 下册 附谱例 (钱亦平编著) (Z-Library).pdf",
       "pages": 348,
@@ -1630,7 +1630,7 @@
         {
           "book": "lizhenhua",
           "page": 14,
-          "label": "李贞华 · 单一部实例分析"
+          "label": "李贞华：单一部实例分析"
         }
       ],
       "relatedClaims": [
@@ -1699,12 +1699,12 @@
         {
           "book": "lizhenhua",
           "page": 21,
-          "label": "李贞华 · 起承转合乐段"
+          "label": "李贞华：起承转合乐段"
         },
         {
           "book": "qian1",
           "page": 36,
-          "label": "钱亦平 · 四乐句乐段例"
+          "label": "钱亦平：四乐句乐段例"
         }
       ],
       "relatedClaims": [
@@ -1773,7 +1773,7 @@
         {
           "book": "lizhenhua",
           "page": 32,
-          "label": "李贞华 · 扩充性乐段"
+          "label": "李贞华：扩充性乐段"
         }
       ],
       "relatedClaims": [
@@ -1830,7 +1830,7 @@
         {
           "book": "lizhenhua",
           "page": 42,
-          "label": "李贞华 · 并列单二部"
+          "label": "李贞华：并列单二部"
         }
       ],
       "relatedClaims": [
@@ -1842,7 +1842,7 @@
     {
       "id": "bach-english-sarabande",
       "composer": "巴赫",
-      "title": "第二英国组曲·萨拉班德",
+      "title": "第二英国组曲：萨拉班德",
       "work": "英国组曲 BWV 807",
       "form": "binary",
       "summary": "古二部曲式。第一部分从主调走向属调并反复，第二部分从属方向展开、模进，最后回到主调闭合。",
@@ -1887,7 +1887,7 @@
         {
           "book": "lizhenhua",
           "page": 52,
-          "label": "李贞华 · 古二部曲式"
+          "label": "李贞华：古二部曲式"
         }
       ],
       "relatedClaims": [
@@ -1950,7 +1950,7 @@
         {
           "book": "lizhenhua",
           "page": 71,
-          "label": "李贞华 · 对比性再现单三部"
+          "label": "李贞华：对比性再现单三部"
         }
       ],
       "relatedClaims": [
@@ -2013,12 +2013,12 @@
         {
           "book": "lizhenhua",
           "page": 77,
-          "label": "李贞华 · 混合性中段"
+          "label": "李贞华：混合性中段"
         },
         {
           "book": "qian1",
           "page": 133,
-          "label": "钱亦平 · 阿尼特拉舞曲例"
+          "label": "钱亦平：阿尼特拉舞曲例"
         }
       ],
       "relatedClaims": [
@@ -2081,12 +2081,12 @@
         {
           "book": "lizhenhua",
           "page": 86,
-          "label": "李贞华 · 三声中部复三部"
+          "label": "李贞华：三声中部复三部"
         },
         {
           "book": "qian1",
           "page": 184,
-          "label": "钱亦平 · c小调夜曲例"
+          "label": "钱亦平：c小调夜曲例"
         }
       ],
       "relatedClaims": [
@@ -2171,7 +2171,7 @@
         {
           "book": "lizhenhua",
           "page": 115,
-          "label": "李贞华 · 19世纪以前回旋曲式实例"
+          "label": "李贞华：19世纪以前回旋曲式实例"
         }
       ],
       "relatedClaims": [
@@ -2183,7 +2183,7 @@
     {
       "id": "bach-crucifixus",
       "composer": "巴赫",
-      "title": "《b小调弥撒》第16首·碟刑",
+      "title": "b小调弥撒 第16首：碟刑",
       "work": "Mass in B minor, Crucifixus",
       "form": "variation",
       "summary": "固定低音变奏。四小节低音主题反复出现，上方声部与和声配置持续变化，形成帕萨卡利亚式结构。",
@@ -2246,7 +2246,7 @@
         {
           "book": "lizhenhua",
           "page": 157,
-          "label": "李贞华 · 固定低音变奏"
+          "label": "李贞华：固定低音变奏"
         }
       ],
       "relatedClaims": [
@@ -2315,7 +2315,7 @@
         {
           "book": "lizhenhua",
           "page": 165,
-          "label": "李贞华 · 固定和声变奏"
+          "label": "李贞华：固定和声变奏"
         }
       ],
       "relatedClaims": [
@@ -2384,7 +2384,7 @@
         {
           "book": "lizhenhua",
           "page": 196,
-          "label": "李贞华 · 装饰变奏"
+          "label": "李贞华：装饰变奏"
         }
       ],
       "relatedClaims": [
@@ -2453,7 +2453,7 @@
         {
           "book": "gaiqius",
           "page": 4,
-          "label": "该丘斯 · 基础动机与变奏"
+          "label": "该丘斯：基础动机与变奏"
         }
       ],
       "relatedClaims": [
@@ -2527,7 +2527,7 @@
         {
           "book": "lizhenhua",
           "page": 238,
-          "label": "李贞华 · 成熟奏鸣曲式实例"
+          "label": "李贞华：成熟奏鸣曲式实例"
         }
       ],
       "relatedClaims": [
@@ -2590,7 +2590,7 @@
         {
           "book": "qian2",
           "page": 11,
-          "label": "钱亦平·下 · 奏鸣曲式实例"
+          "label": "钱亦平（下）：奏鸣曲式实例"
         }
       ],
       "relatedClaims": [
@@ -2676,7 +2676,7 @@
         {
           "book": "qian2",
           "page": 52,
-          "label": "钱亦平·下 · 叙事曲分析"
+          "label": "钱亦平（下）：叙事曲分析"
         }
       ],
       "relatedClaims": [
@@ -2773,7 +2773,7 @@
         {
           "book": "qian2",
           "page": 93,
-          "label": "钱亦平·下 · 回旋奏鸣曲式实例"
+          "label": "钱亦平（下）：回旋奏鸣曲式实例"
         }
       ],
       "relatedClaims": [
@@ -2854,7 +2854,7 @@
         {
           "book": "qian2",
           "page": 184,
-          "label": "钱亦平·下 · 混合曲式实例"
+          "label": "钱亦平（下）：混合曲式实例"
         }
       ],
       "relatedClaims": [
@@ -2939,7 +2939,7 @@
         {
           "book": "lizhenhua",
           "page": 307,
-          "label": "李贞华 · 集中对称曲式"
+          "label": "李贞华：集中对称曲式"
         }
       ],
       "relatedClaims": [

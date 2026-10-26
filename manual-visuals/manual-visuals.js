@@ -341,7 +341,7 @@
     var flow = element('div', 'mtv-diagnostic');
     rows.forEach(function (cells, index) {
       var step = element('article', 'mtv-diagnostic-step');
-      append(step, element('h4', '', String(index + 1).padStart(2, '0') + ' · ' + cellText(cells[0])));
+      append(step, element('h4', '', String(index + 1).padStart(2, '0') + ' / ' + cellText(cells[0])));
       append(step,
         field('先问', cellText(cells[1])),
         field('常见错误', cellText(cells[2]), 'is-risk'),
@@ -434,7 +434,7 @@
     rows.forEach(function (cells, index) {
       var card = element('article', 'mtv-principle');
       var head = element('div', 'mtv-principle-head');
-      append(head, element('h4', '', String(index + 1).padStart(2, '0') + ' · ' + cellText(cells[0])), badge('原理', 'gold'));
+      append(head, element('h4', '', String(index + 1).padStart(2, '0') + ' / ' + cellText(cells[0])), badge('原理', 'gold'));
       var flow = element('div', 'mtv-principle-flow');
       append(flow,
         field('物理 / 听觉依据', cellText(cells[1])),

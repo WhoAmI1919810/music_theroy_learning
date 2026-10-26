@@ -42,7 +42,7 @@
   function sourceLink(source, index) {
     const book = bookById[source.book];
     const title = book ? book.short || book.title : source.book;
-    const label = source.label || title + " · PDF p." + source.page;
+    const label = source.label || title + " / PDF p." + source.page;
     return '<a class="source-link" href="' + pageHref(source.book, source.page, source.ref) + '"' +
       (index === 0 ? ' data-primary="true"' : '') + '>' + escapeHtml(label) + ' ↗</a>';
   }
@@ -158,7 +158,7 @@
       const width = node.width || 142, height = node.height || 54;
       const x = Number(node.x) - width / 2, y = Number(node.y) - height / 2;
       return '<g class="map-node" data-node="' + node.id + '" data-layer="' + node.layer + '" tabindex="0" role="button" aria-label="' + escapeHtml(node.label + "：" + node.summary) + '">' +
-        '<rect x="' + x + '" y="' + y + '" width="' + width + '" height="' + height + '" rx="10"></rect>' +
+        '<rect x="' + x + '" y="' + y + '" width="' + width + '" height="' + height + '"></rect>' +
         '<text x="' + (x + 12) + '" y="' + (y + 22) + '" font-size="14" font-weight="700">' + escapeHtml(node.label) + '</text>' +
         '<text class="node-en" x="' + (x + 12) + '" y="' + (y + 40) + '">' + escapeHtml(node.en || '') + '</text>' +
         '</g>';
@@ -181,6 +181,9 @@
     const node = nodes.find((item) => item.id === nodeId);
     if (!node) return;
     $$('.map-node').forEach((element) => element.classList.toggle('selected', element.dataset.node === nodeId));
+    $$('.edge-group').forEach((element) => {
+      element.classList.toggle('is-related', element.dataset.from === nodeId || element.dataset.to === nodeId);
+    });
     const caseLinks = (node.cases || []).map((id) => caseById[id]).filter(Boolean);
     const citationLinks = claimSources(node.claims || []).slice(0, 8).map((source, index) => sourceLink(source, index)).join('');
     $('#mapDetail').innerHTML = '<span class="en">' + escapeHtml(node.en || '') + '</span><h3>' + escapeHtml(node.label) + '</h3>' +
@@ -195,8 +198,8 @@
       activatePanel('cases');
       showCase(link.dataset.caseJump, true);
     }));
-    if (scroll !== false && window.innerWidth < 1030) $('#mapDetail').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
-    $('#mapHint').textContent = node.label + ' · ' + (layers.find((layer) => layer.id === node.layer) || {}).label;
+    if (scroll !== false && window.innerWidth < 1030) $('#mapDetail').scrollIntoView({ block: 'nearest' });
+    $('#mapHint').textContent = node.label + ' / ' + (layers.find((layer) => layer.id === node.layer) || {}).label;
   }
 
   function filterMap(layerId) {
@@ -263,7 +266,7 @@
     if (close) close.addEventListener('click', () => { $('#formDetail').hidden = true; });
     if (scroll) {
       activatePanel('forms');
-      $('#formDetail').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      $('#formDetail').scrollIntoView({ block: 'start' });
     }
   }
 
@@ -321,10 +324,10 @@
     const tonal = (item.tonalPath || []).map((step) => '<div class="tonal-step ' + (step.state || '') + '"><b>' + escapeHtml(step.label) + '</b><span>' + escapeHtml(step.note || '') + '</span></div>').join('');
     const image = item.image ? '../docs/assets/cases/' + item.image : pageImage(source.book, source.page);
     $('#caseDetail').hidden = false;
-    $('#caseDetail').innerHTML = '<div class="form-detail-head"><div><span class="en">' + escapeHtml(form ? form.en : '') + '</span><h2>' + escapeHtml(item.composer + '《' + item.title + '》') + '</h2><p style="margin:5px 0 0;color:var(--theme-muted);font-size:12px">' + escapeHtml(form ? form.label : '') + (item.work ? ' · ' + escapeHtml(item.work) : '') + '</p></div><button class="close-detail" type="button" data-close-case>收起</button></div>' +
+    $('#caseDetail').innerHTML = '<div class="form-detail-head"><div><span class="en">' + escapeHtml(form ? form.en : '') + '</span><h2>' + escapeHtml(item.composer + '《' + item.title + '》') + '</h2><p style="margin:5px 0 0;color:var(--theme-muted);font-size:12px">' + escapeHtml(form ? form.label : '') + (item.work ? ' / ' + escapeHtml(item.work) : '') + '</p></div><button class="close-detail" type="button" data-close-case>收起</button></div>' +
       '<div class="big-strip">' + renderStrip(item.structure) + '</div>' +
       (tonal ? '<div class="tonal-track" aria-label="调性路径">' + tonal + '</div>' : '') +
-      '<div class="case-detail-grid"><div><a class="case-score-link" href="' + pageHref(source.book, source.page) + '" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="' + escapeHtml(image) + '" alt="' + escapeHtml(item.composer + '《' + item.title + '》教材影印页') + '"><figcaption>教材影印 · ' + escapeHtml((bookById[source.book] || {}).short || source.book) + ' · PDF p.' + escapeHtml(source.page) + ' ↗</figcaption></a></div>' +
+      '<div class="case-detail-grid"><div><a class="case-score-link" href="' + pageHref(source.book, source.page) + '" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="' + escapeHtml(image) + '" alt="' + escapeHtml(item.composer + '《' + item.title + '》教材影印页') + '"><figcaption>教材影印 / ' + escapeHtml((bookById[source.book] || {}).short || source.book) + ' / PDF p.' + escapeHtml(source.page) + ' ↗</figcaption></a></div>' +
       '<div class="case-notes"><p>' + escapeHtml(item.analysis) + '</p><h4>听什么</h4><ul>' + (item.cues || []).map((cue) => '<li>' + escapeHtml(cue) + '</li>').join('') + '</ul>' +
       '<h4>教材依据</h4><div class="case-sources">' + sources + '</div>' +
       (item.relatedClaims && item.relatedClaims.length ? '<h4>对应理论</h4><div class="case-sources">' + item.relatedClaims.map((id) => claimById[id] ? '<a class="source-link" href="#sources" data-claim-jump="' + id + '">' + escapeHtml(claimById[id].short || claimById[id].topic) + '</a>' : '').join('') + '</div>' : '') +
@@ -333,11 +336,11 @@
     $$('[data-claim-jump]', $('#caseDetail')).forEach((link) => link.addEventListener('click', (event) => {
       event.preventDefault(); activatePanel('sources');
       const target = document.getElementById(link.dataset.claimJump);
-      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (target) target.scrollIntoView({ block: 'start' });
     }));
     if (scroll) {
       activatePanel('cases');
-      $('#caseDetail').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      $('#caseDetail').scrollIntoView({ block: 'start' });
     }
   }
 
@@ -345,7 +348,7 @@
     $('#sourceGrid').innerHTML = books.map((book) => {
       const count = claims.reduce((total, claim) => total + (claim.books || []).filter((source) => source.book === book.id).length, 0);
       const caseCount = cases.reduce((total, item) => total + (item.sources || []).filter((source) => source.book === book.id).length, 0);
-      return '<article class="source-card"><h3>' + escapeHtml(book.title) + '</h3><div class="meta">' + escapeHtml(book.short || book.id) + ' · ' + book.pages + ' 页 · ' + count + ' 条论点引用 · ' + caseCount + ' 个案例页</div>' +
+      return '<article class="source-card"><h3>' + escapeHtml(book.title) + '</h3><div class="meta">' + escapeHtml(book.short || book.id) + ' / ' + book.pages + ' 页 / ' + count + ' 条论点引用 / ' + caseCount + ' 个案例页</div>' +
         '<p>' + escapeHtml(book.role) + '</p><div class="detail-links"><a href="../docs/books/' + encodeURIComponent(book.id) + '.html">引用页影印 ↗</a></div></article>';
     }).join('');
     const table = $('#coverageTable');
@@ -361,7 +364,7 @@
       '<article class="claim" id="' + escapeHtml(claim.id) + '" data-topic="' + escapeHtml((claim.topics || []).join(' ')) + '"><h3>' + escapeHtml(claim.topic) + '</h3><p class="statement">' + escapeHtml(claim.statement) + '</p>' +
       '<ul class="quote-list">' + (claim.books || []).map((source) => {
         const book = bookById[source.book] || { title: source.book };
-        return '<li><blockquote>“' + escapeHtml(source.quote) + '”</blockquote><cite>' + escapeHtml(book.title) + ' · <a href="' + pageHref(source.book, source.page, source.ref) + '">PDF p.' + source.page + ' ↗</a></cite></li>';
+        return '<li><blockquote>“' + escapeHtml(source.quote) + '”</blockquote><cite>' + escapeHtml(book.title) + ' / <a href="' + pageHref(source.book, source.page, source.ref) + '">PDF p.' + source.page + ' ↗</a></cite></li>';
       }).join('') + '</ul></article>'
     ).join('');
   }

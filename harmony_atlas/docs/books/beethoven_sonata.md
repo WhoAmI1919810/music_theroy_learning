@@ -1,15 +1,10 @@
 # 王晔《贝多芬钢琴奏鸣曲和声研究》
 
 > **PDF 文件**：`《贝多芬钢琴奏鸣曲和声研究》 - 王晔.pdf`  
-> **物理页数**：334（从 PDF 第 1 页起计）  
-> **OCR 平均置信度**：0.933  
-> **字符数**：102793
+> **总页数**：334  
+> **引用页**：10
 
-本文件收录**理论手册实际引用的 10 个 PDF 页**，每页采用整版影印 + OCR 文本。整页图保留谱例、图表、表格、边注和版面关系；OCR 只供检索与复制，具体音符、临时记号、连线和罗马数字以图像为准。被理论手册引用的条目列在图后，可直接回跳。
-
-页码一律使用 **PDF 物理页码**，可能与书内印刷页码不同。
-
-**快速跳页**：[p.3](#p0003) · [p.6](#p0006) · [p.12](#p0012) · [p.13](#p0013) · [p.14](#p0014) · [p.19](#p0019) · [p.20](#p0020) · [p.25](#p0025) · [p.81](#p0081) · [p.91](#p0091)
+**快速跳页**：[p.3](#p0003) [p.6](#p0006) [p.12](#p0012) [p.13](#p0013) [p.14](#p0014) [p.19](#p0019) [p.20](#p0020) [p.25](#p0025) [p.81](#p0081) [p.91](#p0091)
 
 ---
 
@@ -20,7 +15,7 @@
 ![王晔《贝多芬钢琴奏鸣曲和声研究》 PDF p.3（整页影印）](../assets/books/beethoven_sonata/p0003.jpg)
 
 <!-- MANUAL-REFS:p0003 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-development-conflict-p0003" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-development-conflict">曲式中的和声策略 · form.development-conflict</a><br><span class="ref-text">手册提炼：贝多芬把展开部扩展为奏鸣曲式的戏剧重心：其规模、矛盾、动力与调性不稳定性共同形成结构张力。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-development-conflict-p0003" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-development-conflict">曲式中的和声策略 / form.development-conflict</a><br><span class="ref-text">手册提炼：贝多芬把展开部扩展为奏鸣曲式的戏剧重心：其规模、矛盾、动力与调性不稳定性共同形成结构张力。</span></li></ul></div>
 
 <div class="ocr-text">序<br>
 序<br>
@@ -54,7 +49,7 @@
 ![王晔《贝多芬钢琴奏鸣曲和声研究》 PDF p.6（整页影印）](../assets/books/beethoven_sonata/p0006.jpg)
 
 <!-- MANUAL-REFS:p0006 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-micro-macro-p0006" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-micro-macro">曲式中的和声策略 · form.micro-macro</a><br><span class="ref-text">手册提炼：微观和声事件需与宏观调性布局互相校验，才能解释其在曲式中的功能。</span></li><li id="ref-profile-profile-beethoven_sonata-p0006" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 贝多芬研究</a><br><span class="ref-text">手册将本页列为《贝多芬研究》代表页；该书定位：以贝多芬28首奏鸣曲第一乐章为对象，分析和声技法、调性布局、展开部策略与再现回归，连接古典规范与浪漫扩张。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-micro-macro-p0006" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-micro-macro">曲式中的和声策略 / form.micro-macro</a><br><span class="ref-text">手册提炼：微观和声事件需与宏观调性布局互相校验，才能解释其在曲式中的功能。</span></li><li id="ref-profile-profile-beethoven_sonata-p0006" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 贝多芬研究</a><br><span class="ref-text">手册将本页列为《贝多芬研究》代表页；该书定位：以贝多芬28首奏鸣曲第一乐章为对象，分析和声技法、调性布局、展开部策略与再现回归，连接古典规范与浪漫扩张。</span></li></ul></div>
 
 <div class="ocr-text">贝多芬钢琴奏鸣曲和声研究<br>
 ?<br>
@@ -97,7 +92,7 @@
 ![王晔《贝多芬钢琴奏鸣曲和声研究》 PDF p.12（整页影印）](../assets/books/beethoven_sonata/p0012.jpg)
 
 <!-- MANUAL-REFS:p0012 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-beethoven-mode-mixture-p0012" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-beethoven-mode-mixture">同主音调式交替（借用和弦） · modal-interchange.beethoven-mode-mixture</a><br><span class="ref-text">手册提炼：贝多芬把调式交替用于奏鸣曲式的主题与调性对比，使色彩变化承担结构作用，而非只是局部装饰。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modal-interchange-beethoven-mode-mixture-p0012" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modal-interchange-beethoven-mode-mixture">同主音调式交替（借用和弦） / modal-interchange.beethoven-mode-mixture</a><br><span class="ref-text">手册提炼：贝多芬把调式交替用于奏鸣曲式的主题与调性对比，使色彩变化承担结构作用，超出局部装饰。</span></li></ul></div>
 
 <div class="ocr-text">贝多芬钢琴奏鸣曲和声研究<br>
 六和弦等于降E大调：降三音的重属五六和弦把调性转到副部调性。<br>
@@ -146,7 +141,7 @@
 ![王晔《贝多芬钢琴奏鸣曲和声研究》 PDF p.13（整页影印）](../assets/books/beethoven_sonata/p0013.jpg)
 
 <!-- MANUAL-REFS:p0013 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-cadential-six-four-p0013" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-cadential-six-four">转位、低音与和声节奏 · inversion.cadential-six-four</a><br><span class="ref-text">手册提炼：终止四六和弦延迟 V 的到来，应处于比其后 V 更强的节奏位置，并以平稳声部进出。</span></li><li id="ref-profile-profile-beethoven_sonata-p0013" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 贝多芬研究</a><br><span class="ref-text">手册将本页列为《贝多芬研究》代表页；该书定位：以贝多芬28首奏鸣曲第一乐章为对象，分析和声技法、调性布局、展开部策略与再现回归，连接古典规范与浪漫扩张。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-cadential-six-four-p0013" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-cadential-six-four">转位、低音与和声节奏 / inversion.cadential-six-four</a><br><span class="ref-text">手册提炼：终止四六和弦延迟 V 的到来，应处于比其后 V 更强的节奏位置，并以平稳声部进出。</span></li><li id="ref-profile-profile-beethoven_sonata-p0013" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 贝多芬研究</a><br><span class="ref-text">手册将本页列为《贝多芬研究》代表页；该书定位：以贝多芬28首奏鸣曲第一乐章为对象，分析和声技法、调性布局、展开部策略与再现回归，连接古典规范与浪漫扩张。</span></li></ul></div>
 
 <div class="ocr-text">第二章贝多芬钢琴奏鸣曲的和声技法<br>
 ?<br>
@@ -198,7 +193,7 @@ A=G)到升g小调，展开部在升g小调的主和弦上开始了。<br>
 ![王晔《贝多芬钢琴奏鸣曲和声研究》 PDF p.14（整页影印）](../assets/books/beethoven_sonata/p0014.jpg)
 
 <!-- MANUAL-REFS:p0014 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-harmonic-rhythm-flex-p0014" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-harmonic-rhythm-flex">转位、低音与和声节奏 · inversion.harmonic-rhythm-flex</a><br><span class="ref-text">手册提炼：和声节奏的宽紧与动静变化形成结构弹性；分析转位与低音时应同时记录和弦更换频率。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-inversion-harmonic-rhythm-flex-p0014" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-inversion-harmonic-rhythm-flex">转位、低音与和声节奏 / inversion.harmonic-rhythm-flex</a><br><span class="ref-text">手册提炼：和声节奏的宽紧与动静变化形成结构弹性；分析转位与低音时应同时记录和弦更换频率。</span></li></ul></div>
 
 <div class="ocr-text">贝多芬钢琴奏鸣曲和声研究<br>
 调，（#C、E、G=bD、bF、A音，降d小调:t=E大调：TSVI)。<br>
@@ -232,7 +227,7 @@ A=G)到升g小调，展开部在升g小调的主和弦上开始了。<br>
 ![王晔《贝多芬钢琴奏鸣曲和声研究》 PDF p.19（整页影印）](../assets/books/beethoven_sonata/p0019.jpg)
 
 <!-- MANUAL-REFS:p0019 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-transition-dominant-p0019" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-transition-dominant">转调体系：类型、距离与确认 · modulation.transition-dominant</a><br><span class="ref-text">手册提炼：奏鸣曲式连接部常以转调结束在副部平行调的属和弦，为副部主题建立新调期待。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-modulation-transition-dominant-p0019" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-modulation-transition-dominant">转调体系：类型、距离与确认 / modulation.transition-dominant</a><br><span class="ref-text">手册提炼：奏鸣曲式连接部常以转调结束在副部平行调的属和弦，为副部主题建立新调期待。</span></li></ul></div>
 
 <div class="ocr-text">第三章贝多芬钢琴奏鸣曲的调性布局特点<br>
 ?<br>
@@ -285,7 +280,7 @@ A大调——f小调——D大调,然后通过变和弦上二度远关系转调�
 ![王晔《贝多芬钢琴奏鸣曲和声研究》 PDF p.20（整页影印）](../assets/books/beethoven_sonata/p0020.jpg)
 
 <!-- MANUAL-REFS:p0020 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-development-tonal-plan-p0020" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-development-tonal-plan">曲式中的和声策略 · form.development-tonal-plan</a><br><span class="ref-text">手册提炼：奏鸣曲式展开部的调性布局同时影响主题发展与结构分段；调性变化参与大型结构的成立。</span></li><li id="ref-claim-form-development-conflict-p0020" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-development-conflict">曲式中的和声策略 · form.development-conflict</a><br><span class="ref-text">手册提炼：贝多芬把展开部扩展为奏鸣曲式的戏剧重心：其规模、矛盾、动力与调性不稳定性共同形成结构张力。</span></li><li id="ref-profile-profile-beethoven_sonata-p0020" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 贝多芬研究</a><br><span class="ref-text">手册将本页列为《贝多芬研究》代表页；该书定位：以贝多芬28首奏鸣曲第一乐章为对象，分析和声技法、调性布局、展开部策略与再现回归，连接古典规范与浪漫扩张。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-form-development-tonal-plan-p0020" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-development-tonal-plan">曲式中的和声策略 / form.development-tonal-plan</a><br><span class="ref-text">手册提炼：奏鸣曲式展开部的调性布局同时影响主题发展与结构分段；调性变化参与大型结构的成立。</span></li><li id="ref-claim-form-development-conflict-p0020" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-form-development-conflict">曲式中的和声策略 / form.development-conflict</a><br><span class="ref-text">手册提炼：贝多芬把展开部扩展为奏鸣曲式的戏剧重心：其规模、矛盾、动力与调性不稳定性共同形成结构张力。</span></li><li id="ref-profile-profile-beethoven_sonata-p0020" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 贝多芬研究</a><br><span class="ref-text">手册将本页列为《贝多芬研究》代表页；该书定位：以贝多芬28首奏鸣曲第一乐章为对象，分析和声技法、调性布局、展开部策略与再现回归，连接古典规范与浪漫扩张。</span></li></ul></div>
 
 <div class="ocr-text">贝多芬钢琴奏鸣曲和声研究<br>
 (14—34小节)的调性为：C大调一d小调一—e小调的连续向上二度的进行，形成调式、调<br>
@@ -334,7 +329,7 @@ E大调的下属二级五六和弦上开始。第二十六钢琴奏鸣曲第一�
 ![王晔《贝多芬钢琴奏鸣曲和声研究》 PDF p.25（整页影印）](../assets/books/beethoven_sonata/p0025.jpg)
 
 <!-- MANUAL-REFS:p0025 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-sustained-dominant-p0025" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-sustained-dominant">延长、层次与曲式 · prolongation.sustained-dominant</a><br><span class="ref-text">手册提炼：属持续音把属功能保持在同一低音上，常用于再现前的属准备，延迟并强化结构回归。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-claim-prolongation-sustained-dominant-p0025" class="manual-ref-item" data-kind="claim"><span class="ref-kind">论点</span><a href="../和声学手册.html#claim-prolongation-sustained-dominant">延长、层次与曲式 / prolongation.sustained-dominant</a><br><span class="ref-text">手册提炼：属持续音把属功能保持在同一低音上，常用于再现前的属准备，延迟并强化结构回归。</span></li></ul></div>
 
 <div class="ocr-text">第五章第一钢琴奏鸣曲第一乐章<br>
 第五章贝多芬钢琴奏鸣曲第一乐章的详细分析<br>
@@ -379,7 +374,7 @@ E大调的下属二级五六和弦上开始。第二十六钢琴奏鸣曲第一�
 ![王晔《贝多芬钢琴奏鸣曲和声研究》 PDF p.81（整页影印）](../assets/books/beethoven_sonata/p0081.jpg)
 
 <!-- MANUAL-REFS:p0081 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-beethoven_sonata-p0081" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 贝多芬研究</a><br><span class="ref-text">手册将本页列为《贝多芬研究》代表页；该书定位：以贝多芬28首奏鸣曲第一乐章为对象，分析和声技法、调性布局、展开部策略与再现回归，连接古典规范与浪漫扩张。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-beethoven_sonata-p0081" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 贝多芬研究</a><br><span class="ref-text">手册将本页列为《贝多芬研究》代表页；该书定位：以贝多芬28首奏鸣曲第一乐章为对象，分析和声技法、调性布局、展开部策略与再现回归，连接古典规范与浪漫扩张。</span></li></ul></div>
 
 <div class="ocr-text">第五章第六钢琴奏鸣曲第一乐章<br>
 六、第六钢琴奏鸣曲（作品第十号之二)第一乐章<br>
@@ -436,7 +431,7 @@ F大调(主调)<br>
 ![王晔《贝多芬钢琴奏鸣曲和声研究》 PDF p.91（整页影印）](../assets/books/beethoven_sonata/p0091.jpg)
 
 <!-- MANUAL-REFS:p0091 -->
-<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-beethoven_sonata-p0091" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 · 贝多芬研究</a><br><span class="ref-text">手册将本页列为《贝多芬研究》代表页；该书定位：以贝多芬28首奏鸣曲第一乐章为对象，分析和声技法、调性布局、展开部策略与再现回归，连接古典规范与浪漫扩张。</span></li></ul></div>
+<div class="manual-refs"><strong>手册使用本页</strong><ul><li id="ref-profile-profile-beethoven_sonata-p0091" class="manual-ref-item" data-kind="profile"><span class="ref-kind">代表页</span><a href="../和声学手册.html#book-profiles">教材代表页 / 贝多芬研究</a><br><span class="ref-text">手册将本页列为《贝多芬研究》代表页；该书定位：以贝多芬28首奏鸣曲第一乐章为对象，分析和声技法、调性布局、展开部策略与再现回归，连接古典规范与浪漫扩张。</span></li></ul></div>
 
 <div class="ocr-text">第五章·第七钢琴奏鸣曲第一乐章<br>
 ?<br>

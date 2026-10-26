@@ -113,20 +113,43 @@ def render_page(doc, page_no, target, force=False):
 
 BOOK_CSS = r'''
 :root{--book-bg:var(--theme-bg);--paper:var(--theme-surface);--ink:var(--theme-text);--muted:var(--theme-muted);--line:var(--theme-line);--accent:var(--theme-gold)}
-*{box-sizing:border-box}html{scroll-padding-top:64px}body{margin:0;background:var(--book-bg);color:var(--ink);font:16px/1.75 "Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif}
-a{color:var(--theme-teal);text-decoration:none}a:hover{text-decoration:underline}
-.book-wrap{width:min(calc(100% - 32px),1120px);margin:0 auto;padding:24px 0 50px}.book-head{padding:22px 0 20px;border-bottom:2px solid var(--line)}.book-head h1{margin:0;font-size:clamp(25px,4vw,38px);line-height:1.3;letter-spacing:-.025em}.book-head .meta{margin-top:8px;color:var(--muted);font:12px/1.6 ui-sans-serif,"Microsoft YaHei",sans-serif}.book-head p{max-width:830px;margin:12px 0 0;color:var(--theme-soft);font-size:14px}.head-links{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}.head-links a{padding:5px 9px;border:1px solid var(--line);border-radius:7px;background:var(--theme-surface-2);font:11px ui-sans-serif,sans-serif}
-.page-index{display:flex;flex-wrap:wrap;gap:5px;margin:15px 0 0}.page-index a{padding:4px 7px;border:1px solid var(--line);border-radius:6px;background:var(--theme-surface-2);font:10px ui-monospace,monospace;color:var(--theme-soft)}
-.book-page{margin:24px 0 0;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--paper);box-shadow:var(--theme-shadow);scroll-margin-top:calc(var(--music-site-nav-height,46px) + 14px)}.page-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 12px}.page-title h2{margin:0;font-size:18px}.page-title span{color:var(--muted);font:10px ui-monospace,monospace}.page-image{display:block;background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px}.page-image img{display:block;width:100%;height:auto;border-radius:4px}.page-image:hover{border-color:var(--accent)}
-.ocr{margin-top:12px;border:1px solid var(--line);border-radius:8px;background:var(--theme-surface-2);padding:10px 13px}.ocr summary{cursor:pointer;color:var(--muted);font:11px ui-sans-serif,sans-serif}.ocr pre{margin:10px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--theme-soft);font:12px/1.7 ui-sans-serif,"Microsoft YaHei",sans-serif}
-.refs{margin:13px 0 0;padding:11px 14px;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;background:var(--theme-gold-soft);font:12px/1.6 ui-sans-serif,"Microsoft YaHei",sans-serif}.refs b{display:block;margin-bottom:5px;color:var(--accent)}.refs ul{margin:0;padding-left:18px}.refs li{margin:4px 0;scroll-margin-top:calc(var(--music-site-nav-height,46px) + 14px)}.refs li:target{background:var(--theme-gold-soft);outline:1px solid var(--accent);border-radius:4px;padding:3px 5px;margin-left:-5px}.refs .kind{display:inline-block;margin-right:5px;padding:0 5px;border-radius:999px;background:var(--theme-surface);color:var(--muted);font-size:9px;text-transform:uppercase}
-.book-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:20px}.book-card{padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}.book-card h2{margin:0;font-size:19px}.book-card .meta{margin-top:4px;color:var(--muted);font-size:10px;font-family:ui-monospace,monospace}.book-card p{color:var(--theme-soft);font-size:12px}.book-card a{font-size:11px}
-.note{margin:18px 0;padding:12px 14px;border:1px solid var(--line);border-radius:9px;background:var(--theme-surface-2);color:var(--muted);font:12px/1.65 ui-sans-serif,sans-serif}
-@media(max-width:720px){.book-wrap{width:calc(100% - 18px);padding-top:12px}.book-page{padding:12px;border-radius:10px;margin-top:16px}.book-index{grid-template-columns:1fr}.page-title{display:block}.page-title span{display:block;margin-top:3px}.refs{padding:9px 10px}.ocr{padding:8px 10px}}
-@media print{.head-links,.page-index,.ocr{display:none}.book-wrap{width:auto;padding:0}.book-page{border:0;box-shadow:none;padding:0;break-after:page}.page-image{border:0;padding:0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--book-bg);color:var(--ink);font:15px/1.75 "Noto Serif SC","Source Han Serif SC","Songti SC",Georgia,serif}
+a{color:var(--theme-gold);text-decoration:none}a:hover{text-decoration:underline}
+.book-wrap{width:min(calc(100% - 40px),1120px);margin:0 auto;padding:28px 0 56px}
+.book-head{padding:18px 0;border-bottom:.5px solid var(--theme-line-strong)}
+.book-head h1{margin:0;font:700 32px/1.25 "Noto Sans SC","Microsoft YaHei",sans-serif;letter-spacing:-.02em}
+.book-head .meta{margin-top:7px;color:var(--muted);font:12px/1.6 var(--font-ui)}
+.book-head p{max-width:76ch;margin:10px 0 0;color:var(--theme-soft);font-size:15px}
+.head-links,.page-index{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:12px}
+.head-links a,.page-index a{color:var(--theme-gold);font:12px/1.6 var(--font-ui)}
+.book-page{margin:0;padding:24px 0 30px;border-bottom:.5px solid var(--theme-line);scroll-margin-top:calc(var(--music-site-nav-height,46px) + 14px)}
+.page-title{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:0 0 10px}
+.page-title h2{margin:0;font:700 22px/1.35 "Noto Sans SC","Microsoft YaHei",sans-serif}
+.page-title span{color:var(--muted);font:12px var(--font-mono)}
+.page-image{display:block;margin-top:10px;background:var(--sand-1);border:.5px solid var(--theme-line)}
+.page-image img{display:block;width:100%;height:auto}
+.page-image:hover{border-color:var(--theme-line-strong)}
+.ocr{margin-top:10px}
+.ocr summary{color:var(--muted);font:12px/1.6 var(--font-ui)}
+.ocr pre{margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--theme-soft);font:12px/1.75 var(--font-ui)}
+.refs{margin:12px 0 0;padding:10px 0 0;border-top:.5px solid var(--theme-line);font:12px/1.7 var(--font-ui)}
+.refs b{display:block;margin-bottom:5px;color:var(--theme-text);font-size:15px}
+.refs ul{margin:0;padding-left:18px}.refs li{margin:4px 0;scroll-margin-top:calc(var(--music-site-nav-height,46px) + 14px)}
+.refs li:target{background:var(--amber-3)}
+.refs .kind{display:inline;margin-right:4px;color:var(--muted);font-size:12px}
+.refs .kind:after{content:" / "}
+.book-index{margin-top:12px;border-top:.5px solid var(--theme-line-strong)}
+.book-card{padding:18px 0;border-bottom:.5px solid var(--theme-line)}
+.book-card h2{margin:0;font:700 15px/1.45 "Noto Sans SC","Microsoft YaHei",sans-serif}
+.book-card .meta{margin-top:4px;color:var(--muted);font:12px/1.6 var(--font-mono)}
+.book-card p{max-width:78ch;margin:8px 0;color:var(--theme-soft);font-size:15px}
+.book-card a{font-size:12px}
+@media(max-width:720px){.book-wrap{width:calc(100% - 20px);padding-top:12px}.book-head h1{font-size:32px}.book-page{padding:18px 0 24px}.page-title{display:block}.page-title span{display:block;margin-top:3px}}
+@media print{.head-links,.page-index,.ocr{display:none}.book-wrap{width:auto;padding:0}.book-page{border:0;padding:0;break-after:page}.page-image{border:0}}
 '''
 
-THEME_INIT = '''<script data-site-theme-init>(function(){var d=document.documentElement;var t='light';try{var s=localStorage.getItem('music-site-theme');if(s==='dark'||s==='light')t=s;}catch(e){}d.setAttribute('data-theme',t);d.style.colorScheme=t;var p=location.pathname;var section='home';if(p.indexOf('/form_atlas/docs/books/')>=0)section='form-books';else if(p.indexOf('/form_atlas/docs/')>=0)section='form-manual';else if(p.indexOf('/form_atlas/app/')>=0)section='form-app';else if(p.indexOf('/harmony_atlas/docs/books/')>=0)section='harmony-books';else if(p.indexOf('/harmony_atlas/docs/')>=0)section='harmony-manual';else if(p.indexOf('/harmony_atlas/app/')>=0)section='harmony-app';else if(p.indexOf('/counterpoint_atlas/docs/books/')>=0)section='counterpoint-books';else if(p.indexOf('/counterpoint_atlas/docs/')>=0)section='counterpoint-manual';else if(p.indexOf('/counterpoint_atlas/tutorial/')>=0)section='counterpoint-tutorial';else if(p.indexOf('/counterpoint_atlas/app/')>=0)section='counterpoint-app';else if(p.indexOf('/orchestration_atlas/docs/books/')>=0)section='orchestration-books';else if(p.indexOf('/orchestration_atlas/docs/')>=0)section='orchestration-manual';else if(p.indexOf('/orchestration_atlas/app/')>=0)section='orchestration-app';d.setAttribute('data-site-section',section);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#0b1119':'#f5efe4');})();</script>'''
+THEME_INIT = '''<script data-site-theme-init>(function(){var d=document.documentElement;var t='light';try{var s=localStorage.getItem('music-site-theme');if(s==='dark'||s==='light')t=s;}catch(e){}d.setAttribute('data-theme',t);d.style.colorScheme=t;var p=location.pathname;var section='home';if(p.indexOf('/form_atlas/docs/books/')>=0)section='form-books';else if(p.indexOf('/form_atlas/docs/')>=0)section='form-manual';else if(p.indexOf('/form_atlas/app/')>=0)section='form-app';else if(p.indexOf('/harmony_atlas/docs/books/')>=0)section='harmony-books';else if(p.indexOf('/harmony_atlas/docs/')>=0)section='harmony-manual';else if(p.indexOf('/harmony_atlas/app/')>=0)section='harmony-app';else if(p.indexOf('/counterpoint_atlas/docs/books/')>=0)section='counterpoint-books';else if(p.indexOf('/counterpoint_atlas/docs/')>=0)section='counterpoint-manual';else if(p.indexOf('/counterpoint_atlas/tutorial/')>=0)section='counterpoint-tutorial';else if(p.indexOf('/counterpoint_atlas/app/')>=0)section='counterpoint-app';else if(p.indexOf('/orchestration_atlas/docs/books/')>=0)section='orchestration-books';else if(p.indexOf('/orchestration_atlas/docs/')>=0)section='orchestration-manual';else if(p.indexOf('/orchestration_atlas/app/')>=0)section='orchestration-app';d.setAttribute('data-site-section',section);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='dark'?'#111110':'#f9f9f8');})();</script>'''
 
 
 def page_html(book, page, refs, ocr_row):
@@ -150,7 +173,7 @@ def page_html(book, page, refs, ocr_row):
   <div class="page-title"><h2>PDF p.%d</h2><span>%s</span></div>
   <a class="page-image" href="%s" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="%s" alt="%s PDF 第 %d 页"></a>
   %s
-  <details class="ocr"><summary>OCR 检索文本（仅辅助检索，谱例以影印为准）</summary><pre>%s</pre></details>
+  <details class="ocr"><summary>OCR 文本</summary><pre>%s</pre></details>
 </section>''' % (
         page_tag(page), page, html.escape(book["short"]), image_rel, image_rel,
         html.escape(book["title"]), page, ref_block, html.escape(ocr_text)
@@ -163,13 +186,12 @@ def book_page(book, pages, refs, ocr, source_files):
     sections = "".join(page_html(book, page, refs.get(page, []), ocr.get(page)) for page in pages)
     source_name = html.escape(os.path.basename(source_files.get(book["id"], book["file"])))
     return '''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b1119"><title>%s · 教材页</title>%s
+<meta name="theme-color" content="#f9f9f8"><title>%s / 教材页</title>%s
 <link rel="stylesheet" href="../../../site-theme.css" data-site-theme-css><link rel="stylesheet" href="books.css"></head>
 <body><a class="skip" href="#main">跳到主要内容</a><main id="main" class="book-wrap">
-<header class="book-head"><h1>%s</h1><div class="meta">%s · 原书 %d 页 · 公开引用 %d 页</div><p>%s</p>
+<header class="book-head"><h1>%s</h1><div class="meta">%s / 原书 %d 页 / 引用 %d 页</div><p>%s</p>
 <div class="head-links"><a href="../曲式学手册.html">← 曲式学手册</a><a href="../../app/">曲式理论地图</a><a href="index.html">全部教材依据</a></div>
 <nav class="page-index" aria-label="引用页索引">%s</nav></header>
-<div class="note">页码为 PDF 物理页。以下仅收录理论手册与案例实际引用的页面；页图保留整版，OCR 文本用于检索，不能替代读谱。</div>
 %s
 </main><script src="../../../site-nav.js" data-site-nav></script></body></html>''' % (
         title, THEME_INIT, title, html.escape(source_name), book["pages"], len(pages), html.escape(book["role"]), page_links, sections
@@ -181,14 +203,14 @@ def index_page(books, plans, total_pages):
     for book in books:
         if not plans.get(book["id"]):
             continue
-        cards.append('''<article class="book-card"><h2>%s</h2><div class="meta">%s · 引用 %d 页 · 原书 %d 页</div><p>%s</p><a href="%s.html">查看引用页影印 →</a></article>''' % (
+        cards.append('''<article class="book-card"><h2>%s</h2><div class="meta">%s / 引用 %d 页 / 原书 %d 页</div><p>%s</p><a href="%s.html">查看引用页</a></article>''' % (
             html.escape(book["title"]), html.escape(book["short"]), len(plans[book["id"]]), book["pages"], html.escape(book["role"]), book["id"]
         ))
     return '''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b1119"><title>曲式教材依据 · Form Atlas</title>%s
+<meta name="theme-color" content="#f9f9f8"><title>曲式教材依据 / Form Atlas</title>%s
 <link rel="stylesheet" href="../../../site-theme.css" data-site-theme-css><link rel="stylesheet" href="books.css"></head>
 <body><a class="skip" href="#main">跳到主要内容</a><main id="main" class="book-wrap"><header class="book-head"><h1>曲式教材依据</h1>
-<div class="meta">%d 本教材 · %d 个公开引用页</div><p>同一理论在多种教材中出现时，理论手册会并列引用所有对应页。这里按教材反向索引，便于从教材页回看它支持的论点或案例。</p>
+<div class="meta">%d 本教材 / %d 个引用页</div><p>同一理论在多种教材中出现时，手册并列引用全部对应页。</p>
 <div class="head-links"><a href="../曲式学手册.html">← 曲式学手册</a><a href="../../app/">曲式理论地图</a></div></header>
 <div class="book-index">%s</div></main><script src="../../../site-nav.js" data-site-nav></script></body></html>''' % (
         THEME_INIT, len([book for book in books if plans.get(book["id"])]), total_pages, "".join(cards)
