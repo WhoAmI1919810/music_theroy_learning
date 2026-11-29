@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>和声推演台 / Harmony Atlas</title>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/romantic.css">
 
 
 
@@ -45,6 +46,7 @@
 
   <nav class="tabs" id="tabs" aria-label="功能页">
     <button class="tab active" data-tab="studio">推演台</button>
+    <button class="tab" data-tab="romantic">浪漫长程</button>
     <button class="tab" data-tab="modulate">转调</button>
     <button class="tab" data-tab="library">和弦库</button>
     <button class="tab" data-tab="sets">集合实验室</button>
@@ -167,6 +169,24 @@
       </div>
     </section>
 
+    <section class="tab-panel" id="panel-romantic">
+      <header class="romantic-head">
+        <div>
+          <h2>晚期浪漫派长程和声</h2>
+          <p>调性弧线、情景配方、多解枢纽与结构节点都可试听并写入主进行。</p>
+        </div>
+        <div class="romantic-key" id="romanticKey"></div>
+      </header>
+      <div class="romantic-views" id="romanticViews" role="tablist" aria-label="浪漫长程视图">
+        <button class="active" type="button" data-romantic-view="plans" role="tab" aria-selected="true">长程弧线</button>
+        <button type="button" data-romantic-view="recipes" role="tab" aria-selected="false">情景配方</button>
+        <button type="button" data-romantic-view="devices" role="tab" aria-selected="false">多解枢纽</button>
+        <button type="button" data-romantic-view="checks" role="tab" aria-selected="false">结构校验</button>
+      </div>
+      <div class="romantic-status" id="romanticStatus" aria-live="polite"></div>
+      <div id="romanticRoot"></div>
+    </section>
+
     <section class="tab-panel" id="panel-modulate">
       <div class="mod-grid">
         <aside class="panel mod-side">
@@ -274,6 +294,7 @@
     <div class="modal-head"><h2 id="helpTitle">使用说明</h2><button class="icon-btn" id="btnCloseHelp" aria-label="关闭">×</button></div>
     <div class="modal-body">
       <p><strong>推演台</strong>：选择主音与调式，左侧是当前调式可用的和弦库存。点击和弦加入进行，右侧会按“功能语法、根音进行、声部平滑、共同音、倾向音解决”给出下一步建议。上方“为旋律配和声”可指定一个或多个必含音，系统只保留同时包含这些音的和弦，并标出它们分别是根音、三音、五音或七音；约束按音级工作，不锁定八度与声部排列。</p>
+      <p><strong>浪漫长程</strong>：四套调性弧线、六套情景配方、多解枢纽、方向性低音线与结构节点均可试听并写入主进行。写入的和弦保留浪漫派标记、局部调性与斜杠低音；结构校验按当前进行统计转位比例、原位主和弦、同低音连续、变化材料与逐声部禁忌。</p>
       <p><strong>时期语法</strong>：“古典”优先 T–S–D、副属、拿波里与增六；“浪漫”加入同主音交替、色彩中介与远关系连接；“现代”降低功能流权重，开放调式/对称与爵士替代材料。当前台仍以调性/调式和弦为库存，不把“现代”等同于完整的无调性或十二音生成。</p>
       <p><strong>跨调式用途</strong>：选中和弦后，详情区会列出同一音集在其他调与调式中的级数和功能。标有“可作中介”的条目可充当转调枢纽；点击条目会把它设为目标调并跳到转调页。</p>
       <p><strong>转调</strong>：选择目标主音/调式，系统会计算共同音、共同和弦（中介）与调性距离，并生成中介、直接、拿波里、增六、色彩中介等路线。左侧“目标调式雷达”可从当前进行的最后一个和弦反查候选目标；范围可选“近关系 / 同主音 / 全部”。点击雷达条目即可切换目标，路线也会从当前末和弦开始。</p>
@@ -287,11 +308,15 @@
 
 <script src="js/pitch.js"></script>
 <script src="js/theory-data.js"></script>
+<script src="js/romantic-plans.js"></script>
+<script src="js/romantic-recipes.js"></script>
+<script src="js/romantic-devices.js"></script>
 <script src="js/engine.js"></script>
 <script src="js/audio.js"></script>
 <script src="js/midi.js"></script>
 <script src="../evidence/source-map.js"></script>
 <script src="js/app.js"></script>
+<script src="js/romantic-ui.js"></script>
 <script src="../../site-nav.js" data-site-nav></script>
 </body>
 </html>

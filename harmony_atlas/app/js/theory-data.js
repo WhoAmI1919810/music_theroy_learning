@@ -84,7 +84,11 @@
     dom9:     { id:'dom9',     name:'属九和弦', intervals:[0,4,7,10,14],steps:[0,2,4,6,8], symbol:'9', stability:0.5, color:0.5, seventh:true },
     dom7b9:   { id:'dom7b9',   name:'属七♭九', intervals:[0,4,7,10,13],steps:[0,2,4,6,8], symbol:'7♭9', stability:0.45, color:0.6, seventh:true },
     dom7s9:   { id:'dom7s9',   name:'属七♯九', intervals:[0,4,7,10,15],steps:[0,2,4,6,8], symbol:'7♯9', stability:0.45, color:0.65, seventh:true },
-    dom7s11:  { id:'dom7s11',  name:'属七♯十一', intervals:[0,4,7,10,18],steps:[0,2,4,6,10], symbol:'7♯11', stability:0.45, color:0.7, seventh:true }
+    dom7s11:  { id:'dom7s11',  name:'属七♯十一', intervals:[0,4,7,10,18],steps:[0,2,4,6,10], symbol:'7♯11', stability:0.45, color:0.7, seventh:true },
+    dom7b5:   { id:'dom7b5',   name:'降五属七和弦', intervals:[0,4,6,10], steps:[0,2,4,6], symbol:'7♭5', stability:0.45, color:0.6, seventh:true },
+    dom7sus4: { id:'dom7sus4', name:'属七挂四和弦', intervals:[0,5,7,10], steps:[0,3,4,6], symbol:'7sus4', stability:0.62, color:0.42, seventh:true },
+    dom9sus4: { id:'dom9sus4', name:'属九挂四和弦', intervals:[0,5,7,10,14], steps:[0,3,4,6,8], symbol:'9sus4', stability:0.58, color:0.5, seventh:true },
+    maj9:     { id:'maj9',     name:'大九和弦', intervals:[0,4,7,11,14], steps:[0,2,4,6,8], symbol:'maj9', stability:0.86, color:0.35, seventh:true }
   };
 
   const FUNCTION_FLOW = {

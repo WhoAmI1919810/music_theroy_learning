@@ -271,6 +271,7 @@
     renderModulation();
     renderLibrary();
     renderModeGallery();
+    if (window.RomanticUI) window.RomanticUI.refresh();
   }
 
   function categoryClass(category) {
@@ -396,7 +397,7 @@
             '<span class="prog-roman">' + esc(pretty(chord.roman)) + '</span>' +
             '<span class="prog-notes">' + esc(chord.noteNames.map(pretty).join(' / ')) + '</span>' +
             satbNotesHtml(voicing, 'prog-satb') +
-            '<span class="prog-periods">' + periodBadgesForChord(chord) + '</span>' +
+            '<span class="prog-periods">' + (chord.romantic ? '<span class="romantic-badge">浪漫派</span>' : '') + periodBadgesForChord(chord) + '</span>' +
           '</button>' +
           '<button class="prog-remove" data-remove-prog="' + i + '" aria-label="移除">×</button>' +
         '</div>';
@@ -409,6 +410,7 @@
     }));
     $$('#progression [data-remove-prog]').forEach((btn) => btn.addEventListener('click', () => removeProgressionAt(Number(btn.dataset.removeProg))));
     renderAnalysis();
+    document.dispatchEvent(new CustomEvent('harmony:progressionchange'));
   }
 
   function renderAnalysis() {
@@ -544,6 +546,11 @@
       ? '<div class="info-line"><b>指定音</b><span>' + esc(constraintRoleText(chord)) + ' / ' +
         (E.chordIncludesPcs(chord, state.requiredPcs) ? '已满足' : '未满足') + '</span></div>'
       : '';
+    const romanticInfo = chord.romantic
+      ? '<div class="info-line"><b>浪漫派材料</b><span>' + esc(chord.romanticSource || '晚期浪漫派长程规划') +
+        (chord.localKeyName ? ' / ' + esc(chord.localKeyName) : '') +
+        (chord.bassLabel ? ' / 低音 ' + esc(chord.bassLabel) : '') + '</span></div>'
+      : '';
     const selectedIndex = state.progression.indexOf(chord);
     const previous = selectedIndex > 0 ? state.progression[selectedIndex - 1] :
       (selectedIndex < 0 ? state.progression[state.progression.length - 1] || null : null);
@@ -582,7 +589,8 @@
       return '<button class="connection-pill" data-detail-conn="' + i + '">' + esc(pretty(item.chord.roman)) + ' / ' + esc(item.chord.noteNames.map(pretty).join(' ')) + '</button>';
     }).join('') || '<span class="muted">没有足够材料生成连接。</span>';
     $('#detailContent').innerHTML =
-      '<div class="detail-hero"><div class="hero-main"><div class="detail-roman">' + esc(pretty(chord.roman)) + '</div>' +
+      '<div class="detail-hero"><div class="hero-main"><div class="detail-roman">' + esc(pretty(chord.roman)) +
+        (chord.romantic ? ' <span class="romantic-badge">浪漫派和声</span>' : '') + '</div>' +
         '<div class="detail-title"><h3>' + esc(chord.noteNames.map(pretty).join(' / ')) + '</h3><p>' + esc(chord.quality.name) + ' / 根音 ' + esc(pretty(fallback)) + ' / ' + esc(CATEGORY_NAMES[chord.category] || chord.category) + '</p></div></div>' +
         '<div class="detail-actions"><button class="small" id="detailPlay">▶ 试听</button><button class="small" id="detailRoll">琶音</button><button class="small primary" id="detailAdd">加入进行</button></div>' +
       '</div>' +
@@ -591,7 +599,7 @@
         '<div class="info-list"><div class="info-line"><b>当前功能</b><span>' + esc(chord.function) + ' / ' + esc(chord.functionLabel || '') + '</span></div>' +
         '<div class="info-line"><b>音集</b><span>[' + chord.pcs.join(', ') + '] / ' + chord.pcs.length + ' 音</span></div>' +
         '<div class="info-line"><b>稳定度</b><span>' + Math.round((chord.stability || 0) * 100) + '% / 色彩度 ' + Math.round((chord.color || 0) * 100) + '%</span></div>' +
-        constraintInfo + detailVoiceInfo + '</div>' +
+        constraintInfo + romanticInfo + detailVoiceInfo + '</div>' +
         '<div class="tag-row"><span class="tag ' + tagClass + '">' + esc(chord.functionLabel || chord.function) + '</span>' +
         uniq((chord.tags || []).concat(chord.seventh ? ['七和弦'] : [])).slice(0, 7).map((tag) => '<span class="tag">' + esc(tag) + '</span>').join('') + '</div>' +
         '<h4 class="detail-period-heading">时期语法 <span class="muted">适用 ≠ 年代归属</span></h4>' +
@@ -1253,6 +1261,7 @@
     if (activeTab) requestAnimationFrame(() => activeTab.scrollIntoView({ block: 'nearest', inline: 'center' }));
     if (name === 'modulate') renderModulation();
     if (name === 'map') requestAnimationFrame(drawMapThreads);
+    if (name === 'romantic' && window.RomanticUI) window.RomanticUI.refresh();
   }
 
   function initTabs() {
@@ -1363,6 +1372,34 @@
     $('#helpModal').addEventListener('click', (e) => { if (e.target === $('#helpModal')) close(); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
   }
+
+  window.HarmonyAtlasBridge = {
+    context: () => ({
+      tonic: state.tonic,
+      mode: state.mode,
+      tonicPc: P.pcOf(state.tonic),
+      modeLabel: E.getMode(state.mode).short,
+      progression: state.progression,
+      preferFlats: state.preferFlats
+    }),
+    addChord: (chord) => addToProgression(chord),
+    selectChord: (chord) => selectChord(chord),
+    playSequence: (chords, opts) => {
+      opts = opts || {};
+      try {
+        const prepared = progressionWithVoicings(chords);
+        return A.playProgression(prepared, {
+          beat: opts.beat || 0.76,
+          onStep: opts.onStep,
+          onDone: opts.onDone
+        });
+      } catch (error) {
+        toast(error.message);
+        return 0;
+      }
+    },
+    toast: (message) => toast(message)
+  };
 
   function init() {
     if (!D || !E || !P || !A || !M) {
