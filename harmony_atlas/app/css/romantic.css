@@ -103,6 +103,78 @@
   background: var(--amber-3);
 }
 
+.romantic-subtabs {
+  display: flex;
+  gap: 0;
+  overflow-x: auto;
+  margin-top: 12px;
+  border-top: 0.5px solid var(--theme-line);
+  border-bottom: 0.5px solid var(--theme-line);
+  scrollbar-width: thin;
+}
+
+.romantic-subtabs button {
+  flex: 0 0 auto;
+  padding: 8px 12px;
+  border: 0;
+  border-right: 0.5px solid var(--theme-line);
+  color: var(--theme-muted);
+  background: transparent;
+  white-space: nowrap;
+}
+
+.romantic-subtabs button:hover {
+  color: var(--theme-text);
+  background: var(--theme-surface-2);
+}
+
+.romantic-subtabs button.active {
+  color: var(--amber-11);
+  background: var(--amber-3);
+}
+
+.romantic-picker-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 0.5px solid var(--theme-line);
+}
+
+.romantic-picker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.romantic-picker > span {
+  flex: 0 0 auto;
+  color: var(--theme-muted);
+}
+
+.romantic-picker select {
+  width: min(100%, 480px);
+  min-width: 0;
+  padding: 6px 8px;
+  border: 0.5px solid var(--theme-line-strong);
+  border-radius: 2px;
+  color: var(--theme-text);
+  background: var(--theme-surface);
+  font: inherit;
+}
+
+.template-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 12px;
+  color: var(--theme-muted);
+  font-variant-numeric: tabular-nums;
+}
+
 .romantic-status {
   min-height: 25px;
   padding: 7px 0 0;
@@ -374,6 +446,109 @@
   line-height: 1.62;
 }
 
+.template-keyline {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  color: var(--theme-muted);
+}
+
+.template-keyline i {
+  flex: 1;
+  height: 0.5px;
+  background: var(--theme-line);
+}
+
+.template-steps {
+  list-style: none;
+  margin-top: 8px !important;
+  padding: 0;
+  border-top: 0.5px solid var(--theme-line);
+}
+
+.template-step {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 18px;
+  padding: 18px 0;
+  border-bottom: 0.5px solid var(--theme-line);
+}
+
+.template-step-mark {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: var(--theme-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.template-step-mark b {
+  color: var(--theme-gold);
+  font-size: 22px;
+  font-weight: 650;
+  line-height: 1;
+}
+
+.template-step-main {
+  container: template-step / inline-size;
+  min-width: 0;
+}
+
+.template-step-main h4 {
+  margin-bottom: 4px !important;
+}
+
+.template-step-main > p {
+  color: var(--theme-soft);
+  line-height: 1.55;
+}
+
+.template-step-main .romantic-chain {
+  margin-top: 10px;
+}
+
+.template-step-main .romantic-actions {
+  margin-top: 6px;
+}
+
+.romantic-baseline-details,
+.romantic-workflow-details {
+  border-bottom: 0.5px solid var(--theme-line);
+}
+
+.romantic-baseline-details summary,
+.romantic-workflow-details summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 0;
+  color: var(--theme-muted);
+  cursor: pointer;
+  list-style: none;
+}
+
+.romantic-baseline-details summary::-webkit-details-marker,
+.romantic-workflow-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.romantic-baseline-details summary::before,
+.romantic-workflow-details summary::before {
+  content: '+';
+  color: var(--theme-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.romantic-baseline-details[open] summary::before,
+.romantic-workflow-details[open] summary::before {
+  content: '−';
+}
+
+.romantic-baseline-details .romantic-baseline {
+  padding-top: 8px;
+}
+
 .plan-arc {
   display: block;
   width: 100%;
@@ -410,6 +585,7 @@
 }
 
 .romantic-stage {
+  container: plan-stage / inline-size;
   min-width: 0;
   padding: 15px;
   border-right: 0.5px solid var(--theme-line);
@@ -523,6 +699,26 @@
   align-self: center;
   color: var(--theme-muted);
   padding: 0 1px;
+}
+
+@container (max-width: 420px) {
+  .romantic-chain {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .romantic-chain .romantic-chord {
+    width: 100%;
+    max-width: none;
+  }
+
+  .romantic-chain .romantic-arrow {
+    align-self: flex-start;
+    margin: 1px 0 1px 12px;
+    padding: 0;
+    line-height: 1;
+    transform: rotate(90deg);
+  }
 }
 
 .romantic-actions {
@@ -1058,6 +1254,34 @@
     align-items: flex-start;
     padding-left: 0;
     border-left: 0;
+  }
+
+  .romantic-picker-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .romantic-picker {
+    width: 100%;
+  }
+
+  .romantic-picker select {
+    width: 100%;
+  }
+
+  .template-meta {
+    justify-content: flex-start;
+  }
+
+  .template-step {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 12px;
+    padding: 15px 0;
+  }
+
+  .template-step-mark b {
+    font-size: 15px;
   }
 
   .romantic-baseline {

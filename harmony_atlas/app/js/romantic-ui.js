@@ -9,8 +9,9 @@
   const B = window.HarmonyAtlasBridge;
   const RP = window.RomanticPlans;
   const RR = window.RomanticRecipes;
+  const RT = window.RomanticTemplates;
   const RD = window.RomanticDevices;
-  if (!D || !E || !P || !A || !B || !RP || !RR || !RD) return;
+  if (!D || !E || !P || !A || !B || !RP || !RR || !RT || !RD) return;
 
   const $ = (selector, node) => (node || document).querySelector(selector);
   const esc = (value) => String(value == null ? '' : value).replace(/[&<>"']/g, (ch) => ({
@@ -19,7 +20,8 @@
   const pretty = (value) => P.prettyAccidental(String(value == null ? '' : value));
   const mod = P.mod;
   const ui = {
-    view:'plans', recipeId:'farewell', playbackToken:0,
+    view:'templates', templateId:'farewell', planId:'progressive',
+    deviceSection:'hubs', checkSection:'current', playbackToken:0,
     actions:new Map(), actionSeq:0
   };
 
@@ -273,6 +275,12 @@
 
   function renderPlans() {
     const current = ctx();
+    const plan = RP.PLANS.find((item) => item.id === ui.planId) || RP.PLANS[0];
+    ui.planId = plan.id;
+    const planOptions = RP.PLANS.map((item) =>
+      '<option value="' + esc(item.id) + '"' + (item.id === plan.id ? ' selected' : '') + '>' +
+        esc(item.title + ' / ' + item.short) + '</option>'
+    ).join('');
     const metrics = RP.METRICS.map((metric) =>
       '<div class="romantic-metric"><dt>' + esc(metric.label) + '</dt><dd>' + esc(metric.value) + '</dd><small>' + esc(metric.detail) + '</small></div>'
     ).join('');
@@ -290,47 +298,49 @@
         '<span class="bar-track"><i style="width:' + (item.pct / maxPct * 100).toFixed(1) + '%"></i></span>' +
         '<span class="bar-value">' + item.pct.toFixed(1) + '%</span><span class="bar-count">' + item.count + ' 次</span></div>'
     ).join('');
-    const plans = RP.PLANS.map((plan) => {
-      const allItems = plan.stages.reduce((items, stage) => items.concat(planStageItems(plan, stage)), []);
-      const allId = registerAction(allItems, '长程弧线 / ' + plan.title);
-      const stages = plan.stages.map((stage, index) => {
-        const items = planStageItems(plan, stage);
-        return '<li class="romantic-stage">' +
-          '<div class="stage-top"><span class="stage-index">' + String(index + 1).padStart(2, '0') + '</span>' +
-            '<div><h4>' + esc(stage.title) + '</h4><p class="stage-key">' + esc(keyLabel(current.tonicPc + Number(stage.keyOffset || 0), stage.mode, stage.preferFlats || sourcePrefersFlats(current.tonic, stage.mode))) +
-            ' / 闭合 ' + Number(stage.closure || 0) + '%</p></div></div>' +
-          '<div class="stage-meter"><i style="width:' + Number(stage.closure || 0) + '%"></i></div>' +
-          '<p>' + esc(stage.description) + '</p>' +
-          '<div class="romantic-tags">' + stage.devices.map((device) => '<span>' + esc(device) + '</span>').join('') + '</div>' +
-          (items.length ? chordChain(items, {
-            source:'长程弧线 / ' + plan.title + ' / ' + stage.title
-          }) : '<p class="romantic-silence">本段没有四声部和弦。单线、空五度或打击乐留白需在总谱层安排。</p>') +
-        '</li>';
-      }).join('');
-      return '<article class="romantic-plan">' +
-        '<div class="romantic-section-head"><div><span class="romantic-eyebrow">' + esc(plan.short) + '</span><h3>' + esc(plan.title) + '</h3></div>' +
-          '<div class="romantic-actions"><button type="button" class="romantic-action" data-romantic-play="' + allId + '">试听全案</button>' +
-          '<button type="button" class="romantic-action primary" data-romantic-write="' + allId + '">写入全案</button></div></div>' +
-        '<p class="romantic-lede">' + esc(plan.summary) + '</p>' +
-        planArcSvg(plan) +
-        '<ol class="romantic-timeline">' + stages + '</ol>' +
-        '<p class="romantic-footnote">' + esc(plan.closureNote) + '</p>' +
-      '</article>';
+    const allItems = plan.stages.reduce((items, stage) => items.concat(planStageItems(plan, stage)), []);
+    const allId = registerAction(allItems, '长程方案 / ' + plan.title);
+    const stages = plan.stages.map((stage, index) => {
+      const items = planStageItems(plan, stage);
+      return '<li class="romantic-stage">' +
+        '<div class="stage-top"><span class="stage-index">' + String(index + 1).padStart(2, '0') + '</span>' +
+          '<div><h4>' + esc(stage.title) + '</h4><p class="stage-key">' + esc(keyLabel(current.tonicPc + Number(stage.keyOffset || 0), stage.mode, stage.preferFlats || sourcePrefersFlats(current.tonic, stage.mode))) +
+          ' / 闭合 ' + Number(stage.closure || 0) + '%</p></div></div>' +
+        '<div class="stage-meter"><i style="width:' + Number(stage.closure || 0) + '%"></i></div>' +
+        '<p>' + esc(stage.description) + '</p>' +
+        '<div class="romantic-tags">' + stage.devices.map((device) => '<span>' + esc(device) + '</span>').join('') + '</div>' +
+        (items.length ? chordChain(items, {
+          source:'长程方案 / ' + plan.title + ' / ' + stage.title
+        }) : '<p class="romantic-silence">本段没有四声部和弦。单线、空五度或打击乐留白需在总谱层安排。</p>') +
+      '</li>';
     }).join('');
+    const planHtml = '<article class="romantic-plan">' +
+      '<div class="romantic-section-head"><div><span class="romantic-eyebrow">' + esc(plan.short) + '</span><h3>' + esc(plan.title) + '</h3></div>' +
+        '<div class="romantic-actions"><button type="button" class="romantic-action" data-romantic-play="' + allId + '">试听全案</button>' +
+        '<button type="button" class="romantic-action primary" data-romantic-write="' + allId + '">写入全案</button></div></div>' +
+      '<p class="romantic-lede">' + esc(plan.summary) + '</p>' +
+      planArcSvg(plan) +
+      '<ol class="romantic-timeline" style="--stage-count:' + plan.stages.length + '">' + stages + '</ol>' +
+      '<p class="romantic-footnote">' + esc(plan.closureNote) + '</p>' +
+    '</article>';
     const workflow = '<ol class="romantic-workflow">' + RP.PLAN_STEPS.map((step, index) =>
       '<li><span>' + String(index + 1).padStart(2, '0') + '</span>' + esc(step) + '</li>'
     ).join('') + '</ol>';
     $('#romanticRoot').innerHTML =
-      '<section class="romantic-baseline"><dl class="romantic-metrics">' + metrics + '</dl>' +
-        '<div class="romantic-chart-wrap">' +
-          '<section class="romantic-fingerprint"><div class="fingerprint-head"><h3>功能与色彩指纹</h3><span>4,394 小节 / 超过 5,600 个和声事件</span></div>' +
-            '<div class="fingerprint-track" role="img" aria-label="经典功能 82.9%，非功能色彩 12.2%，线性经过 4.9%">' + fingerprint + '</div>' +
-            '<dl class="fingerprint-legend">' + fingerprintLegend + '</dl></section>' +
-          '<section class="fingerprint-head fingerprint-transition-head"><h3>' + transitionTotal + ' 次转调步长</h3><span>四部大型作品合计</span></section>' +
-          '<div class="romantic-bars">' + bars + '</div>' +
-        '</div></section>' +
-      workflow +
-      '<section class="romantic-plan-list">' + plans + '</section>';
+      '<div class="romantic-picker-row"><label class="romantic-picker"><span>方案</span><select id="planSelect">' + planOptions + '</select></label>' +
+        '<div class="template-meta"><span>' + esc(plan.short) + '</span><span>' + plan.stages.length + ' 段</span></div></div>' +
+      '<section class="romantic-plan-list">' + planHtml + '</section>' +
+      '<details class="romantic-baseline-details"><summary>实证基准与转调分布</summary>' +
+        '<section class="romantic-baseline"><dl class="romantic-metrics">' + metrics + '</dl>' +
+          '<div class="romantic-chart-wrap">' +
+            '<section class="romantic-fingerprint"><div class="fingerprint-head"><h3>功能与色彩指纹</h3><span>4,394 小节 / 超过 5,600 个和声事件</span></div>' +
+              '<div class="fingerprint-track" role="img" aria-label="经典功能 82.9%，非功能色彩 12.2%，线性经过 4.9%">' + fingerprint + '</div>' +
+              '<dl class="fingerprint-legend">' + fingerprintLegend + '</dl></section>' +
+            '<section class="fingerprint-head fingerprint-transition-head"><h3>' + transitionTotal + ' 次转调步长</h3><span>四部大型作品合计</span></section>' +
+            '<div class="romantic-bars">' + bars + '</div>' +
+          '</div></section>' +
+      '</details>' +
+      '<details class="romantic-workflow-details"><summary>长程写作顺序</summary>' + workflow + '</details>';
   }
 
   function recipeBlockItems(recipe, block) {
@@ -346,34 +356,42 @@
     return block.chords.map((spec) => singleItem(spec, current.tonicPc, meta));
   }
 
-  function renderRecipes() {
-    const recipe = RR.RECIPES.find((item) => item.id === ui.recipeId) || RR.RECIPES[0];
-    ui.recipeId = recipe.id;
+  function renderTemplates() {
+    const template = RT.TEMPLATES.find((item) => item.id === ui.templateId) || RT.TEMPLATES[0];
+    ui.templateId = template.id;
+    const recipe = RR.RECIPES.find((item) => item.id === template.recipeId) || RR.RECIPES[0];
     const current = ctx();
-    const picks = RR.RECIPES.map((item) =>
-      '<button type="button" class="romantic-pick' + (item.id === recipe.id ? ' active' : '') + '" data-romantic-recipe="' + esc(item.id) + '">' + esc(item.title) + '</button>'
+    const options = RT.TEMPLATES.map((item) =>
+      '<option value="' + esc(item.id) + '"' + (item.id === template.id ? ' selected' : '') + '>' +
+        esc(item.title + ' / ' + item.use) + '</option>'
     ).join('');
     const allItems = recipe.blocks.reduce((items, block) => items.concat(recipeBlockItems(recipe, block)), []);
-    const allId = registerAction(allItems, '情景配方 / ' + recipe.title);
-    const blocks = recipe.blocks.map((block) => {
+    const allId = registerAction(allItems, '写作模板 / ' + template.title);
+    const steps = template.steps.map((step, index) => {
+      const block = recipe.blocks[step.block];
+      if (!block) return '';
       const items = recipeBlockItems(recipe, block);
-      return '<section class="recipe-block"><div class="recipe-block-head"><h4>' + esc(block.title) + '</h4>' +
-        '<p>' + esc(block.text) + '</p></div>' +
-        (items.length ? chordChain(items, { source:'情景配方 / ' + recipe.title + ' / ' + block.title }) :
-          '<p class="romantic-silence">留白段。撤掉纵向和弦，用单线、空五度或二声部半音对位。</p>') +
-      '</section>';
+      return '<li class="template-step">' +
+        '<div class="template-step-mark"><b>' + String(index + 1).padStart(2, '0') + '</b><span>' + esc(step.bars) + '</span></div>' +
+        '<div class="template-step-main"><h4>' + esc(block.title) + '</h4><p>' + esc(step.task || block.text) + '</p>' +
+          (items.length ? chordChain(items, { source:'写作模板 / ' + template.title + ' / ' + block.title }) :
+            '<p class="romantic-silence">留白段。撤掉纵向和弦，用单线、空五度或二声部半音对位。</p>') +
+        '</div></li>';
     }).join('');
     $('#romanticRoot').innerHTML =
-      '<section class="romantic-recipe">' +
-        '<div class="romantic-picks">' + picks + '</div>' +
-        '<div class="romantic-section-head"><div><span class="romantic-eyebrow">源调 ' + esc(pretty(recipe.sourceTonic)) + ' ' + esc(modeShort(recipe.sourceMode)) + '，按当前调性移调</span>' +
-          '<h3>' + esc(recipe.title) + '</h3></div>' +
-          '<div class="romantic-actions"><button type="button" class="romantic-action" data-romantic-play="' + allId + '">试听全套</button>' +
-          '<button type="button" class="romantic-action primary" data-romantic-write="' + allId + '">写入全套</button></div></div>' +
-        '<p class="romantic-lede">' + esc(recipe.summary) + '</p>' +
-        '<div class="recipe-keyline"><span>源调 ' + esc(pretty(recipe.sourceTonic)) + ' ' + esc(modeShort(recipe.sourceMode)) + '</span><i></i><span>当前 ' +
+      '<section class="romantic-template">' +
+        '<div class="romantic-picker-row">' +
+          '<label class="romantic-picker"><span>模板</span><select id="templateSelect">' + options + '</select></label>' +
+          '<div class="template-meta"><span>' + esc(template.use) + '</span><span>' + esc(template.length) + '</span>' +
+            '<span>源调 ' + esc(pretty(recipe.sourceTonic)) + ' ' + esc(modeShort(recipe.sourceMode)) + '</span></div>' +
+        '</div>' +
+        '<div class="romantic-section-head"><div><span class="romantic-eyebrow">按小节顺序逐段写作</span><h3>' + esc(template.title) + '</h3></div>' +
+          '<div class="romantic-actions"><button type="button" class="romantic-action" data-romantic-play="' + allId + '">试听整套</button>' +
+          '<button type="button" class="romantic-action primary" data-romantic-write="' + allId + '">写入整套</button></div></div>' +
+        '<p class="romantic-lede">' + esc(template.goal) + '</p>' +
+        '<div class="template-keyline"><span>源调 ' + esc(pretty(recipe.sourceTonic)) + ' ' + esc(modeShort(recipe.sourceMode)) + '</span><i></i><span>当前 ' +
           esc(keyLabel(current.tonicPc, current.mode, current.preferFlats)) + '</span></div>' +
-        blocks +
+        '<ol class="template-steps">' + steps + '</ol>' +
       '</section>';
   }
 
@@ -419,11 +437,17 @@
         '<p class="collaboration-cue">' + esc(item.cue) + '</p></div></div><p>' + esc(item.text) + '</p>' +
         chordChain(items, { source:meta.source }) + '</article>';
     }).join('');
-    $('#romanticRoot').innerHTML =
-      '<section class="romantic-device-list"><div class="romantic-section-head"><div><span class="romantic-eyebrow">同一音响的两种功能解释</span><h2>多解枢纽</h2></div></div>' +
-        devices + '</section>' +
-      '<section class="romantic-basslines"><div class="romantic-section-head"><div><span class="romantic-eyebrow">低音优先拼接功能</span><h2>方向性低音线</h2></div></div>' + lines + '</section>' +
-      '<section class="romantic-collaborations"><div class="romantic-section-head"><div><span class="romantic-eyebrow">复调、配器与节拍</span><h2>协同规则</h2></div></div>' + collaborations + '</section>';
+    const tabs = '<div class="romantic-subtabs" role="tablist" aria-label="技法分类">' +
+      '<button type="button" class="' + (ui.deviceSection === 'hubs' ? 'active' : '') + '" data-device-section="hubs" role="tab" aria-selected="' + (ui.deviceSection === 'hubs') + '">多解枢纽 ' + RD.DEVICES.length + '</button>' +
+      '<button type="button" class="' + (ui.deviceSection === 'lines' ? 'active' : '') + '" data-device-section="lines" role="tab" aria-selected="' + (ui.deviceSection === 'lines') + '">方向性低音线 ' + RD.BASS_LINES.length + '</button>' +
+      '<button type="button" class="' + (ui.deviceSection === 'collab' ? 'active' : '') + '" data-device-section="collab" role="tab" aria-selected="' + (ui.deviceSection === 'collab') + '">协同规则 ' + RD.COLLABORATIONS.length + '</button>' +
+    '</div>';
+    const content = ui.deviceSection === 'lines'
+      ? '<section class="romantic-basslines"><div class="romantic-section-head"><div><span class="romantic-eyebrow">低音优先拼接功能</span><h2>方向性低音线</h2></div></div>' + lines + '</section>'
+      : ui.deviceSection === 'collab'
+        ? '<section class="romantic-collaborations"><div class="romantic-section-head"><div><span class="romantic-eyebrow">复调、配器与节拍</span><h2>协同规则</h2></div></div>' + collaborations + '</section>'
+        : '<section class="romantic-device-list"><div class="romantic-section-head"><div><span class="romantic-eyebrow">同一音响的两种功能解释</span><h2>多解枢纽</h2></div></div>' + devices + '</section>';
+    $('#romanticRoot').innerHTML = tabs + content;
   }
 
   function progressionStats() {
@@ -548,13 +572,17 @@
       }).join('');
       return '<section class="structure-group"><h3>' + esc(group.title) + '</h3><ol class="structure-node-list">' + nodes + '</ol></section>';
     }).join('');
-    $('#romanticRoot').innerHTML =
-      '<section class="romantic-checks"><div class="romantic-section-head"><div><span class="romantic-eyebrow">当前主进行</span><h2>结构校验</h2></div></div>' +
-        statsHtml +
-        '<div class="check-grid"><div class="check-table-wrap"><table class="romantic-check-table"><thead><tr><th>校验项</th><th>基准</th><th>当前</th><th>状态</th></tr></thead><tbody>' +
-          checklist + '</tbody></table></div><div class="voice-audit"><h3>逐声部检查</h3>' + issueList + '</div></div>' +
-      '</section>' +
-      '<section class="romantic-structure"><div class="romantic-section-head"><div><span class="romantic-eyebrow">开局、转调桥、张力闸门、尾声</span><h2>结构节点</h2></div></div>' + structure + '</section>';
+    const tabs = '<div class="romantic-subtabs" role="tablist" aria-label="校验分类">' +
+      '<button type="button" class="' + (ui.checkSection === 'current' ? 'active' : '') + '" data-check-section="current" role="tab" aria-selected="' + (ui.checkSection === 'current') + '">当前校验</button>' +
+      '<button type="button" class="' + (ui.checkSection === 'structure' ? 'active' : '') + '" data-check-section="structure" role="tab" aria-selected="' + (ui.checkSection === 'structure') + '">结构节点 ' + RD.STRUCTURE_NODES.reduce((sum, group) => sum + group.nodes.length, 0) + '</button>' +
+    '</div>';
+    const checkPanel = '<section class="romantic-checks"><div class="romantic-section-head"><div><span class="romantic-eyebrow">当前主进行</span><h2>结构校验</h2></div></div>' +
+      statsHtml +
+      '<div class="check-grid"><div class="check-table-wrap"><table class="romantic-check-table"><thead><tr><th>校验项</th><th>基准</th><th>当前</th><th>状态</th></tr></thead><tbody>' +
+        checklist + '</tbody></table></div><div class="voice-audit"><h3>逐声部检查</h3>' + issueList + '</div></div>' +
+    '</section>';
+    const structurePanel = '<section class="romantic-structure"><div class="romantic-section-head"><div><span class="romantic-eyebrow">开局、转调桥、张力闸门、尾声</span><h2>结构节点</h2></div></div>' + structure + '</section>';
+    $('#romanticRoot').innerHTML = tabs + (ui.checkSection === 'structure' ? structurePanel : checkPanel);
   }
 
   function render() {
@@ -568,7 +596,7 @@
       button.setAttribute('aria-selected', String(active));
     });
     resetActions();
-    if (ui.view === 'recipes') renderRecipes();
+    if (ui.view === 'templates') renderTemplates();
     else if (ui.view === 'devices') renderDevices();
     else if (ui.view === 'checks') renderChecks();
     else renderPlans();
@@ -625,9 +653,16 @@
       render();
       return;
     }
-    const recipeButton = event.target.closest('[data-romantic-recipe]');
-    if (recipeButton) {
-      ui.recipeId = recipeButton.dataset.romanticRecipe;
+    const deviceSection = event.target.closest('[data-device-section]');
+    if (deviceSection) {
+      ui.deviceSection = deviceSection.dataset.deviceSection;
+      setStatus('');
+      render();
+      return;
+    }
+    const checkSection = event.target.closest('[data-check-section]');
+    if (checkSection) {
+      ui.checkSection = checkSection.dataset.checkSection;
       setStatus('');
       render();
       return;
@@ -646,6 +681,18 @@
     if (addButton) addAction(ui.actions.get(addButton.dataset.romanticAdd));
   }
 
+  function handleChange(event) {
+    if (event.target.id === 'templateSelect') {
+      ui.templateId = event.target.value;
+      setStatus('');
+      render();
+    } else if (event.target.id === 'planSelect') {
+      ui.planId = event.target.value;
+      setStatus('');
+      render();
+    }
+  }
+
   function refresh() {
     if ($('#panel-romantic')) render();
   }
@@ -659,6 +706,7 @@
     const panel = $('#panel-romantic');
     if (!panel) return;
     panel.addEventListener('click', handleClick);
+    panel.addEventListener('change', handleChange);
     document.addEventListener('harmony:progressionchange', () => {
       if (ui.view === 'checks' && $('#panel-romantic') && $('#panel-romantic').classList.contains('active')) renderChecks();
     });
