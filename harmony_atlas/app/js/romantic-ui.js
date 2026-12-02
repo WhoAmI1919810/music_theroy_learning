@@ -276,7 +276,15 @@
     const metrics = RP.METRICS.map((metric) =>
       '<div class="romantic-metric"><dt>' + esc(metric.label) + '</dt><dd>' + esc(metric.value) + '</dd><small>' + esc(metric.detail) + '</small></div>'
     ).join('');
+    const fingerprint = (RP.FINGERPRINT || []).map((item) =>
+      '<div class="fingerprint-segment fingerprint-' + esc(item.id) + '" style="width:' + Number(item.pct).toFixed(1) + '%"></div>'
+    ).join('');
+    const fingerprintLegend = (RP.FINGERPRINT || []).map((item) =>
+      '<div class="fingerprint-item"><i class="fingerprint-key fingerprint-' + esc(item.id) + '"></i><dt>' + esc(item.label) + '</dt>' +
+        '<dd>' + Number(item.pct).toFixed(1) + '%</dd><small>' + esc(item.countLabel) + '</small></div>'
+    ).join('');
     const maxPct = Math.max.apply(null, RP.TRANSITIONS.map((item) => item.pct));
+    const transitionTotal = RP.TRANSITIONS.reduce((sum, item) => sum + Number(item.count || 0), 0);
     const bars = RP.TRANSITIONS.map((item) =>
       '<div class="romantic-bar-row"><span class="bar-label">' + esc(item.label) + '</span>' +
         '<span class="bar-track"><i style="width:' + (item.pct / maxPct * 100).toFixed(1) + '%"></i></span>' +
@@ -314,7 +322,13 @@
     ).join('') + '</ol>';
     $('#romanticRoot').innerHTML =
       '<section class="romantic-baseline"><dl class="romantic-metrics">' + metrics + '</dl>' +
-        '<div class="romantic-chart-wrap"><h3>152 次转调步长</h3><div class="romantic-bars">' + bars + '</div></div></section>' +
+        '<div class="romantic-chart-wrap">' +
+          '<section class="romantic-fingerprint"><div class="fingerprint-head"><h3>功能与色彩指纹</h3><span>4,394 小节 / 超过 5,600 个和声事件</span></div>' +
+            '<div class="fingerprint-track" role="img" aria-label="经典功能 82.9%，非功能色彩 12.2%，线性经过 4.9%">' + fingerprint + '</div>' +
+            '<dl class="fingerprint-legend">' + fingerprintLegend + '</dl></section>' +
+          '<section class="fingerprint-head fingerprint-transition-head"><h3>' + transitionTotal + ' 次转调步长</h3><span>四部大型作品合计</span></section>' +
+          '<div class="romantic-bars">' + bars + '</div>' +
+        '</div></section>' +
       workflow +
       '<section class="romantic-plan-list">' + plans + '</section>';
   }
@@ -477,7 +491,7 @@
     if (kind === 'silence') return { cls:'neutral', text:'总谱层' };
     if (!stats.total) return { cls:'neutral', text:'待构建' };
     if (kind === 'inversion') {
-      if (stats.inversionRatio >= 0.32 && stats.inversionRatio <= 0.40) return { cls:'ok', text:'命中基准' };
+      if (stats.inversionRatio >= 0.32 && stats.inversionRatio <= 0.44) return { cls:'ok', text:'命中基准' };
       return { cls:'warn', text:'偏离基准' };
     }
     if (kind === 'closure') {

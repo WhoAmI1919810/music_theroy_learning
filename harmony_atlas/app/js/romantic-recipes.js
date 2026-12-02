@@ -211,6 +211,105 @@
           ]
         }
       ]
+    },
+    {
+      id:'tragedy', title:'悲剧轮回与死亡圣咏', sourceTonic:'A', sourceMode:'minor',
+      summary:'空八度开场，非解决德式增六在固定低音上轮回；大转小坍塌后进入死亡圣咏，最后以单音片断和原位小三和弦截断。',
+      blocks:[
+        {
+          title:'空八度坠落', text:'大锣与空八度先坠落，三度缺席；主音在场，调式尚未确定。',
+          chords:[]
+        },
+        {
+          title:'轮回增六', text:'A♭7 依次悬置在 C 与 D 低音上，不作属解决；F7/A 按小三度移调，与前段形成长程呼应。',
+          chords:[
+            { offset:11, quality:'dom7', roman:'Ger+6/C', fn:'D', category:'aug6', bassOffset:3, bassLabel:'♭3' },
+            { offset:11, quality:'dom7', roman:'Ger+6/D', fn:'D', category:'aug6', bassOffset:5, bassLabel:'4' },
+            { offset:8, quality:'dom7', roman:'Ger+6/A', fn:'D', category:'aug6', bassOffset:0, bassLabel:'1' }
+          ]
+        },
+        {
+          title:'大转小坍塌', text:'全乐队大三和弦短暂燃起，随后只降三音，在同一条宿命节奏里坍塌为同主音小三和弦。',
+          chords:[
+            { offset:0, quality:'maj', roman:'I', fn:'T', category:'borrowed' },
+            { offset:0, quality:'min', roman:'i', fn:'T', category:'diatonic' }
+          ]
+        },
+        {
+          title:'死亡圣咏', text:'定音鼓长滚奏铺底；那不勒斯、小属、半减七与属七逐级压向主音，插入一次大调微光。',
+          chords:[
+            { offset:1, quality:'maj', roman:'N/A', fn:'S', category:'neapolitan', bassOffset:0, bassLabel:'1' },
+            { offset:10, quality:'min', roman:'♭VII', fn:'S', category:'borrowed' },
+            { offset:7, quality:'hdim7', roman:'vø7', fn:'D', category:'diatonic' },
+            { offset:7, quality:'dom7b9', roman:'V7♭9', fn:'D', category:'diatonic' },
+            { offset:0, quality:'min', roman:'i', fn:'T', category:'diatonic' },
+            { offset:0, quality:'maj', roman:'I', fn:'T', category:'borrowed' },
+            { offset:1, quality:'maj7', roman:'♭IImaj7/A', fn:'S', category:'neapolitan', bassOffset:0, bassLabel:'1' },
+            { offset:5, quality:'maj', roman:'IV/A', fn:'S', category:'diatonic', bassOffset:0, bassLabel:'1' },
+            { offset:1, quality:'maj7', roman:'♭IImaj7/D', fn:'S', category:'neapolitan', bassOffset:5, bassLabel:'4' },
+            { offset:10, quality:'min', roman:'♭VII/D', fn:'S', category:'borrowed', bassOffset:5, bassLabel:'4' },
+            { offset:5, quality:'min', roman:'iv', fn:'S', category:'diatonic' }
+          ]
+        },
+        {
+          title:'微光与截断', text:'A 与 Asus4 短暂回光后熄灭为长 Am；单音 [A]、[A–E]、[C] 依次撤离，最后由 ff 主和弦截断。',
+          chords:[
+            { offset:0, quality:'maj', roman:'I', fn:'T', category:'borrowed' },
+            { offset:0, quality:'sus4', roman:'Isus4', fn:'T', category:'borrowed' },
+            { offset:0, quality:'min', roman:'i', fn:'T', category:'diatonic', final:true }
+          ]
+        }
+      ]
+    },
+    {
+      id:'slowBridge', title:'慢板色彩变奏与单半音桥接', sourceTonic:'Eb', sourceMode:'major',
+      summary:'属踏板共同音减七起，突切等音那不勒斯后由木管复调折返；两小节自然泛音切入 e 小调，再以单小节新里曼平推进入 C 大调。',
+      blocks:[
+        {
+          title:'属踏板色彩变奏', text:'B♭ 属踏板保持，Adim7 借共同音进入，小主和弦、小下属与小七和弦依次换色。',
+          chords:[
+            { offset:6, quality:'dim7', roman:'Adim7/B♭', fn:'D', category:'chromatic', bassOffset:7, bassLabel:'5' },
+            { offset:0, quality:'min', roman:'i/B♭', fn:'T', category:'borrowed', bassOffset:7, bassLabel:'5' },
+            { offset:0, quality:'maj', roman:'I/B♭', fn:'T', category:'diatonic', bassOffset:7, bassLabel:'5' },
+            { offset:5, quality:'min', roman:'iv/B♭', fn:'S', category:'borrowed', bassOffset:7, bassLabel:'5' },
+            { offset:9, quality:'min7', roman:'vi7/B♭', fn:'T', category:'diatonic', bassOffset:7, bassLabel:'5' },
+            { offset:0, quality:'maj', roman:'I', fn:'T', category:'diatonic' }
+          ]
+        },
+        {
+          title:'等音那不勒斯与折返', text:'fp 突切 E7/G♯ 后不作副属解决；木管复调沿 E♭m7、G♭、A♭m、Fm7♭5 与 B♭7 折回主调。',
+          chords:[
+            { offset:1, quality:'dom7', roman:'E7/G♯ = ♭II65', fn:'S', category:'neapolitan', bassOffset:5, bassLabel:'♯2' },
+            { offset:0, quality:'min7', roman:'i7/B♭', fn:'T', category:'borrowed', bassOffset:7, bassLabel:'5' },
+            { offset:8, quality:'maj', roman:'♭III', fn:'C', category:'borrowed' },
+            { offset:5, quality:'min', roman:'iv', fn:'S', category:'borrowed' },
+            { offset:2, quality:'hdim7', roman:'iiø65', fn:'S', category:'diatonic', bassOffset:8, bassLabel:'♭6' },
+            { offset:7, quality:'dom7', roman:'V7', fn:'D', category:'diatonic' },
+            { offset:0, quality:'maj', roman:'I', fn:'T', category:'diatonic' }
+          ]
+        },
+        {
+          title:'自然泛音桥', text:'只留两小节 [G]。E♭ 的大三音与 e 小调的三音同音，记谱不变即可切入 e 小调。',
+          chords:[]
+        },
+        {
+          title:'单小节新里曼平推', text:'3/2 拍内 G5 保持，其余四声部各移动半音，Am7♭5/B♭ 经 A♭m/D♭ 一小时内进入 C。',
+          chords:[
+            { offset:6, quality:'hdim7', roman:'Am7♭5/B♭', fn:'S', category:'chromatic', bassOffset:7, bassLabel:'♭7' },
+            { offset:8, quality:'min', roman:'A♭m/D♭', fn:'S', category:'chromaticMediant', bassOffset:1, bassLabel:'♭2' },
+            { offset:9, quality:'maj', roman:'I/C', fn:'T', category:'chromaticMediant', localKeyOffset:9, localMode:'major' }
+          ]
+        },
+        {
+          title:'非属归主与渐隐', text:'绕开 B♭7，以 C♭maj7 直接归 E♭；尾声停在 E♭add9 后收为原位主和弦。',
+          chords:[
+            { offset:11, quality:'maj7', roman:'C♭maj7', fn:'S', category:'borrowed' },
+            { offset:0, quality:'maj', roman:'I', fn:'T', category:'diatonic' },
+            { offset:0, quality:'add9', roman:'Iadd9', fn:'T', category:'diatonic' },
+            { offset:0, quality:'maj', roman:'I', fn:'T', category:'diatonic', final:true }
+          ]
+        }
+      ]
     }
   ];
 

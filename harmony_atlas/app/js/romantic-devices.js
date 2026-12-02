@@ -47,6 +47,22 @@
       ]
     },
     {
+      id:'pedalChain', title:'属踏板复合延留链', formula:'V9sus4 → V11 → V13sus4 → viiø7/V → V7',
+      principle:'低音固定为属音，上方和弦从挂四、九音、十一音、十三音加到半减七。低音锚点保持不变，张力由延伸音与和弦密度持续上升。',
+      sourceTonic:'Eb', sourceMode:'major',
+      examples:[
+        { label:'B♭ 踏板八和弦', chords:[
+          { offset:0, quality:'maj', roman:'I64', fn:'T', category:'diatonic', bassOffset:7, bassLabel:'5' },
+          { offset:2, quality:'min7', roman:'V9sus4', fn:'D', category:'diatonic', bassOffset:7, bassLabel:'5' },
+          { offset:5, quality:'maj', roman:'V11', fn:'D', category:'diatonic', bassOffset:7, bassLabel:'5' },
+          { offset:5, quality:'maj9', roman:'V13sus4', fn:'D', category:'diatonic', bassOffset:7, bassLabel:'5' },
+          { offset:6, quality:'hdim7', roman:'viiø7/V', fn:'D', category:'diatonic', bassOffset:7, bassLabel:'5' },
+          { offset:7, quality:'dom7', roman:'V7', fn:'D', category:'diatonic', bassOffset:7, bassLabel:'5' },
+          { offset:0, quality:'maj', roman:'I', fn:'T', category:'diatonic', bassOffset:0, bassLabel:'1', final:true }
+        ] }
+      ]
+    },
+    {
       id:'ger', title:'Ger+6 = V7', formula:'德国增六和弦与属七和弦等音同构',
       principle:'A♭ C E♭ F♯ 与 A♭ C E♭ G♭ 是同一组十二平均律音响。旧调把它听成 ♭6 低音上的增六，新调把它听成指向 D♭ 的 V7。',
       examples:[
@@ -56,6 +72,29 @@
         { label:'等音改写为属七', chords:[
           { offset:8, quality:'dom7', roman:'V7 of ♭II', fn:'D', category:'secondary', bassOffset:8, bassLabel:'♭6' },
           { offset:1, quality:'maj', roman:'I of ♭II', fn:'T', category:'borrowed', localOffset:1, localMode:'major' }
+        ] }
+      ]
+    },
+    {
+      id:'rotationalGer', title:'非解决轮回增六', formula:'A♭7/C → A♭7/D → F7/A',
+      principle:'同一增六音响在固定低音上停留，不进入属和弦。它按小三度移调后仍是同一种张力，成为跨越大段落的悲剧地标。',
+      sourceTonic:'A', sourceMode:'minor',
+      examples:[
+        { label:'固定低音轮回', chords:[
+          { offset:11, quality:'dom7', roman:'Ger+6/C', fn:'D', category:'aug6', bassOffset:3, bassLabel:'♭3' },
+          { offset:11, quality:'dom7', roman:'Ger+6/D', fn:'D', category:'aug6', bassOffset:5, bassLabel:'4' },
+          { offset:8, quality:'dom7', roman:'Ger+6/A', fn:'D', category:'aug6', bassOffset:0, bassLabel:'1' }
+        ] }
+      ]
+    },
+    {
+      id:'majorCollapse', title:'大转小坍塌动机', formula:'I → i',
+      principle:'大三和弦在瞬时降低三音后变成同主音小三和弦。根音与五音不动，只有三度下行半音，明暗翻转因此像一次不可逆的坍塌。',
+      sourceTonic:'A', sourceMode:'minor',
+      examples:[
+        { label:'大三和弦降三音', chords:[
+          { offset:0, quality:'maj', roman:'I', fn:'T', category:'borrowed' },
+          { offset:0, quality:'min', roman:'i', fn:'T', category:'diatonic' }
         ] }
       ]
     },
@@ -95,7 +134,11 @@
         { label:'♭VII', chords:[{ offset:10, quality:'maj', roman:'♭VII', fn:'D', category:'borrowed' }] },
         { label:'iv', chords:[{ offset:5, quality:'min', roman:'iv', fn:'S', category:'borrowed' }] },
         { label:'N', chords:[{ offset:1, quality:'maj', roman:'N = ♭II', fn:'S', category:'neapolitan' }] },
-        { label:'iiø7', chords:[{ offset:2, quality:'hdim7', roman:'iiø7', fn:'S', category:'borrowed' }] }
+        { label:'iiø7', chords:[{ offset:2, quality:'hdim7', roman:'iiø7', fn:'S', category:'borrowed' }] },
+        { label:'I64 遭 N 刺穿', chords:[
+          { offset:0, quality:'maj', roman:'I64', fn:'T', category:'diatonic', inversion:2 },
+          { offset:1, quality:'maj', roman:'N/1', fn:'S', category:'neapolitan', bassOffset:0, bassLabel:'1' }
+        ] }
       ]
     },
     {
@@ -113,6 +156,64 @@
         { label:'主和弦与♯IV', chords:[
           { offset:0, quality:'maj', roman:'I', fn:'T', category:'diatonic' },
           { offset:6, quality:'maj', roman:'♯IV', fn:'C', category:'chromaticMediant' }
+        ] }
+      ]
+    },
+    {
+      id:'foreignBass', title:'异低音摩擦与大七属悬置', formula:'Cmaj7/B / D/F → D7/F / Vmaj7',
+      principle:'持续低音与上方和弦根音形成大二度或小二度挤压；低声部保持时，上层半音移动会产生高频摩擦。大七属和弦则把属功能的小七音换成大七音，保留解决方向却推迟直接落主。',
+      sourceTonic:'C', sourceMode:'major',
+      examples:[
+        { label:'持续低音上的二度挤压', chords:[
+          { offset:0, quality:'maj7', roman:'Imaj7/7', fn:'T', category:'chromatic', bassOffset:11, bassLabel:'7' },
+          { offset:2, quality:'maj', roman:'ii/1', fn:'S', category:'diatonic', bassOffset:5, bassLabel:'4' },
+          { offset:2, quality:'dom7', roman:'V4/2 of V', fn:'D', category:'secondary', bassOffset:5, bassLabel:'4' },
+          { offset:10, quality:'maj', roman:'♭VII/6', fn:'S', category:'borrowed', bassOffset:9, bassLabel:'6' },
+          { offset:10, quality:'maj7', roman:'♭VIImaj7/6', fn:'S', category:'borrowed', bassOffset:9, bassLabel:'6' }
+        ] },
+        { label:'大七属悬置', chords:[
+          { offset:7, quality:'maj9', roman:'Vmaj9', fn:'D', category:'chromatic' },
+          { offset:0, quality:'maj', roman:'I', fn:'T', category:'diatonic', final:true }
+        ] }
+      ]
+    },
+    {
+      id:'neoBridge', title:'单小节新里曼半音平推', formula:'Am7♭5/B♭ → A♭m/D♭ → C',
+      principle:'G5 泛音保持不动，其余声部各自只移动半音。单小节内声部距离极小，调性中心却从 E♭ 跨到 C；节拍写成 3/2，让三个和弦共享一次呼吸。',
+      sourceTonic:'Eb', sourceMode:'major',
+      examples:[
+        { label:'3/2 拍平推进入 C', chords:[
+          { offset:6, quality:'hdim7', roman:'Am7♭5/B♭', fn:'S', category:'chromatic', bassOffset:7, bassLabel:'♭7' },
+          { offset:8, quality:'min', roman:'A♭m/D♭', fn:'S', category:'chromaticMediant', bassOffset:1, bassLabel:'♭2' },
+          { offset:9, quality:'maj', roman:'I/C', fn:'T', category:'chromaticMediant', localKeyOffset:9, localMode:'major' }
+        ] }
+      ]
+    },
+    {
+      id:'overtoneBridge', title:'单音泛音共同桥', formula:'E♭ 的三音 G = e 小调的三音 G',
+      principle:'只保留高音 G 两小节，清空低音与其余声部，再让 e 小调以这个共同音落地。属准备被省略，新调仍然获得明确的三音定位。',
+      sourceTonic:'Eb', sourceMode:'major',
+      examples:[
+        { label:'E♭ 直切 e 小调', chords:[
+          { offset:0, quality:'maj', roman:'I', fn:'T', category:'diatonic' },
+          { offset:1, quality:'min', roman:'i/e', fn:'T', category:'chromaticMediant', localKeyOffset:1, localMode:'minor' }
+        ] }
+      ]
+    },
+    {
+      id:'nonDominantReturn', title:'非属中音归主', formula:'G7 → C/G → C♭maj7 → E♭',
+      principle:'回归主调时完全绕开 B♭7。C♭maj7 与 E♭ 共享 G 和 B♭ 的听觉核心，低音从 G 经 C 到 C♭，以半音下行完成归主。',
+      sourceTonic:'Eb', sourceMode:'major',
+      examples:[
+        { label:'绕开属七的归主', chords:[
+          { offset:4, quality:'dom7', roman:'V7/VI', fn:'D', category:'secondary' },
+          { offset:9, quality:'maj', roman:'VI64', fn:'T', category:'diatonic', bassOffset:4, bassLabel:'3' },
+          { offset:11, quality:'maj7', roman:'♭VImaj7', fn:'S', category:'borrowed' },
+          { offset:0, quality:'maj', roman:'I', fn:'T', category:'diatonic', final:true }
+        ] },
+        { label:'下中音直落主调', chords:[
+          { offset:9, quality:'min7', roman:'vi7', fn:'T', category:'diatonic' },
+          { offset:0, quality:'maj', roman:'I', fn:'T', category:'diatonic', final:true }
         ] }
       ]
     },
@@ -165,6 +266,20 @@
         { offset:7, quality:'dom7', roman:'V7', fn:'D', category:'diatonic', bassOffset:7, bassLabel:'5' },
         { offset:0, quality:'maj', roman:'I', fn:'T', category:'diatonic', bassOffset:0, bassLabel:'1', final:true }
       ]
+    },
+    {
+      id:'wedge', title:'属踏板半音楔形', sourceTonic:'A', sourceMode:'minor',
+      bass:'E 固定，高声部 C–C♯–D–D♯',
+      principle:'低音固定在属音 E，高声部按半音上行，和弦从大七、属七、挂留式大三和弦推进到导音减七。张力由上方楔形累积，低音不移动。',
+      chords:[
+        { offset:3, quality:'maj7', roman:'♭IIImaj7/5', fn:'C', category:'borrowed', bassOffset:7, bassLabel:'5' },
+        { offset:0, quality:'dom7', roman:'V7/5', fn:'D', category:'diatonic', bassOffset:7, bassLabel:'5' },
+        { offset:5, quality:'maj', roman:'IV/5', fn:'S', category:'borrowed', bassOffset:7, bassLabel:'5' },
+        { offset:6, quality:'dim7', roman:'♯iv°7/5', fn:'D', category:'chromatic', bassOffset:7, bassLabel:'5' },
+        { offset:0, quality:'maj', roman:'I64', fn:'T', category:'diatonic', bassOffset:7, bassLabel:'5' },
+        { offset:7, quality:'dom7', roman:'V7', fn:'D', category:'diatonic' },
+        { offset:0, quality:'min', roman:'i', fn:'T', category:'diatonic', final:true }
+      ]
     }
   ];
 
@@ -176,12 +291,15 @@
           { offset:0, quality:'min', roman:'i', fn:'T', category:'borrowed' }
         ] },
         { id:'dominantFade', title:'属持续渐变', text:'低音先钉在属音，上方逐层增加九音与挂四，主和弦延后。', chords:[
-          { offset:7, quality:'dom9sus4', roman:'V9sus4', fn:'D', category:'diatonic' },
-          { offset:7, quality:'dom7', roman:'V7', fn:'D', category:'diatonic' }
+          { offset:0, quality:'maj7', roman:'Imaj7/5', fn:'T', category:'diatonic', bassOffset:7, bassLabel:'5' },
+          { offset:9, quality:'min7', roman:'vi7/5', fn:'T', category:'diatonic', bassOffset:7, bassLabel:'5' },
+          { offset:7, quality:'dom9sus4', roman:'V9sus4', fn:'D', category:'diatonic', bassOffset:7, bassLabel:'5' },
+          { offset:7, quality:'dom7', roman:'V7', fn:'D', category:'diatonic', bassOffset:7, bassLabel:'5' }
         ] },
         { id:'tonicFull', title:'主踏板全奏', text:'全奏先落在主低音，用 IV 与大七维持运动，避免立即停顿。', chords:[
           { offset:0, quality:'maj', roman:'I', fn:'T', category:'diatonic' },
-          { offset:5, quality:'maj7', roman:'IVmaj7', fn:'S', category:'diatonic' },
+          { offset:5, quality:'maj', roman:'IV64', fn:'S', category:'diatonic', inversion:2 },
+          { offset:7, quality:'dom7', roman:'V7', fn:'D', category:'diatonic' },
           { offset:0, quality:'maj', roman:'I', fn:'T', category:'diatonic' }
         ] },
         { id:'openFifth', title:'极弱空五度', text:'只保留根音与五音，撤掉三度，调式与功能暂时悬空。', chords:[] }
@@ -209,6 +327,11 @@
           { offset:2, quality:'min7', roman:'ii7', fn:'S', category:'diatonic' },
           { offset:2, quality:'dom7', roman:'V7/V', fn:'D', category:'secondary' },
           { offset:7, quality:'dom7', roman:'V7', fn:'D', category:'diatonic' }
+        ] },
+        { id:'neoRiemannian', title:'单小节新里曼平推', text:'高声部保持 G5，三个和弦只让其余声部各移半音；一小节 3/2 拍直接跨入远关系调。', chords:[
+          { offset:6, quality:'hdim7', roman:'Am7♭5/B♭', fn:'S', category:'chromatic', bassOffset:7, bassLabel:'♭7' },
+          { offset:8, quality:'min', roman:'A♭m/D♭', fn:'S', category:'chromaticMediant', bassOffset:1, bassLabel:'♭2' },
+          { offset:9, quality:'maj', roman:'I/C', fn:'T', category:'chromaticMediant', localKeyOffset:9, localMode:'major' }
         ] }
       ]
     },
@@ -223,7 +346,7 @@
       ]
     },
     {
-      id:'ending', title:'尾声四型', nodes:[
+      id:'ending', title:'尾声五型', nodes:[
         { id:'plagal', title:'变格圣咏与长主和弦', text:'IV 与小下属依次压低主音回归，最后让原位 I 持续十小节以上。', chords:[
           { offset:5, quality:'maj', roman:'IV', fn:'S', category:'diatonic' },
           { offset:5, quality:'min', roman:'iv', fn:'S', category:'borrowed' },
@@ -243,18 +366,23 @@
           { offset:8, quality:'maj', roman:'♭VI', fn:'S', category:'borrowed' },
           { offset:3, quality:'maj', roman:'♭III', fn:'C', category:'borrowed' },
           { offset:3, quality:'maj', roman:'I', fn:'T', category:'diatonic', localOffset:3, localMode:'major', final:true }
+        ] },
+        { id:'tragicCollapse', title:'彻底悲剧坍塌', text:'大三和弦短暂回光，挂四延迟降落，最终熄灭为原位小三和弦；之后只留单音片断与 ff 截断。', chords:[
+          { offset:0, quality:'maj', roman:'I', fn:'T', category:'borrowed' },
+          { offset:0, quality:'sus4', roman:'Isus4', fn:'T', category:'borrowed' },
+          { offset:0, quality:'min', roman:'i', fn:'T', category:'diatonic', final:true }
         ] }
       ]
     }
   ];
 
   const CHECKLIST = [
-    { id:'inversion', label:'转位与斜杠低音', target:'32%–40%', note:'统计低音不是根音的和弦；持续音与斜杠低音都计入。' },
+    { id:'inversion', label:'转位与斜杠低音', target:'32%–44%', note:'统计低音不是根音的和弦；持续音与斜杠低音都计入。' },
     { id:'closure', label:'原位主和弦', target:'越少越集中', note:'纯净原位主和弦应是全曲稀缺事件；检查它是否只落在真正的终点。' },
     { id:'pedal', label:'同低音连续', target:'8 个事件以上', note:'连续相同低音表示踏板蓄压；常规写作通常只持续 2 至 4 个事件。' },
     { id:'chromatic', label:'变化与借用材料', target:'至少 1 项', note:'统计同主音借用、增六、那不勒斯、半减七、减七和色彩中介。' },
     { id:'voice', label:'逐声部禁忌', target:'0 项未通过', note:'检查平行五八、隐伏五八、交叉、重叠、间距与倾向音解决。' },
-    { id:'silence', label:'单线与空五度留白', target:'4–12 小节', note:'当前推演台只记录四声部和弦，留白需要在总谱层单独安排。' }
+    { id:'silence', label:'单线与空五度留白', target:'3%–26%', note:'史诗与圣咏型取上限，悲剧型压缩到 3%–5%；留白仍需在总谱层单独安排。' }
   ];
 
   const COLLABORATIONS = [
@@ -283,6 +411,36 @@
         { offset:0, quality:'maj9', roman:'Imaj9', fn:'T', category:'diatonic' },
         { offset:6, quality:'maj', roman:'♯IV', fn:'C', category:'chromaticMediant' },
         { offset:8, quality:'maj7', roman:'♭VImaj7', fn:'S', category:'borrowed' }
+      ]
+    },
+    {
+      id:'fixedSlide', title:'固定低音滑移配器', cue:'竖琴与弱音分部弦乐',
+      text:'低音保持，竖琴与弱音弦乐把上方三和弦切成均匀色块。固定低音提供坐标，音色分层让非功能滑移保持透明。',
+      chords:[
+        { offset:5, quality:'min', roman:'Cm/G', fn:'C', category:'chromatic', bassOffset:0, bassLabel:'1' },
+        { offset:11, quality:'maj', roman:'B/G', fn:'C', category:'chromatic', bassOffset:0, bassLabel:'1' },
+        { offset:6, quality:'maj', roman:'F♯/G', fn:'C', category:'chromatic', bassOffset:0, bassLabel:'1' },
+        { offset:10, quality:'min', roman:'B♭m/G', fn:'C', category:'chromatic', bassOffset:0, bassLabel:'1' }
+      ]
+    },
+    {
+      id:'pedalOrchestration', title:'超长踏板配器', cue:'管风琴踏板、定音鼓滚奏、低音钟',
+      text:'低音由管风琴踏板、定音鼓或低音钟延长，上方木管与弦乐逐层增加和弦密度。低音不换，配器层的进入与撤离承担张力曲线。',
+      chords:[
+        { offset:0, quality:'maj', roman:'I64', fn:'T', category:'diatonic', inversion:2 },
+        { offset:2, quality:'min7', roman:'V9sus4', fn:'D', category:'diatonic', bassOffset:7, bassLabel:'5' },
+        { offset:6, quality:'hdim7', roman:'viiø7/V', fn:'D', category:'diatonic', bassOffset:7, bassLabel:'5' },
+        { offset:7, quality:'dom7', roman:'V7', fn:'D', category:'diatonic', bassOffset:7, bassLabel:'5' }
+      ]
+    },
+    {
+      id:'tragicTone', title:'悲剧轮回配器', cue:'大锣、低音竖琴刮奏、阻塞铜管',
+      text:'大锣与低音竖琴刮奏先建立坠落感，阻塞圆号与弱音铜管承接非解决增六。相同和声在固定音色标签下反复出现，长程记忆由音色加固。',
+      chords:[
+        { offset:0, quality:'min', roman:'i', fn:'T', category:'diatonic' },
+        { offset:11, quality:'dom7', roman:'Ger+6', fn:'D', category:'aug6', bassOffset:0, bassLabel:'1' },
+        { offset:0, quality:'maj', roman:'I', fn:'T', category:'borrowed' },
+        { offset:0, quality:'min', roman:'i', fn:'T', category:'diatonic', final:true }
       ]
     },
     {
